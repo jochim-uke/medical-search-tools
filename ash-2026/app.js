@@ -234,7 +234,7 @@ $('search').oninput = render;
 fields.forEach(field => $(field).onchange = render);
 $('priority').onchange = render;
 $('sort').onchange = render;
-$('reset').onclick = () => { ['search',...fields,'priority'].forEach(field => $(field).value = ''); $('sort').value = 'number'; render(); };
+$('reset').onclick = () => { ['search',...fields,'priority'].forEach(field => $(field).value = ''); $('sort').value = 'priority'; render(); };
 $('retry').onclick = refresh;
 $('close').onclick = () => $('editor').close();
 function openEditor(mode) {
@@ -293,4 +293,3 @@ $('form').onsubmit = async event => {
 };
 account();
 refresh();
-
