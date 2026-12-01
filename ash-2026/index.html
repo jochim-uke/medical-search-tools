@@ -6,10 +6,72 @@
 dialog label.collection-check{display:flex;flex-direction:row;align-items:center;gap:10px;margin:1rem 0}
 dialog .collection-check input{flex:0 0 20px;width:20px;height:20px;margin:0}
 @media(max-width:720px){dialog input,dialog textarea{font-size:16px}}
+.topic-filter {
+  min-inline-size: 0;
+  margin: 20px 0 16px;
+  padding: 8px 16px 14px;
+  border: 1px solid #c6d4e4;
+  border-radius: 12px;
+  background: #edf2f8;
+}
+.topic-filter legend {
+  padding: 0 6px;
+  color: var(--ink);
+  font-size: .88rem;
+  font-weight: 700;
+}
+.topic-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.topic-options label { position: relative; cursor: pointer; }
+.topic-options input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+.topic-options span {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 6px 16px;
+  border: 1px solid #b9c9dc;
+  border-radius: 8px;
+  background: white;
+  color: #23456c;
+  font-size: .94rem;
+  text-align: center;
+}
+.topic-options label:hover span { border-color: #547699; }
+.topic-options input:checked + span { background: #173b65; border-color: #173b65; color: white; }
+.topic-options input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 720px) {
+  .topic-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .topic-options span { height: 100%; padding-inline: 5px; }
+}
+@media (max-width: 450px) {
+  .topic-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (forced-colors: active) {
+  .topic-options input:checked + span { outline: 2px solid Highlight; outline-offset: -3px; }
+}
 </style>
-<script type="module" src="app.js?v=20261201-collection-filter"></script></head>
+<script type="module" src="app.js?v=20261201-hauptkategorien"></script></head>
 <body><header><div class="wrap"><nav><a href="../">← Alle Suchtools</a><a href="../updates/">Update-Archiv →</a></nav><div class="hero-row"><div><p class="eyebrow">American Society of Hematology</p><h1>ASH 2026<span>.</span></h1><p class="intro">Ausgewählte Kongressbeiträge mit klinischer Einordnung und Quellen.</p></div><div><button id="manage" class="ghost">Prioritäten bearbeiten</button> <button id="add">Beitrag hinzufügen</button> <button id="logout" class="ghost" hidden>Admin abmelden</button></div></div></div></header>
-<main class="wrap"><section id="workspace"><div class="search-box"><label for="search">Beiträge durchsuchen</label><input id="search" type="search" placeholder="Studie, Wirkstoff oder Abstractnummer …"></div>
+<main class="wrap"><section id="workspace">
+<fieldset id="topic-filter" class="topic-filter">
+  <legend>Hauptkategorien</legend>
+  <div class="topic-options">
+    <label><input id="topic-all" type="radio" name="topic" value="" checked><span>Alle</span></label>
+    <label><input type="radio" name="topic" value="car-t"><span>CAR-T-Therapien</span></label>
+    <label><input type="radio" name="topic" value="lymphome"><span>Lymphome</span></label>
+    <label><input type="radio" name="topic" value="allo-tx"><span>Allo-Tx</span></label>
+    <label><input type="radio" name="topic" value="leukaemien"><span>Leukämien</span></label>
+    <label><input type="radio" name="topic" value="mds-mpn"><span>MDS/MPN</span></label>
+  </div>
+</fieldset>
+<div class="search-box"><label for="search">Beiträge durchsuchen</label><input id="search" type="search" placeholder="Studie, Wirkstoff oder Abstractnummer …"></div>
 <div class="filters filter-fields"><label>Erkrankung<select id="diseases"><option value="">Alle Erkrankungen</option></select></label><label>Kategorie / Methode<select id="methods"><option value="">Alle Methoden</option></select></label><label>Moderne CAR-T-Konstrukte<select id="collection-filter"><option value="hide" selected>Ausblenden (Standard)</option><option value="all">Mit anzeigen</option><option value="only">Nur diese Sammlung</option></select></label><label>Priorität<select id="priority"><option value="">Alle Prioritäten</option><option value="any">Nur priorisierte</option><option value="3">+++</option><option value="2">++</option><option value="1">+</option><option value="0">Ohne Priorität</option></select></label><label>Sortierung<select id="sort"><option value="number">Abstractnummer</option><option value="priority" selected>Priorität: +++ zuerst</option></select></label><button id="reset" class="text-button">Zurücksetzen</button></div>
 <p id="priority-feedback" role="status" aria-live="polite"></p><p id="status" role="status">Beiträge werden geladen …</p><button id="retry" hidden>Erneut laden</button><div id="results" class="results"></div></section></main>
 <dialog id="editor" aria-labelledby="editor-title"><div class="dialog-head"><h2 id="editor-title">Beitrag hinzufügen</h2><button id="close" class="icon-button" aria-label="Schließen">×</button></div>

@@ -12,6 +12,25 @@ let editorMode = 'add';
 const savingPriorities = new Set();
 const priorityOf = entry => entry.priority || 0;
 const norm = text => String(text).normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[‐‑–—]/g,'-');
+// A disease and a treatment can each place the same abstract in a main category.
+const diseaseTopics = {
+  lymphome: /lymphom|waldenstrom|\b(?:nhl|hl|chl|nlphl|nlpbl|lbcl|dlbcl|pmbl|pmbcl|fl|tfl|mzl|mcl|pcnsl|scnsl|lpl|wm|ptcl|aitl|alcl|enktl|sptcl|cll|sll|hgbl|bl)\b/,
+  leukaemien: /leuk(?:a|ae|e)mi|\b(?:aml|all|cll|cml|cmml|jmml|hcl|apl|mpal|pll)\b/,
+  'mds-mpn': /myelodysplas|myeloprolifer|myelofibros|(?:polycyth|polyzyth)\w* vera|(?:thrombozyth|thrombocyth)\w*mi|\b(?:mds|mpn|cmml|jmml|pmf|pv|et|cml|cnl|cel)\b/
+};
+const carTLabel = /\bcar[- ]?t\b/;
+const alloTxLabel = /\ballo[- ]?(?:hsct|hszt|hct|szt|tx)\b|\ballogen\w* (?:stammzelltransplantation|knochenmarktransplantation|kmt|hsct|hct)\b/;
+
+function matchesTopic(entry, topic) {
+  if (!topic) return true;
+  if (topic === 'car-t') {
+    return inCollection(entry) || entry.methods.some(tag => carTLabel.test(norm(tag))) || carTLabel.test(norm(entry.title));
+  }
+  if (topic === 'allo-tx') {
+    return entry.methods.some(tag => alloTxLabel.test(norm(tag))) || alloTxLabel.test(norm(entry.title));
+  }
+  return entry.diseases.some(tag => diseaseTopics[topic].test(norm(tag)));
+}
 function node(tag, text, cls) {
   const element = document.createElement(tag);
   element.textContent = text;
@@ -36,7 +55,9 @@ function vocabulary(field) {
 }
 function render() {
   const words = norm($('search').value).trim().split(/\s+/).filter(Boolean);
+  const topic = $('topic-filter').querySelector('input:checked').value;
   const matches = entries.filter(entry => {
+    if (!matchesTopic(entry, topic)) return false;
     const haystack = norm(['#'+entry.number, entry.title, entry.summary,...entry.methods,...entry.diseases,inCollection(entry) ? collectionTitle : ''].join(' '));
     const priority = $('priority').value;
     const method = $('methods').value;
@@ -174,12 +195,19 @@ function listInput(value,field) {
   const known = vocabulary(field);
   return [...new Set(value.split(',').map(item => item.trim()).filter(Boolean).map(item => known.find(tag => norm(tag) === norm(item)) || item))];
 }
+$('topic-filter').onchange = render;
 $('search').oninput = render;
 fields.forEach(field => $(field).onchange = render);
 $('priority').onchange = render;
 $('collection-filter').onchange = render;
 $('sort').onchange = render;
-$('reset').onclick = () => { ['search',...fields,'priority'].forEach(field => $(field).value = ''); $('sort').value = 'priority'; $('collection-filter').value = 'hide'; render(); };
+$('reset').onclick = () => {
+  $('topic-all').checked = true;
+  ['search',...fields,'priority'].forEach(field => $(field).value = '');
+  $('sort').value = 'priority';
+  $('collection-filter').value = 'hide';
+  render();
+};
 $('retry').onclick = refresh;
 $('close').onclick = () => $('editor').close();
 function openEditor(mode) {
@@ -229,6 +257,7 @@ $('form').onsubmit = async event => {
     await request('/rest/v1/rpc/ash2026_add',{method:'POST',body:JSON.stringify({session_token:session(),entry})});
     $('form').reset();
     $('editor').close();
+    $('topic-all').checked = true;
     [...fields,'search','priority'].forEach(field => $(field).value = '');
     $('collection-filter').value = entry.collections.length ? 'only' : 'hide';
     await refresh();
