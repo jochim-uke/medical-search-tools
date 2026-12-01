@@ -124,7 +124,7 @@ function render(){
   $('#tag-filter').value=tags.includes(selectedTag)?selectedTag:'';
   const f=filters(),shown=selectEntries(all,f);$('#entry-count').textContent=all.length;$('#report-count').textContent=data.reports.length;$('#noted-count').textContent=all.filter(e=>e.notes.trim()||e.comments.length).length;
   $('#interest-help').hidden=f.sort!=='interest';$('#result-count').textContent=`${shown.length} von ${all.length} Meldungen`;
-  $('#categories').replaceChildren();for(const cat of ['',clinicalCategory,...categories,zoteroCategory]){const count=cat?all.filter(e=>e.category===cat).length:all.length;const b=button(`${cat||'Alle'} · ${count}`,()=>{setCategory(cat);render();},'chip'+(category===cat?' active':''));b.setAttribute('aria-pressed',String(category===cat));$('#categories').append(b);}
+  $('#categories').replaceChildren();for(const cat of ['',clinicalCategory,...categories,zoteroCategory]){const count=all.filter(e=>cat?e.category===cat:e.category!==zoteroCategory).length;const b=button(`${cat||'Alle Updates'} · ${count}`,()=>{setCategory(cat);render();},'chip'+(category===cat?' active':''));b.setAttribute('aria-pressed',String(category===cat));$('#categories').append(b);}
   $('#results').replaceChildren();if(!shown.length){$('#results').append(el('div','empty',category===zoteroCategory&&!all.some(e=>e.category===zoteroCategory)?'Die Zotero-Bibliothek enthält noch keine archivierten Publikationen.':all.length?'Keine passenden Meldungen. Ändere den Suchtext oder die Filter.':'Noch keine Meldungen. Füge deinen ersten Wochenbericht hinzu.'));return;}
   const filterKey=JSON.stringify(f);
   if(lastFilter!==filterKey){visibleEntries=60;lastFilter=filterKey;}
