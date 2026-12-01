@@ -1,3 +1,4 @@
+import {createCommentSection} from '../updates/comments.mjs';
 const base = 'https://tjjtemvclcgqmuhlnumr.supabase.co';
 const headers = {apikey:'sb_publishable_ZYbal6vsT-gcmAHu-eugKw_h7Fif-1x', 'Content-Type':'application/json'};
 const $ = id => document.getElementById(id);
@@ -8,6 +9,11 @@ const collectionSlug = 'moderne-car-t-konstrukte';
 const collectionTitle = 'Moderne CAR-T-Konstrukte';
 const inCollection = entry => (entry.collections || []).includes(collectionSlug);
 let entries = [];
+let comments = [];
+let commentsLoaded = false;
+let commentRevision = 0;
+let verifiedCommentSession = '';
+let openCommentNumber = null;
 let editorMode = 'add';
 const savingPriorities = new Set();
 const priorityOf = entry => entry.priority || 0;
@@ -56,9 +62,14 @@ function vocabulary(field) {
 function render() {
   const words = norm($('search').value).trim().split(/\s+/).filter(Boolean);
   const topic = $('topic-filter').querySelector('input:checked').value;
+  const byEntry = new Map();
+  for (const comment of comments) {
+    if (!byEntry.has(comment.entry_id)) byEntry.set(comment.entry_id, []);
+    byEntry.get(comment.entry_id).push(comment);
+  }
   const matches = entries.filter(entry => {
     if (!matchesTopic(entry, topic)) return false;
-    const haystack = norm(['#'+entry.number, entry.title, entry.summary,...entry.methods,...entry.diseases,inCollection(entry) ? collectionTitle : ''].join(' '));
+    const haystack = norm(['#'+entry.number, entry.title, entry.summary,...entry.methods,...entry.diseases,...(byEntry.get(entry.number) || []).map(c => c.author+' '+c.body),inCollection(entry) ? collectionTitle : ''].join(' '));
     const priority = $('priority').value;
     const method = $('methods').value;
     const matchesMethod = !method || entry.methods.includes(method);
@@ -98,6 +109,18 @@ function render() {
       paragraph.append(additional);
       card.append(paragraph);
     }
+    const thread = byEntry.get(entry.number) || [];
+    const matchingComment = words.length && thread.find(c => words.some(word => norm(c.author+' '+c.body).includes(word)));
+    if (matchingComment) card.append(node('p','Kommentar · '+matchingComment.author+' · '+matchingComment.body.slice(0,300),'search-match'));
+    const bottom = node('div','','entry-bottom');
+    const read = node('button','Lesen & kommentieren →','text-button');
+    read.type = 'button';
+    read.dataset.commentNumber = entry.number;
+    read.setAttribute('aria-haspopup','dialog');
+    read.onclick = () => openComments(entry);
+    bottom.append(read);
+    if (commentsLoaded) bottom.append(node('span',thread.length+(thread.length === 1 ? ' Kommentar' : ' Kommentare')));
+    card.append(bottom);
     return card;
   }));
 }
@@ -189,8 +212,69 @@ function forget() {
   account();
 }
 async function auth(action, body = {}) {
-  return request('/functions/v1/update-archive-api',{method:'POST',headers:{...headers,'x-archive-token':session()},body:JSON.stringify({action,...body})});
+  const token = session();
+  return request('/functions/v1/update-archive-api',{method:'POST',headers:{...headers,...(token ? {'x-archive-token':token} : {})},body:JSON.stringify({action,...body})});
 }
+function setComments(rows) {
+  commentRevision++;
+  comments = rows;
+  commentsLoaded = true;
+  $('comment-load-status').hidden = true;
+  render();
+}
+
+async function loadComments() {
+  const revision = ++commentRevision;
+  const token = session();
+  const result = await auth('ash-comments-list');
+  if (revision !== commentRevision || session() !== token) return;
+  verifiedCommentSession = result.is_admin ? token : '';
+  if (token && !result.is_admin) forget();
+  setComments(result.comments);
+}
+
+async function writeComment(action, payload) {
+  try {
+    return await auth(action,{...payload,archive:'ash2026'});
+  } catch (error) {
+    if (error.status === 401) { verifiedCommentSession = ''; forget(); }
+    throw error;
+  }
+}
+
+async function openComments(entry) {
+  const dialog = $('comments-dialog');
+  openCommentNumber = entry.number;
+  $('comments-meta').textContent = 'Abstract #'+entry.number;
+  $('comments-title').textContent = entry.title;
+  $('comments-summary').textContent = entry.summary;
+  $('comments-source').href = entry.source;
+  const root = $('comment-section');
+  root.replaceChildren(node('p','Kommentare werden geladen …'));
+  if (!dialog.open) dialog.showModal();
+  try {
+    await loadComments();
+    if (!dialog.open || openCommentNumber !== entry.number) return;
+    root.replaceChildren(createCommentSection({
+      entryId:entry.number, getComments:()=>comments, setComments,
+      isAdmin:()=>Boolean(session() && session() === verifiedCommentSession),
+      api:writeComment, reload:loadComments
+    }));
+  } catch {
+    if (!dialog.open || openCommentNumber !== entry.number) return;
+    const retry = node('button','Erneut laden','text-button');
+    retry.type = 'button';
+    retry.onclick = () => openComments(entry);
+    root.replaceChildren(node('p','Kommentare konnten nicht geladen werden.'), retry);
+  }
+}
+
+$('comments-close').onclick = () => $('comments-dialog').close();
+$('comments-dialog').addEventListener('close', () => {
+  const trigger = document.querySelector('[data-comment-number="'+openCommentNumber+'"]');
+  openCommentNumber = null;
+  trigger?.focus({preventScroll:true});
+});
 function listInput(value,field) {
   const known = vocabulary(field);
   return [...new Set(value.split(',').map(item => item.trim()).filter(Boolean).map(item => known.find(tag => norm(tag) === norm(item)) || item))];
@@ -268,3 +352,4 @@ $('form').onsubmit = async event => {
 };
 account();
 refresh();
+loadComments().catch(() => { if (!commentsLoaded) $('comment-load-status').hidden = false; });

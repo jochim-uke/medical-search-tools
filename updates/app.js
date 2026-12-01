@@ -1,3 +1,4 @@
+import {createCommentSection} from './comments.mjs';
 import {sourceOptions,zoteroSaveUrl} from './zotero.mjs';
 import {categories,normalize,plain,selectEntries,splitReport,makeDraft} from './core.mjs';
 const API='https://tjjtemvclcgqmuhlnumr.supabase.co/functions/v1/update-archive-api';
@@ -171,14 +172,11 @@ function drawDetail(){
   if(isAdmin){const notes=el('section','detail-section'),label=el('label','','Admin-Notiz'),textarea=el('textarea');textarea.rows=5;textarea.maxLength=40000;textarea.value=entry.notes;textarea.placeholder='Was möchte ich zu dieser Meldung festhalten?';label.append(textarea);textarea.oninput=()=>notesDirty=textarea.value!==entry.notes;
     notes.append(label,el('p','hint','Diese Notiz ist öffentlich sichtbar.'),button('Notiz speichern',b=>busy(b,async()=>{const result=await api('update',{id:entry.id,version:entry.version,notes:textarea.value});Object.assign(entry,result.entry);notesDirty=false;render();message(status,'Notiz gespeichert.',true);},status)));root.append(notes);
   }else if(entry.notes.trim()){const notes=el('section','detail-section');notes.append(el('h3','','Admin-Notiz'),rich(entry.notes));root.append(notes);}
-  const section=el('section','detail-section');section.append(el('h3','','Kommentare'));const commentStatus=el('p');commentStatus.setAttribute('role','status');
-  const list=el('div');function drawComments(){list.replaceChildren();const comments=data.comments.filter(c=>c.entry_id===entry.id).sort((a,b)=>a.created_at.localeCompare(b.created_at));
-    for(const c of comments){const row=el('div','comment');const meta=el('div','comment-meta');meta.append(el('strong','',c.author||'Ohne Autorenangabe (Altbestand)'),el('small','',formatDate(c.created_at)));if(c.author_is_admin)meta.append(el('span','admin-badge','Admin'));row.append(meta,el('p','',c.body));if(isAdmin){const actions=el('div','comment-actions');
-      actions.append(button('Bearbeiten',()=>{const edit=el('textarea');edit.rows=4;edit.value=c.body;edit.maxLength=20000;const save=button('Änderung speichern',b=>busy(b,async()=>{await api('comment-update',{id:c.id,version:c.version,body:edit.value});const next=await api('list');data.comments=next.comments;drawComments();render();message(commentStatus,'Kommentar gespeichert.',true);},commentStatus));row.replaceChildren(edit,save,button('Abbrechen',drawComments,'text-button'));},'text-button'),button('Löschen',b=>{if(confirm('Diesen Kommentar löschen?'))busy(b,async()=>{await api('comment-delete',{id:c.id,version:c.version});data.comments=data.comments.filter(x=>x.id!==c.id);drawComments();render();},commentStatus);},'text-button'));row.append(actions);}list.append(row);}
-  }drawComments();section.append(list);
-  const form=el('form'),authorLabel=el('label','','Autor (Pflichtfeld)'),author=el('input');author.name='author';author.autocomplete='name';author.required=true;author.maxLength=100;author.placeholder='Dein Name';author.value=isAdmin?'Admin':'';author.readOnly=isAdmin;authorLabel.append(author);
-  const commentLabel=el('label','','Neuer Kommentar'),input=el('textarea');input.rows=3;input.maxLength=20000;input.required=true;input.placeholder='Deine Einschätzung, eine Frage oder eine Idee …';commentLabel.append(input);const submit=el('button','','Kommentar hinzufügen');submit.type='submit';let pendingId='';
-  form.append(authorLabel,commentLabel,el('p','hint','Dein Name und Kommentar werden öffentlich angezeigt.'),submit);form.onsubmit=event=>{event.preventDefault();busy(submit,async()=>{if(!author.value.trim())throw new Error('Bitte deinen Namen eingeben.');if(!input.value.trim())throw new Error('Bitte einen Kommentar eingeben.');pendingId ||= crypto.randomUUID();await api('comment-add',{id:pendingId,entry_id:entry.id,author:author.value,body:input.value});const next=await api('list');data.comments=next.comments;pendingId='';input.value='';drawComments();render();message(commentStatus,'Kommentar gespeichert.',true);},commentStatus);};section.append(form,commentStatus);root.append(section);
+  root.append(createCommentSection({
+    entryId:entry.id, getComments:()=>data.comments, isAdmin:()=>isAdmin, api,
+    setComments:comments=>{ data.comments=comments; render(); },
+    reload:load
+  }));
 }
 function closeDialog(dialog){if(dialog.id==='detail'&&notesDirty&&!confirm('Die Notiz wurde noch nicht gespeichert. Trotzdem schließen?'))return;dialog.close();if(dialog.id==='detail')notesDirty=false;}
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeDialog(document.getElementById(b.dataset.close)));

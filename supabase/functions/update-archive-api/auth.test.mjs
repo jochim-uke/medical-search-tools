@@ -5,7 +5,7 @@ import {readFile} from 'node:fs/promises';
 import {webcrypto,pbkdf2Sync,createHash} from 'node:crypto';
 const code=await readFile(new URL('./index.js',import.meta.url),'utf8');
 function server(){
- let handler;const calls=[],sessions=[],comments=[];const limits=new Map();
+ let handler;const calls=[],sessions=[],comments=[],ashComments=[];const limits=new Map();
  const entryVersions=new Map([['doi:10.1234/example(1)',2]]);
  const sqlCalls=[];
  const mockArchiveDb={begin:async work=>work(async(strings,...values)=>{
@@ -28,14 +28,27 @@ function server(){
    else if(path.startsWith('ua_sessions?')){const tokenHash=new URL(url).searchParams.get('token_hash').slice(3);result=sessions.filter(s=>s.token_hash===tokenHash&&Date.parse(s.expires_at)>Date.now());if(init.method==='DELETE')sessions.splice(0,sessions.length,...sessions.filter(s=>s.token_hash!==tokenHash));}
    else if(path==='rpc/ua_visit')result=1;
    else if(path.startsWith('ua_entries?')&&init.method==='PATCH')result=[{id:'entry-a',...body}];
-   else if(path.startsWith('ua_comments?on_conflict=')&&init.method==='POST'){if(!comments.some(c=>c.id===body.id))comments.push(body);result=[body];}
-   else if(path.startsWith('ua_comments?')&&init.method==='GET')result=comments;
+   else if (/^(ua_comments|ash2026_comments)\?/.test(path)){
+     const table=path.startsWith('ash2026_')?ashComments:comments;
+     const params=new URL(url).searchParams;
+     if(init.method==='POST'){
+       if(!table.some(c=>c.id===body.id)){
+         const saved={...body,created_at:'2026-12-01T10:00:00Z',version:0};
+         table.push(saved);result=[saved];
+       }
+     }else{
+       const items=table.filter(item=>(!params.has('id')||params.get('id')==='eq.'+item.id)&&(!params.has('version')||params.get('version')==='eq.'+item.version));
+       if(init.method==='PATCH')items.forEach(item=>Object.assign(item,body));
+       if(init.method==='DELETE')items.forEach(item=>table.splice(table.indexOf(item),1));
+       result=items;
+     }
+   }
    else if(path==='rpc/ua_import')result=1;
    return new Response(JSON.stringify(result),{headers:{'Content-Type':'application/json'}});
  };
  vm.runInNewContext(code+'\narchiveDb=mockArchiveDb;',{mockArchiveDb,Deno:{env:{get:k=>k==='SUPABASE_URL'?'https://db.invalid':'server-only-key'},serve:h=>handler=h},fetch,crypto:webcrypto,TextEncoder,Uint8Array,Response,URL,Date,console});
  const request=(body,token)=>handler(new Request('https://api.invalid',{method:'POST',headers:{'Content-Type':'application/json',...(token?{'x-archive-token':token}:{})},body:JSON.stringify(body)}));
- return {request,calls,sqlCalls,sessions,comments,password};
+ return {request,calls,sqlCalls,sessions,comments,ashComments,password};
 }
 test('admin mutations reject missing and forged sessions before any mutation',async()=>{
  const s=server();for(const action of ['update','entry-delete','comment-update','comment-delete','import','logout']){
@@ -119,4 +132,33 @@ test('authenticated imports reject executable links and invalid dates',async()=>
  const body={action:'import',report:{title:'Test',report_date:'2026-09-13',body:'Test'},entries:[{title:'Test',category:'Sonstige',body:'Test',source_url:'javascript:alert(1)',tags:[]}]};
  assert.equal((await s.request(body,token)).status,400);body.entries[0].source_url='https://example.org';body.report.report_date='2026-02-31';assert.equal((await s.request(body,token)).status,400);
  assert(!s.calls.some(c=>c.path==='rpc/ua_import'));
+});
+
+test('ASH comments stay with their abstract and support guest posting, retries and versioned moderation',async()=>{
+ const s=server();
+ const id='6373347c-1d89-4f16-8a11-e2c94badcd83';
+ const add={action:'comment-add',archive:'ash2026',id,entry_id:718,author:'Leserin',body:'Frage zum Endpunkt.'};
+ for(const entry_id of [0,null,'718',1.5,100000]){
+   assert.equal((await s.request({...add,entry_id})).status,400);
+ }
+ assert.equal((await s.request({...add,author:'Admin'})).status,400);
+ assert.equal((await s.request(add,'f'.repeat(64))).status,401);
+ let result=await (await s.request(add)).json();
+ assert.equal(result.comment.entry_id,718);assert.equal(result.comment.author_is_admin,false);
+ assert.equal((await s.request(add)).status,200);assert.equal(s.ashComments.length,1);
+ assert.equal((await s.request({...add,entry_id:1060})).status,409);
+ assert.equal((await (await s.request({action:'list'})).json()).comments.length,0);
+ const listed=await (await s.request({action:'ash-comments-list'})).json();
+ assert.equal(listed.comments.length,1);assert.equal(listed.is_admin,false);
+ const edit={archive:'ash2026',action:'comment-update',id,version:0,body:'Präzisierte Frage.'};
+ const del={archive:'ash2026',action:'comment-delete',id,version:1};
+ assert.equal((await s.request(edit)).status,401);assert.equal((await s.request(del)).status,401);
+ const {token}=await (await s.request({action:'login',password:s.password})).json();
+ result=await (await s.request(edit,token)).json();
+ assert.equal(result.comment.body,edit.body);assert.equal(result.comment.version,1);
+ assert.equal((await s.request(edit,token)).status,409);
+ assert.equal((await s.request({...del,version:0},token)).status,409);
+ assert.equal((await s.request(del,token)).status,200);assert.equal(s.ashComments.length,0);
+ const byAdmin=await (await s.request({...add,id:'0bb82618-6aae-4e16-ad12-e985e57ad0d9'},token)).json();
+ assert.equal(byAdmin.comment.author,'Admin');assert.equal(byAdmin.comment.author_is_admin,true);
 });

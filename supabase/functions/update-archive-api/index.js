@@ -61,11 +61,16 @@ async function action(req,body){
   }
   const tokenHash=await adminSession(req);
   const isAdmin=Boolean(tokenHash);
+  const commentTable = body.archive === 'ash2026' ? 'ash2026_comments' : 'ua_comments';
+  const commentColumns = 'id,entry_id,body,author,author_is_admin,created_at,version';
+  if(body.action==='ash-comments-list'){
+    return {comments:await all('ash2026_comments',commentColumns),is_admin:isAdmin};
+  }
   if(body.action==='list'){
     const [entries,reports,comments,links]=await Promise.all([
       all('ua_entries','id,title,category,body,source_url,tags,report_date,notes,priority,clicks,version,created_at'),
       all('ua_reports','id,title,report_date,body,created_at'),
-      all('ua_comments','id,entry_id,body,author,author_is_admin,created_at,version'),
+      all('ua_comments',commentColumns),
       all('ua_report_entries','report_id,entry_id','report_id,entry_id')
     ]);
     return {entries,reports,comments,links,is_admin:isAdmin};
@@ -77,13 +82,24 @@ async function action(req,body){
     const author=isAdmin?'Admin':text(body.author,100);
     if(/[\p{C}]/u.test(author))throw new APIError('Bitte einen Namen ohne Steuerzeichen eingeben.');
     if(!isAdmin&&author.normalize('NFKC').toLowerCase()==='admin')throw new APIError('Der Name Admin ist für angemeldete Administratoren reserviert.');
-    const comment={id,entry_id:text(body.entry_id,200),body:text(body.body,20000),author,author_is_admin:isAdmin};
+    const isAsh = commentTable === 'ash2026_comments';
+    if(isAsh && (!Number.isInteger(body.entry_id) || body.entry_id < 1 || body.entry_id > 99999)){
+      throw new APIError('Ungültige Abstractnummer.');
+    }
+    const comment={id,entry_id:isAsh ? body.entry_id : text(body.entry_id,200),body:text(body.body,20000),author,author_is_admin:isAdmin};
     if(!isAdmin){
       const ip=req.headers.get('x-forwarded-for')?.split(',')[0].trim()||'unknown';
       const attempts=await db('rpc/ua_rate_limit','POST',{p_bucket:'comments:'+await hash(secret+ip)});
       if(attempts>20)throw new APIError('Zu viele Kommentare in kurzer Zeit. Bitte in zehn Minuten erneut versuchen.',429);
     }
-    await db('ua_comments?on_conflict=id','POST',comment,'resolution=ignore-duplicates,return=representation');return {ok:true};
+    const [inserted]=await db(`${commentTable}?on_conflict=id&select=${commentColumns}`,'POST',comment,'resolution=ignore-duplicates,return=representation');
+    if(inserted)return {ok:true,comment:inserted};
+    // A retry after a lost response must return the saved row, without a second insert.
+    const [saved]=await db(`${commentTable}?id=eq.${eq(id)}&select=${commentColumns}`);
+    if(!saved || saved.entry_id!==comment.entry_id || saved.author!==author || saved.body!==comment.body || saved.author_is_admin!==isAdmin){
+      throw new APIError('Diese Kommentar-ID wurde bereits verwendet. Bitte den aktuellen Stand prüfen.',409);
+    }
+    return {ok:true,comment:saved};
   }
   // Every other operation requires the server-verified admin session.
   if(!isAdmin)throw new APIError('Bitte als Admin anmelden. Nur der Admin darf diese Änderung vornehmen.',401);
@@ -108,8 +124,9 @@ async function action(req,body){
   }
   if(['comment-update','comment-delete'].includes(body.action)){
     if(!Number.isInteger(body.version)||body.version<0)throw new APIError('Ungültiger Versionsstand.');
-    const rows=await db(`ua_comments?id=eq.${eq(text(body.id,36))}&version=eq.${body.version}`,body.action==='comment-delete'?'DELETE':'PATCH',body.action==='comment-delete'?undefined:{body:text(body.body,20000),version:body.version+1});
-    if(!rows.length)throw new APIError('Der Kommentar wurde zwischenzeitlich geändert. Bitte aktualisieren.',409);return {ok:true};
+    const rows=await db(`${commentTable}?id=eq.${eq(text(body.id,36))}&version=eq.${body.version}&select=${commentColumns}`,body.action==='comment-delete'?'DELETE':'PATCH',body.action==='comment-delete'?undefined:{body:text(body.body,20000),version:body.version+1});
+    if(!rows.length)throw new APIError('Der Kommentar wurde zwischenzeitlich geändert oder gelöscht. Bitte die Ansicht erneut öffnen.',409);
+    return body.action==='comment-delete' ? {ok:true} : {ok:true,comment:rows[0]};
   }
   if(body.action==='import'){
     const report=body.report; if(!report||!Array.isArray(body.entries)||body.entries.length<1||body.entries.length>100)throw new APIError('Bitte 1 bis 100 Meldungen zum Import auswählen.');
