@@ -1,0 +1,330 @@
+[
+  {
+    "number": 135,
+    "title": "TP53-mutierte AML und MDS · Venetoclax und Decitabin rund um die Allo-HSCT",
+    "diseases": [
+      "AML",
+      "MDS"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Konditionierung",
+      "Erhaltungstherapie"
+    ],
+    "summary": "Prospektive einarmige Phase II mit 58 Transplantierten, davon 52 mit haploidentischem Spender. Venetoclax und Decitabin ergänzten die Konditionierung. 43 Patienten begannen nach der Transplantation eine Decitabin-Erhaltung. Nach median 25,6 Monaten betrug das 1-Jahres-RFS 66,8 % (95%-KI 55,6–80,2), das 2-Jahres-RFS 57,2 %. Nach zwei Jahren lagen die Rezidivinzidenz bei 23,9 % und die NRM bei 18,9 %. Der fehlende Kontrollarm und die Selektion für die Erhaltung lassen deren eigenständigen Beitrag offen.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=682519",
+    "collections": []
+  },
+  {
+    "number": 137,
+    "title": "EBMT · PTCy oder ATG nach Flu/Mel bei AML in Remission",
+    "diseases": [
+      "AML",
+      "GvHD"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "GvHD-Prophylaxe",
+      "PTCy",
+      "Konditionierung",
+      "Registeranalyse"
+    ],
+    "summary": "Retrospektive Analyse von 2.259 ersten Allo-HSCT nach Flu/Mel. Mit PTCy bzw. ATG betrug das 2-Jahres-OS 64,8 % bzw. 63,6 %. Unter PTCy war eine extensive chronische GvHD seltener (2,8 % vs. 7,1 %). Die rohe 2-Jahres-NRM lag bei 22,0 % vs. 24,6 %, nach Adjustierung war PTCy jedoch mit höherer NRM assoziiert (HR 1,72, 95%-KI 1,24–2,39). Die Umkehr der Effektrichtung ist bei erheblichen Unterschieden in Spenderwahl und Transplantationsära klinisch wichtig.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=682521",
+    "collections": []
+  },
+  {
+    "number": 289,
+    "title": "CIBMTR · Haploidentischer oder mismatched unverwandter Spender unter PTCy",
+    "diseases": [
+      "Myeloische Neoplasien",
+      "Lymphatische Neoplasien"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Spenderwahl",
+      "PTCy",
+      "Registeranalyse"
+    ],
+    "summary": "CIBMTR-Registervergleich bei 7.055 Patienten mit myeloischen oder lymphatischen Neoplasien, davon 6.007 Haplo- und 1.048 MMUD-Transplantationen. Bei median fünf Jahren Nachbeobachtung lag das 2-Jahres-OS in beiden Gruppen bei 62,0 % (adjustierte HR 1,02, 95%-KI 0,92–1,13). Die aGvHD Grad II–IV war nach MMUD seltener (sHR 0,80), für Grad III–IV ergab sich kein signifikanter Unterschied. Die retrospektive Spenderselektion begrenzt eine individuelle Rangfolge.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=687474",
+    "collections": []
+  },
+  {
+    "number": 292,
+    "title": "CIBMTR · Fünf RIC-Regime bei haploidentischer Transplantation mit PTCy",
+    "diseases": [
+      "AML",
+      "MDS"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Konditionierung",
+      "PTCy",
+      "Registeranalyse"
+    ],
+    "summary": "3.015 ältere AML-/MDS-Patienten aus 162 Zentren, medianes Alter 66 Jahre. Das krankheitsfreie Überleben als primärer Endpunkt unterschied sich adjustiert zwischen fünf RIC-Regimen nicht signifikant. In den ersten sechs Monaten war die transplantationsbedingte Mortalität unter Flu/Cy/TBI 2 Gy am niedrigsten. Flu/Mel/TBI 2 Gy und Flu/Cy/TBI 4 Gy waren in diesem Zeitraum mit weniger Rezidiven assoziiert (HR 0,48 bzw. 0,51 gegenüber Flu/Cy/TBI 2 Gy). Regimewahl und Transplantatquelle waren im Register ungleich verteilt.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=687477",
+    "collections": []
+  },
+  {
+    "number": 439,
+    "title": "MIDAS · TA-TMA bei Erwachsenen und Kindern im Biomarkervergleich",
+    "diseases": [
+      "TA-TMA"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Biomarker"
+    ],
+    "summary": "Serielle Biomarker bei 220 Erwachsenen und 125 Kindern nach Allo-HSCT. Eine schwere TA-TMA trat bei 18 % bzw. 28 % auf. Bei Erwachsenen waren höhere CXCL9- und CXCL10-Werte bereits vor Transplantation mit dem späteren Risiko assoziiert. Bei Kindern unterschied der Komplementmarker Ba die Gruppen an Tag +28, bei Erwachsenen stieg Ba früher und vorübergehend an. ST2 war in beiden Altersgruppen bei schwerer TA-TMA erhöht. Die Studie untersucht die Pathophysiologie. Ob die Marker eine Komplementtherapie steuern können, bleibt offen.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=682510",
+    "collections": []
+  },
+  {
+    "number": 442,
+    "title": "PTCy-Exposition · Zusammenhang mit SOS und NRM nach Haplo-HSCT",
+    "diseases": [
+      "SOS/VOD",
+      "GvHD"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "PTCy",
+      "Pharmakokinetik"
+    ],
+    "summary": "Pharmakokinetische Studie bei 181 Haplo-HSCT mit PTCy an Tag +3/+4, medianes Alter 22 Jahre, 43 % minderjährig. Die Cyclophosphamid-AUC variierte um den Faktor 32. Pro Interquartilsabstand höherer AUC stieg das NRM-Risiko (HR 1,48, 95%-KI 1,11–1,97). Ein im Datensatz ermittelter Schwellenwert war mit SOS assoziiert (adjustierte OR 3,25), bei mäßiger Trennschärfe (ROC-AUC 0,66). Für den primären Endpunkt aGvHD Grad III–IV bestand keine Assoziation. Ein therapeutischer Zielbereich ist damit offen.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=682513",
+    "collections": []
+  },
+  {
+    "number": 445,
+    "title": "FORUM1 · Fünf-Jahres-Daten zu TBI/Etoposid bei pädiatrischer ALL",
+    "diseases": [
+      "ALL"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Konditionierung",
+      "Radiotherapie"
+    ],
+    "summary": "Finale Analyse der internationalen randomisierten Phase-III-Studie bei ALL in Remission, Alter 4–21 Jahre bei Transplantation. 410 Patienten wurden 12 Gy TBI plus Etoposid oder Flu/Thiotepa plus Busulfan bzw. Treosulfan zugeteilt. In der ITT-Analyse betrug das 5-Jahres-OS 88 % vs. 69 %, das EFS 78 % vs. 56 % (je p<0,0001). Sowohl Rezidive (15 % vs. 32 %) als auch NRM (4 % vs. 11 %) waren unter TBI seltener. Für späte Zweitmalignome ist längere Nachbeobachtung erforderlich. Ergänzend verlinkt ist die begutachtete Primärpublikation.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688229",
+    "supplementary_source": "https://pubmed.ncbi.nlm.nih.gov/33332189/",
+    "collections": []
+  },
+  {
+    "number": 565,
+    "title": "7/8-MMUD · Welcher HLA-Mismatch zählt unter PTCy?",
+    "diseases": [
+      "AML",
+      "ALL",
+      "MDS"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Spenderwahl",
+      "PTCy",
+      "Registeranalyse"
+    ],
+    "summary": "CIBMTR-Registeranalyse bei 1.834 Erwachsenen in 123 Zentren mit genau einem Mismatch an HLA-A, -B, -C oder -DRB1. Nach Korrektur für multiples Testen ergaben sich nach zwölf Monaten keine signifikanten Unterschiede im OS oder GRFS zwischen den vier Loci. Jüngeres Spenderalter war mit besserem OS und GRFS sowie geringerer NRM assoziiert. Für die Auswahl unter mehreren 7/8-Spendern relevant, mit begrenzter Nachbeobachtung und ohne Aussage zur Gleichwertigkeit aller einzelnen Allelpaare.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688433",
+    "collections": []
+  },
+  {
+    "number": 576,
+    "title": "IDH2-mutierte AML · Enasidenib-Erhaltung nach Allo-HSCT",
+    "diseases": [
+      "AML"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Erhaltungstherapie",
+      "IDH2-Inhibitor"
+    ],
+    "summary": "Einarmige Phase-I/II-Studie an zwei Zentren mit 35 Patienten. Voraussetzung waren CR an Tag +30, ausreichende Hämatopoese und keine aktive aGvHD ab Grad II. Die geschätzten 2-Jahres-Raten für LFS und OS betrugen 89 % und 93 %. Das mediane Follow-up lag erst bei 14 Monaten, 14 Patienten befanden sich noch unter Erhaltung. Die Selektion klinisch stabiler Patienten und der fehlende Kontrollarm begrenzen Aussagen zum zusätzlichen Nutzen von Enasidenib.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688621",
+    "collections": []
+  },
+  {
+    "number": 718,
+    "title": "MDS mit Blastenüberschuss und sekundäre AML · Direkte Allo-HSCT oder vorherige Zytoreduktion?",
+    "diseases": [
+      "MDS",
+      "AML"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Transplantationsindikation",
+      "Bridging"
+    ],
+    "summary": "Prospektive Beobachtungsstudie an acht chinesischen Zentren bei 1.320 fitten Patienten (14–65 Jahre) mit MDS-RAEB oder AML nach MDS mit <50 % Knochenmarkblasten. Je 660 wurden für direkte Transplantation bzw. vorherige Zytoreduktion eingeplant. Das 2-Jahres-OS betrug 73,5 % vs. 57,1 % (HR 0,53, 95%-KI 0,44–0,64), die Rezidivinzidenz 12,4 % vs. 22,9 %. Patientenpräferenz und unmittelbare Spenderverfügbarkeit bestimmten die Zuteilung. Der beobachtete Unterschied lässt sich daher nur eingeschränkt der Therapiesequenz zuschreiben.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688227",
+    "collections": []
+  },
+  {
+    "number": 837,
+    "title": "Pimicotinib · Orale CSF-1R-Hemmung bei rezidivierter oder refraktärer cGvHD",
+    "diseases": [
+      "GvHD"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "GvHD-Therapie",
+      "CSF-1R-Inhibitor"
+    ],
+    "summary": "Multizentrische einarmige Phase II. In der 20-mg-Kohorte waren 40 Patienten behandelt und 39 für das Ansprechen auswertbar, 77,5 % hatten zuvor Ruxolitinib erhalten. Bis Zyklus 7 Tag 1 sprachen 25/39 an (64,1 %, 95%-KI 47,2–78,8). Die mediane Ansprechdauer betrug 14,4 Monate bei 25,7 Monaten Follow-up. Die Lungenansprechrate lag bei 4/20. Therapiebezogene Ereignisse ab Grad 3 traten bei 8/40 auf. Direkte Vergleiche mit Axatilimab oder Belumosudil fehlen.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=692482",
+    "collections": []
+  },
+  {
+    "number": 840,
+    "title": "MTX-aGVHD · Niedrig dosiertes Methotrexat zusätzlich zu Steroiden in der Erstlinie",
+    "diseases": [
+      "GvHD"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "GvHD-Therapie",
+      "Methotrexat"
+    ],
+    "summary": "Doppelblinde, placebokontrollierte Phase III bei 104 Erwachsenen mit neu diagnostizierter aGvHD Grad II–IV. Der primäre Endpunkt, Überleben ohne GvHD und ohne Kortikosteroide nach einem Jahr, lag mit zusätzlichem MTX bei 58 % vs. 47 % (p=0,43). Auch das Ansprechen an Tag 28 unterschied sich kaum (71 % vs. 75 %). Bei Grad II lag der primäre Endpunkt bei 72 % vs. 42 % (p=0,046). Das Subgruppensignal bedarf angesichts des negativen Gesamtergebnisses einer Bestätigung.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=694320",
+    "collections": []
+  },
+  {
+    "number": 1059,
+    "title": "EBMT · PTCy und Graft-versus-Lymphom-Effekt bei T-Zell-Lymphomen",
+    "diseases": [
+      "T-Zell-Lymphome",
+      "GvHD"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "PTCy",
+      "GvHD-Prophylaxe",
+      "Registeranalyse"
+    ],
+    "summary": "Registerstudie bei 2.539 Erwachsenen mit T-Zell-Lymphomen, darunter PTCL-NOS, AITL und ALCL. Verglichen wurden PTCy-basierte und übliche CNI-basierte Prophylaxe nach erster Allo-HSCT. Innerhalb der Spendergruppen ergab sich kein signifikanter Unterschied bei Ein-Jahres-GRFS oder Rezidivinzidenz. Mit PTCy fiel bei HLA-identischen Familienspendern die extensive, bei gematchten Fremdspendern die gesamte cGvHD seltener aus. CR/PR vor Transplantation war stark prognostisch. Die retrospektiven Daten erfassen den Graft-versus-Lymphom-Effekt nur indirekt.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=689556",
+    "collections": []
+  },
+  {
+    "number": 1060,
+    "title": "GRAPPA · PTCy versus ATLG nach Konditionierungsintensität und HLA-Match",
+    "diseases": [
+      "AML",
+      "MDS",
+      "MDS/MPN",
+      "GvHD"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "PTCy",
+      "GvHD-Prophylaxe",
+      "Konditionierung"
+    ],
+    "summary": "Explorative Per-Protokoll-Analyse (n=625) der randomisierten GRAPPA-Studie mit 640 Erwachsenen und unverwandten Spendern. Im Hauptvergleich verfehlte PTCy die Nichtunterlegenheit für das OS (2 Jahre 68 % vs. 75 % mit ATLG). Unter intensiver Konditionierung betrug die NRM-HR für PTCy vs. ATLG 4,87 (95%-KI 1,54–15,45), unter RIC 1,30 (0,71–2,40), Interaktions-p=0,04. Das GRFS-Signal zugunsten von PTCy bei 7/8-Spendern beruht auf nur 62 Patienten. Die Ergebnisse begründen Hypothesen zur Wahl der Prophylaxe. Die ergänzende EHA-Quelle enthält die frühere Hauptauswertung.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=689945",
+    "collections": [],
+    "supplementary_source": "https://library.ehaweb.org/eha/2026/eha-2026/4217020/johannes.schetelig.gvhd.prophylaxis.including.atg.remains.standard.of.care.for.html?f=c_id%3D421540"
+  },
+  {
+    "number": 1062,
+    "title": "OPTIMIZE · Halbierte PTCy-Dosis bei MMUD-Transplantation nach RIC/NMA",
+    "diseases": [
+      "Myeloische Neoplasien",
+      "AML",
+      "GvHD"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "PTCy",
+      "GvHD-Prophylaxe"
+    ],
+    "summary": "Prospektive einarmige Phase II, RIC/NMA-Kohorte mit 89 Erwachsenen, darunter 88 mit 7/8-MMUD. Nach PTCy 25 mg/kg an Tag +3 und +4 plus Tacrolimus/MMF lebten an Tag +100 geschätzt 69,7 % ohne Grad-2/3-Infektion (90%-KI 60,8–76,9). Nach einem Jahr betrugen OS 88,7 %, NRM 5,7 % und moderate/schwere cGvHD 19 %. In der historischen ACCESS-Kohorte unter Standarddosis lag die cGvHD-Rate bei 10,9 %. Unterschiede bei Transplantatkonservierung und Kohortenauswahl erschweren den Dosisvergleich.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=689553",
+    "collections": []
+  },
+  {
+    "number": 2513,
+    "title": "VENTOGRAFT · Azacitidin, Venetoclax und geplante DLI beim Rezidiv nach Allo-HSCT",
+    "diseases": [
+      "AML",
+      "MDS"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Rezidivtherapie",
+      "DLI"
+    ],
+    "summary": "Prospektive multizentrische Phase I/II mit 54 Patienten. DLI waren bei fehlender aktiver GvHD vorgesehen. 61 % erhielten mindestens eine DLI. Die berichtete hämatologische Ansprechrate betrug 37,2 % (16/43 auswertbare Patienten), das mediane OS 11,7 Monate bei 10,8 Monaten medianem Follow-up. Neutropenie ab Grad 3 trat bei 48,2 % auf, aGvHD Grad II–IV bei 3,7 %. Die Ansprechzahlen der AML- und MDS-Untergruppen summieren sich im Abstract auf 15, die Autoren berichten insgesamt 16. Der Zusatznutzen von Venetoclax gegenüber Azacitidin/DLI bleibt in dieser einarmigen Studie offen.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=694388",
+    "collections": []
+  },
+  {
+    "number": 4194,
+    "title": "EBMT · Zusätzliches Melphalan zu Treosulfan/Fludarabin bei AML in CR1",
+    "diseases": [
+      "AML"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Konditionierung",
+      "Registeranalyse"
+    ],
+    "summary": "Propensity-gematchte EBMT-Analyse mit 439 Patienten, davon 124 mit Treo/Flu/Mel und 315 mit Treo/Flu. Mit zusätzlichem Melphalan betrug die 2-Jahres-NRM 21,5 % vs. 9,8 % (HR 2,44, 95%-KI 1,40–4,25). Das 2-Jahres-OS lag bei 64,9 % vs. 70,9 % (p=0,10), die Rezidivinzidenz bei 22,4 % vs. 31,7 % (p=0,14). Dazu kamen verzögertes Engraftment und häufigere aGvHD Grad III–IV. Variable Dosierungen, zentrumsabhängige Regimewahl und fehlende MRD-Daten begrenzen den Vergleich.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=682527",
+    "collections": []
+  },
+  {
+    "number": 4946,
+    "title": "DDX41-Keimbahnvarianten · Rezidivrisiko und Überleben mit und ohne Allo-HSCT",
+    "diseases": [
+      "AML",
+      "MDS"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Transplantationsindikation"
+    ],
+    "summary": "Retrospektive Einzentrumsstudie bei 194 Patienten mit pathogener oder wahrscheinlich pathogener DDX41-Keimbahnvariante. 52 wurden nach Erstlinientherapie transplantiert. Bei Respondern ≤75 Jahre lag die 2-Jahres-Rezidivinzidenz in der Landmark-Analyse mit vs. ohne Allo-HSCT bei 4 % vs. 48 % für AML und 7 % vs. 40 % für MDS. Das 5-Jahres-OS unterschied sich bei AML (80 % vs. 32 %, p<0,001). Bei MDS blieb der Unterschied statistisch unsicher (92 % vs. 51 %, p=0,21). Die Auswahl zur Transplantation begrenzt den Vergleich. Die ergänzende Blood-Arbeit untersucht eine separate transplantierte MDS-Kohorte.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=686962",
+    "supplementary_source": "https://pubmed.ncbi.nlm.nih.gov/42868258/",
+    "collections": []
+  },
+  {
+    "number": 5992,
+    "title": "PRECISION-T · Zwei Jahre nach Orca-T versus konventioneller Allo-HSCT",
+    "diseases": [
+      "AML",
+      "ALL",
+      "MDS",
+      "GvHD"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "GvHD-Prophylaxe",
+      "Transplantatmanipulation"
+    ],
+    "summary": "Post-hoc-Follow-up der randomisierten Phase III bei akuter Leukämie in Remission oder Hochrisiko-MDS nach myeloablativer Konditionierung und 8/8-Match. 89 Patienten erhielten Orca-T plus Tacrolimus, 94 unmanipulierte PBSC plus Tacrolimus/MTX. Nach zwei Jahren lebten 68 % vs. 17 % ohne moderate/schwere cGvHD (p<0,00001). Die NRM lag bei 6 % vs. 17 % (nominal p=0,025), das OS bei 84 % vs. 73 % (p=0,109). Ein direkter Vergleich mit PTCy fehlt. Ergänzend ist die begutachtete Primärpublikation verlinkt.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=689814",
+    "supplementary_source": "https://pubmed.ncbi.nlm.nih.gov/41385341/",
+    "collections": []
+  },
+  {
+    "number": 6042,
+    "title": "NFD-001 · Jüngere entferntere oder ältere erstgradig verwandte Haplo-Spender?",
+    "diseases": [
+      "Akute Leukämien",
+      "MDS"
+    ],
+    "methods": [
+      "Allo-HSCT",
+      "Spenderwahl"
+    ],
+    "summary": "Randomisierte offene Phase-III-Nichtunterlegenheitsstudie an acht chinesischen Zentren bei akuter Leukämie oder MDS. 234 Patienten wurden randomisiert, 232 waren auswertbar. Mit jüngeren (≤40 Jahre), nicht erstgradig verwandten Spendern betrug das 2-Jahres-OS 78,2 %, mit älteren (>50 Jahre) erstgradig verwandten Spendern 75,3 % (HR 0,93, 95%-KI 0,54–1,63). Die Autoren folgern Nichtunterlegenheit. Das Abstract nennt die vorab festgelegte Marge nicht, weshalb diese Schlussfolgerung anhand der berichteten Zahlen nur eingeschränkt prüfbar ist.",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688239",
+    "collections": []
+  }
+]
