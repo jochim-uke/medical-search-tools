@@ -785,5 +785,585 @@
         "text": "Erste Kuratierung der bestätigten und um Nachteile erweiterten Fragestellung. Mono-/GemOx-Daten, vor- versus nachapheretische Exposition und Toxizität getrennt bewertet. Frühere Studienfassungen zusammengeführt, relevante bestehende Archivbeiträge verknüpft und nicht verifizierbare Nenner/Schätzer ausdrücklich offengelassen."
       }
     ]
+  },
+  {
+    "slug": "car-t-zeitpunkt-rezidiviertes-follikulaeres-lymphom",
+    "entryId": "clinical:car-t-zeitpunkt-rezidiviertes-follikulaeres-lymphom",
+    "title": "Wann im Verlauf eines rezidivierten follikulären Lymphoms sollten wir eine CAR-T-Zelltherapie anstreben?",
+    "updated": "2026-12-02",
+    "tags": [
+      "Follikuläres Lymphom",
+      "CAR-T",
+      "POD24",
+      "Therapiesequenz",
+      "Bispezifika"
+    ],
+    "scope": "Erwachsene mit klassischem follikulärem Lymphom (FL, Studiengrade 1–3A) im Rezidiv. Schwerpunkt sind Behandlungsbedarf, Zeitpunkt der Vorstellung im Zelltherapiezentrum und Wahl der nächsten Linie in Deutschland unter EU-Zulassungsbedingungen. Stand 02.12.2026.",
+    "answer": "Bei einem behandlungsbedürftigen ersten Frührezidiv nach Immunchemotherapie sollte das Board die Histologie sichern und mit dem Zelltherapiezentrum bereits die Optionen für den nächsten Progress besprechen. Nach zwei systemischen Vorlinien würde ich CAR-T als nächste Therapie anstreben, wenn die letzte Behandlung kaum wirkte oder die Remissionen deutlich kürzer werden, die Erkrankung bis zur Infusion kontrollierbar erscheint und der Patient die Chance auf eine lange therapiefreie Zeit höher gewichtet als die Belastung der ersten Monate. Bei asymptomatischem Verlauf und geringer Last bleibt Beobachtung möglich. Bei Behandlungsbedarf sprechen ein langes Voransprechen, begrenzte Belastbarkeit oder fehlende Zeit bis zur Infusion eher für eine unmittelbar verfügbare Antikörpertherapie. Ein randomisierter Überlebensvorteil einer bestimmten Reihenfolge ist offen.",
+    "answerSources": [
+      "eha",
+      "eu",
+      "major",
+      "transcend",
+      "mosun",
+      "z22"
+    ],
+    "takeaways": [
+      {
+        "title": "Erstes Rezidiv: Wer braucht jetzt Therapie und eine neue Biopsie?",
+        "text": "Ein asymptomatisches Rezidiv mit geringer, stabiler Last kann weiter beobachtet werden. Bei POD24 (Progress innerhalb von 24 Monaten ab Beginn der ersten Immunchemotherapie), rascher Größenzunahme eines einzelnen Herdes, B-Symptomen oder unerklärtem LDH-Anstieg möglichst einen repräsentativen, im PET besonders aktiven Herd biopsieren. Bei nachgewiesener Transformation zum großzelligen Lymphom gelten dessen Therapiesequenz und Zulassungen. Bei bestätigtem indolentem FL sind insbesondere Symptome, Organbedrohung und krankheitsbedingte Zytopenien für den Behandlungsbedarf maßgeblich.",
+        "sources": [
+          "eha",
+          "pod",
+          "eu"
+        ]
+      },
+      {
+        "title": "Erstes frühes Rezidiv: Die Drittlinie schon bei Wahl der Zweitlinie mitdenken",
+        "text": "Bei POD24, primärer Refraktärität oder geringer hämatologischer Reserve lohnt sich die frühe Mitbeurteilung im Zentrum. Die Zweitlinie kann bei passender Vorbehandlung beispielsweise auf Lenalidomid und Rituximab (R²) mit Epcoritamab oder Tafasitamab aufbauen. Das Ansprechen und seine Dauer bestimmen, wie dringlich die Zelltherapie wird. Bei realistischer CAR-T-Perspektive vor erneutem Bendamustin Rücksprache halten. Nach CD19-gerichteter Vortherapie bei erneutem Progress CD19 am aktuellen Gewebe prüfen. Eine CAR-T-Therapie in zweiter Linie beim nicht transformierten FL gehört derzeit vor allem in Studien.",
+        "sources": [
+          "epcore",
+          "inmind",
+          "benda",
+          "eha",
+          "eu",
+          "transcend",
+          "z22"
+        ]
+      },
+      {
+        "title": "Ab Drittlinie: Bei wem würde ich CAR-T jetzt priorisieren?",
+        "text": "Für CAR-T sprechen eine erneute Behandlungsbedürftigkeit nach nur kurzem Ansprechen, eine Doppelrefraktärität gegen Anti-CD20 und Alkylans oder zunehmend kürzere Remissionen. Voraussetzungen sind ausreichende Organfunktion und Reserve, ein vertretbares Infektionsrisiko sowie eine realistische Chance, die Zeit bis zur Infusion zu überbrücken. Den Wunsch nach längerer therapiefreier Zeit gegen Akuttoxizität, Betreuungsaufwand und mögliche Spätfolgen abwägen. Bei rascher Progression unmittelbar Kontakt zum Zentrum aufnehmen und Verfügbarkeit, Apherese und Krankheitskontrolle gemeinsam klären. Als Größenordnung für die Vorplanung lagen in TRANSCEND FL ab der dritten Linie zwischen Apherese und Infusion median 50 Tage (IQR 42–56).",
+        "sources": [
+          "eha",
+          "eu",
+          "major",
+          "transcend",
+          "z5",
+          "elara",
+          "penn"
+        ]
+      },
+      {
+        "title": "Wann hat eine weitere Antikörpertherapie den größeren praktischen Wert?",
+        "text": "Nach mehrjähriger Remission mit weiter indolentem Verlauf, bei begrenzter Belastbarkeit oder wenn die Erkrankung sofort kontrolliert werden muss, spricht vieles für eine unmittelbar verfügbare Therapie. Ein zeitlich begrenztes Bispezifikum kann selbst mehrjährige therapiefreie Intervalle ermöglichen. Infektanamnese, Zytopenien, Step-up-Überwachung und Zahl der Termine gehören ebenso ins Gespräch wie die stationäre und ambulante Belastung von CAR-T. Bei unzureichendem Ansprechen oder einem erneuten frühen Progress unmittelbar zur Zelltherapiefrage zurückkehren.",
+        "sources": [
+          "major",
+          "ehr",
+          "mosun",
+          "epcore",
+          "eha",
+          "salvage"
+        ]
+      }
+    ],
+    "evidenceNote": "Die Gruppen beantworten unterschiedliche Entscheidungen. PFS umfasst Progression oder Tod, OS Tod jeder Ursache, TTNT die Zeit bis zur nächsten Behandlung gemäß jeweiliger Studienauswertung. CR und ORR beschreiben Ansprechen. Kaplan-Meier-Raten sind Schätzungen. Ein angegebenes KI ist ein 95%-Konfidenzintervall. Unterschiedliche Zeitnullpunkte, Ermittlungsverfahren und Populationen begrenzen Vergleiche zwischen Studien.",
+    "evidenceGroups": [
+      {
+        "title": "Vor der Linienwahl · Behandlungsbedarf, Histologie und EU-Indikation",
+        "studyIds": [
+          "eha",
+          "pod",
+          "eu",
+          "z22"
+        ]
+      },
+      {
+        "title": "Wie dauerhaft kann eine einmalige CAR-T-Therapie wirken?",
+        "studyIds": [
+          "transcend",
+          "z5",
+          "elara",
+          "penn"
+        ]
+      },
+      {
+        "title": "CAR-T oder Antikörpertherapie · direkte Kohortenvergleiche und Alternativen",
+        "studyIds": [
+          "major",
+          "ehr",
+          "mosun",
+          "epcore",
+          "inmind"
+        ]
+      },
+      {
+        "title": "Wie beeinflusst die heutige Entscheidung die nächste Linie?",
+        "studyIds": [
+          "benda",
+          "salvage"
+        ]
+      }
+    ],
+    "studies": [
+      {
+        "id": "eha",
+        "family": "eha",
+        "title": "EHA 2026 · Therapiealgorithmus im Rezidiv",
+        "publication": "Europäische Leitlinie · HemaSphere 2026",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Klassisches FL im ersten und in späteren Rezidiven. Empfehlungen berücksichtigen Behandlungsbedarf, Fitness, Vortherapie, Tempo und Präferenzen.",
+        "followUp": "Leitlinie mit Evidenzgraden, ohne eigene Verlaufskohorte.",
+        "efficacy": "Bei geringer Tumorlast ist Beobachtung auch im Rezidiv möglich. Bei frühem oder chemoresistentem Verlauf spricht die Leitlinie CAR-T als Option für dauerhafte Kontrolle an. Für viele andere Verläufe kommt eine Reihenfolge mit Bispezifikum zuerst infrage.",
+        "toxicity": "Beim frühen Progress künftige Apherese bei der Zweitlinienwahl berücksichtigen. Nach Anti-CD19-Therapie vor CD19-CAR-T die Expression erneut prüfen. Eine autologe Transplantation als Konsolidierung der Zweitlinie bleibt eine selektive Option, etwa bei fehlendem Zugang zu neueren Verfahren.",
+        "limitation": "Die Empfehlung beruht für die exakte Reihenfolge überwiegend auf nichtrandomisierten Daten und Expertenurteil.",
+        "links": [
+          {
+            "label": "EHA-Leitlinie im Volltext",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13680546/"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:08db37f61db12f292ecb196f08a5bbc0",
+            "label": "Leitlinie im Archiv"
+          },
+          {
+            "id": "pubmed:42903357",
+            "label": "Klinische Archivbesprechung"
+          }
+        ]
+      },
+      {
+        "id": "pod",
+        "family": "pod",
+        "title": "Frühprogress und Transformation · Freeman et al.",
+        "publication": "Retrospektive populationsbasierte Kohorte · Blood 2019",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "296 Patienten mit fortgeschrittenem FL nach Erstlinie Bendamustin/Rituximab mit Rituximab-Erhaltung. POD24 bei 13 %.",
+        "followUp": "Frühereignisse binnen 24 Monaten, Überleben als Zweijahresschätzung berichtet.",
+        "efficacy": "Bei 76 % der Frühprogressoren dokumentierten die Autoren eine Transformation. Bei den Frühprogressoren insgesamt betrug das geschätzte Zweijahres-OS 38 % (KI 20–55).",
+        "toxicity": "Die Biopsie eines klinisch verdächtigen oder besonders FDG-aviden Herdes kann die gesamte Therapiestrategie ändern.",
+        "limitation": "Die 76 % gelten für diese BR-behandelte Kohorte. Sie sind keine allgemeine Transformationsrate bei POD24 und kein Beleg für CAR-T in zweiter Linie.",
+        "links": [
+          {
+            "label": "Originalpublikation",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31300404/"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "eu",
+        "family": "eu",
+        "title": "EMA · früheste reguläre CAR-T-Linie beim indolenten FL",
+        "publication": "Europäische Produktinformationen · Zulassungsstand 02.12.2026",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "Erwachsene mit rezidiviertem oder refraktärem FL. Maßgeblich sind vorangegangene systemische Therapielinien.",
+        "followUp": "Regulatorische Einordnung.",
+        "efficacy": "Tisa-cel (Kymriah) und Liso-cel (Breyanzi) nach mindestens zwei systemischen Vorlinien, also ab Drittlinie. Axi-cel (Yescarta) nach mindestens drei, also ab Viertlinie.",
+        "toxicity": "Krankheitskontrolle während Herstellung und Zentrumstermine sind individuell zu prüfen. Die frühzeitige Vorstellung kann der zugelassenen Behandlungslinie vorausgehen.",
+        "limitation": "Die gesonderten LBCL-Indikationen betreffen andere histologische und klinische Situationen. Das bloße Vorliegen von POD24 ändert die FL-Zulassung nicht.",
+        "links": [
+          {
+            "label": "Breyanzi · Fachinformation 4.1",
+            "url": "https://www.ema.europa.eu/en/documents/product-information/breyanzi-epar-product-information_en.pdf"
+          },
+          {
+            "label": "Kymriah · Fachinformation 4.1",
+            "url": "https://www.ema.europa.eu/en/documents/product-information/kymriah-epar-product-information_en.pdf"
+          },
+          {
+            "label": "Yescarta · EMA-Indikation",
+            "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yescarta"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "z22",
+        "family": "z22",
+        "title": "ZUMA-22 · die offene Frage der frühen CAR-T-Therapie",
+        "publication": "Randomisierte Phase III · Studienregister NCT05371093",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "231 eingeschlossen. Axi-cel versus vorab gewähltes R², R-CHOP oder Bendamustin/Rituximab. Einschluss bei behandlungsbedürftigem POD24 nach erster Immunchemotherapie oder r/r FL nach mindestens zwei Vorlinien. Transformiertes FL ausgeschlossen.",
+        "followUp": "Register am 02.12.2026 aktiv, Rekrutierung beendet. Keine Ergebnisse im Register veröffentlicht.",
+        "efficacy": "Primärer Endpunkt ist das zentral beurteilte PFS ab Randomisierung, einschließlich der Wartezeit. Es liegt kein belastbarer Wirksamkeitsschätzer für die Boardentscheidung vor.",
+        "toxicity": "Sekundäre Endpunkte umfassen OS, Sicherheit und Lebensqualität.",
+        "limitation": "Auch mit Ergebnissen wäre ein Vergleich gegen heutige Bispezifika-Mono- oder Triplettherapie weiterhin indirekt. Zweitlinie und spätere Linien gesondert beurteilen.",
+        "links": [
+          {
+            "label": "Studienregister und Protokollendpunkte",
+            "url": "https://clinicaltrials.gov/study/NCT05371093"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "transcend",
+        "family": "transcend",
+        "title": "TRANSCEND FL · Liso-cel in zweiter und ab dritter Linie",
+        "publication": "Phase II · Nature Medicine 2024 und Blood 2026. Vierjahresdaten als vorab veröffentlichtes ASH-2026-Abstract 3577",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "2L-Hochrisikogruppe (POD24 und/oder modifizierte GELF-Kriterien): 25 apheresiert, 23 mit konformem Produkt behandelt und auswertbar. Ab 3L: 114 apheresiert, 107 behandelt. Für die spätere Wirksamkeitsauswertung 103 statt anfänglich 101, da zwei Ausgangs-PET nachträglich bestätigt wurden.",
+        "followUp": "Primäranalyse median 18,9 Monate über beide Linien. 3L+ nach 41,5 Monaten in der Dreijahrespublikation und 53,4 Monaten im Vierjahresabstract.",
+        "efficacy": "2L: 22/23 erreichten CR (96 %, KI 78,1–99,9). 3L+: ORR 97 % (92–99), CR 94 % (88–98). PFS mit 36 Monaten 68 % (58–76). Kongressupdate: 48-Monats-PFS 65 % (55–73,5), OS 82 % (73–88), Anteil ohne nächste Behandlung 72 % (62–80). PFS bei POD24 (n=57) 57 % (43–69), ohne POD24 (n=46) 75 % (59,5–85).",
+        "toxicity": "Im Supplement der Primäranalyse bei 107 Behandelten ab 3L median 50 Tage von Apherese bis Infusion (IQR 42–56). In beiden Linien zusammen CRS Grad ≥3 bei 1 % und neurologische Ereignisse Grad ≥3 bei 2 % von 130 Behandelten. Bis zum Vierjahresschnitt ab 3L Infektionen Grad ≥3 bei 14/107 und Zweitneoplasien bei 11/107.",
+        "limitation": "Alle Zeitstände derselben Studienfamilie. Die kleine einarmige Zweitliniengruppe rechtfertigt keine reguläre Vorverlagerung. Der POD24-Vergleich innerhalb des Liso-cel-Arms ist deskriptiv.",
+        "links": [
+          {
+            "label": "Primärpublikation",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38830991/"
+          },
+          {
+            "label": "Originalsupplemente · Download (Tabelle 1)",
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11333271/supplementaryFiles"
+          },
+          {
+            "label": "Dreijahres-Vollpublikation",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42462111/"
+          },
+          {
+            "label": "ASH 2026 · Originalabstract 3577",
+            "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=693343"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "z5",
+        "family": "z5",
+        "title": "ZUMA-5 · Axi-cel nach mehreren Vorlinien",
+        "publication": "Einarmige Phase II · Dreijahresanalyse Blood 2024, Fünfjahresanalyse JCO 2025",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "FL Grad 1–3A nach mindestens zwei Vorlinien. 127 mit FL eingeschlossen und apheresiert, 124 infundiert. Die Gesamtstudie von 159 Eingeschlossenen umfasste auch andere Histologien.",
+        "followUp": "FL-spezifisches medianes Follow-up ab Apherese 65,7 Monate.",
+        "efficacy": "Bei FL medianes PFS 57,3 Monate (KI 30,9 bis nicht schätzbar). Nach fünf Jahren PFS 49,8 % (39,8–59,0). Das explorative lymphomspezifische PFS, bei dem anderweitige Todesfälle zensiert werden, betrug nach fünf Jahren 64,0 %.",
+        "toxicity": "Infektionen, hämatologische Spättoxizität und konkurrierende Todesursachen sind für die Entscheidung bei einer indolenten Erkrankung relevant. Die späten Progressionsereignisse wurden selten.",
+        "limitation": "FL-spezifische Werte aus Abb. 1. Das PFS der gemischten Gesamtpopulation (62,2 Monate) darf dem FL-Subkollektiv nicht zugeschrieben werden. Kein Kontrollarm.",
+        "links": [
+          {
+            "label": "Fünfjahrespublikation und Abb. 1",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12622262/"
+          },
+          {
+            "label": "Dreijahrespublikation",
+            "url": "https://doi.org/10.1182/blood.2023021243"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:0bb9d376a6f2315dc8b55580debda04d",
+            "label": "ZUMA-5 · frühere Fassung"
+          }
+        ]
+      },
+      {
+        "id": "elara",
+        "family": "elara",
+        "title": "ELARA · Tisa-cel nach mehreren Vorlinien",
+        "publication": "Einarmige Phase II · Blood 2024. Fünfjahresdaten als ASH-2025- und Tandem-2026-Abstract",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "98 eingeschlossen, 97 infundiert, 94 für objektives Ansprechen in der primären Wirksamkeitsanalyse auswertbar. FL Grad 1–3A, stark vorbehandelte Population.",
+        "followUp": "Finales Kongressupdate median 61 Monate nach Infusion.",
+        "efficacy": "Im finalen Update ORR 86,2 %, CR 68,1 %. Bei allen 97 Infundierten Fünfjahres-PFS 46,0 % (KI 35,0–56,3), medianes PFS 53,2 Monate (18,2 bis nicht schätzbar), Fünfjahres-OS 74,1 % (63,0–82,3). Für POD24 Fünfjahres-PFS 41,1 %.",
+        "toxicity": "Im Update Zweitneoplasien bei 7/97. Infektionen nach dem ersten Jahr wurden bei 34 der 84 hierfür Beurteilbaren erfasst.",
+        "limitation": "Gleiche Studie über mehrere Berichte. Das Fünfjahres-PFS unter Personen mit erreichter CR ist auf Remission konditioniert und als Prognose für alle vor Apherese ungeeignet.",
+        "links": [
+          {
+            "label": "Begutachtetes ELARA-Update",
+            "url": "https://doi.org/10.1182/blood.2023021567"
+          },
+          {
+            "label": "Finales Fünfjahresabstract",
+            "url": "https://doi.org/10.1182/blood-2025-468"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:550e0a085912fae3fac9a85979213a04",
+            "label": "ELARA · begutachtetes Update"
+          }
+        ]
+      },
+      {
+        "id": "penn",
+        "family": "penn",
+        "title": "Penn-Kohorte · Was bedeutet zehn Jahre lymphomfrei?",
+        "publication": "Prospektive frühe CTL019-Kohorte · NEJM 2026",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "38 Behandelte mit r/r B-Zell-Lymphom, darunter 14 mit FL und 24 mit LBCL. Von ELARA unabhängige Studie (NCT02030834).",
+        "followUp": "Median 10,1 Jahre (Spanne 7,9–11,5).",
+        "efficacy": "Bei den 14 mit FL betrug das lymphomfreie Überleben nach zehn Jahren 47 % (KI 20–71). Das konventionelle Zehnjahres-PFS betrug 29 % (9–52), das OS 50 % (23–72). Lymphomfreies Überleben zählt Rezidiv oder lymphombedingten Tod ab Infusion.",
+        "toxicity": "In der gemischten 38er-Kohorte kumulative Zehnjahresinzidenz für Zweitmalignome 21 % und für Nichtrezidivmortalität 18 %. Die Werte sind nicht FL-spezifisch.",
+        "limitation": "Bei einzelnen Behandelten ist eine Remission über ein Jahrzehnt dokumentiert. Die kleine FL-Gruppe und das breite Konfidenzintervall lassen keine allgemeine Heilungsquote oder Aussage zur optimalen Therapielinie zu.",
+        "links": [
+          {
+            "label": "Zehnjahres-Vollpublikation",
+            "url": "https://doi.org/10.1056/NEJMoa2518035"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:cac0622258ea3d1a1a8a8d945a10034b",
+            "label": "Penn-Langzeitkohorte im Archiv"
+          }
+        ]
+      },
+      {
+        "id": "major",
+        "family": "major",
+        "title": "Major et al. · direkter Vergleich ab Drittlinie",
+        "publication": "17 US-Zentren · retrospektive Vollpublikation Blood Advances 2026. Vorbericht ASH 2025 mit 15 Zentren",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "228 Behandelte mit r/r FL ab 3L, 141 CAR-T und 87 CD20×CD3-Bispezifikum. Analyse nach genau zwei oder mindestens drei Vorlinien, einschließlich Propensity-Matching.",
+        "followUp": "Kontakttage im ersten Jahr. Mediane Beobachtungszeit nach Arm und stratifizierte PFS-HR mit KI im zugänglichen Publikationsabstract nicht beziffert.",
+        "efficacy": "Nach genau zwei Vorlinien medianes PFS mit CAR-T nicht erreicht versus 581 Tage mit Bispezifikum (p<0,0001). Nach mindestens drei Vorlinien nicht erreicht versus 584 Tage (p=0,0064). Im OS kein statistisch nachgewiesener Unterschied.",
+        "toxicity": "Im ersten Jahr nach zwei Vorlinien im Mittel 58 versus 44 Tage mit persönlichem Versorgungskontakt, nach mindestens drei Vorlinien 69 versus 49 (jeweils CAR-T zuerst). Dazu zählen ambulante Kontakte und stationäre Tage.",
+        "limitation": "CAR-T-Behandelte waren jünger und fitter, zugleich häufiger refraktär. Retrospektiver Vergleich ab Behandlung, ohne vollständigen Nenner aller ursprünglich Vorgestellten. Der frühere 209er-Bericht nutzt u. a. Mediane für Kontakttage. Für die Schlussfolgerung gilt der erweiterte Datensatz mit Mittelwerten.",
+        "links": [
+          {
+            "label": "Vollpublikation · PubMed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42962270/"
+          },
+          {
+            "label": "Früherer ASH-Bericht derselben Studienfamilie",
+            "url": "https://ashpublications.org/blood/article/146/Supplement%201/1798/548695"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "pubmed:42962270",
+            "label": "Archivbesprechung · CAR-T versus Bispezifika"
+          }
+        ]
+      },
+      {
+        "id": "ehr",
+        "family": "ehr",
+        "title": "Doddareddy et al. · Vergleich in elektronischen Versorgungsdaten",
+        "publication": "TriNetX · ASCO-Kongressabstract 2026, JCO Oncology Practice Suppl. 639",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "Nach Matching unter Berücksichtigung von 57 Merkmalen 434 mit CD20×CD3-Bispezifikum, 432 mit CAR-T. Klinische Details zu Therapielinie und Krankheitsdynamik begrenzt.",
+        "followUp": "Kein klarer gemeinsamer Zeithorizont für die angegebenen Überlebenswahrscheinlichkeiten im Abstract.",
+        "efficacy": "Roher Anteil mit Tod nach Matching 21,9 % unter Bispezifikum versus 29,2 % unter CAR-T (RR Bispezifikum/CAR-T 0,75, p=0,014). Das Abstract nennt für dieses RR kein KI und keine OS-HR.",
+        "toxicity": "Dokumentierte Hypogammaglobulinämie seltener unter Bispezifikum (25,1 % vs. 57,0 %, HR Bispezifikum/CAR-T 0,35, KI 0,24–0,50). Testhäufigkeit und Dokumentation können die Schätzung beeinflussen.",
+        "limitation": "Kodierungsbasierte Arznei- und Histologiezuordnung, unterschiedliche Behandlungsären und Indikationsbias denkbar. Der Mortalitätsbefund und die klinisch genauer definierte Kohorte von Major erlauben zusammen keine verlässliche Rangfolge für OS.",
+        "links": [
+          {
+            "label": "Originalabstract 639",
+            "url": "https://doi.org/10.1200/OP.2026.22.10_suppl.639"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "mosun",
+        "family": "mosun",
+        "title": "Mosunetuzumab · zeitlich begrenzte Alternative ab Drittlinie",
+        "publication": "Einarmige Phase II · Lancet Oncology 2022, Blood 2025. Fünfjahresupdate ASH 2025, Abstract 5352",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "90 mit FL Grad 1–3A nach mindestens zwei Vorlinien. Intravenöse Therapie, acht Zyklen bei CR, bei PR oder stabiler Erkrankung bis zu 17 Zyklen.",
+        "followUp": "Median 60,2 Monate im Fünfjahresabstract.",
+        "efficacy": "70/90 sprachen an, darunter 54/90 mit CR. Medianes PFS aller 90: 24,0 Monate (KI 12,0–53,2), Fünfjahres-PFS 36 % (25,3–47,7). Geschätzte Freiheit von nächster Behandlung nach fünf Jahren 51 % (39,8–61,8). Unter den 54 mit erreichter CR Fünfjahres-PFS 57 % (42,0–71,6).",
+        "toxicity": "Ohne individuelle Herstellung einsetzbar. Step-up-Dosierung, CRS und Infektionen mit einplanen. Therapiefreie Zeit ist auch mit dieser Option ein realistisches Ziel.",
+        "limitation": "Frühere Publikationen und Fünfjahresabstract berichten dieselbe Kohorte. Bei den späten Schätzungen nimmt die Zahl unter Beobachtung ab. Die PFS-Differenz zu separaten CAR-T-Studien ist kein Therapieeffekt.",
+        "links": [
+          {
+            "label": "Primärpublikation",
+            "url": "https://doi.org/10.1016/S1470-2045(22)00335-7"
+          },
+          {
+            "label": "Dreijahres-Vollpublikation",
+            "url": "https://doi.org/10.1182/blood.2024025454"
+          },
+          {
+            "label": "ASH-Fünfjahresabstract 5352",
+            "url": "https://ashpublications.org/blood/article/146/Supplement%201/5352/551836"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:e95348535c6c8ba4c15d39bc7d45af6e",
+            "label": "Primärpublikation im Archiv"
+          },
+          {
+            "id": "zotero:doi:6c651da97ba8eb41524175ed4c59fd5d",
+            "label": "Dreijahresbericht derselben Kohorte"
+          }
+        ]
+      },
+      {
+        "id": "epcore",
+        "family": "epcore",
+        "title": "EPCORE FL-1 · Epcoritamab plus R² ab dem ersten Rezidiv",
+        "publication": "Randomisierte offene Phase III · Lancet 2026, zusätzlich ASH-2026-Abstract 3550",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "488 nach mindestens einer vorausgegangenen Immunchemotherapie. Randomisiert 243 Epcoritamab + R² und 245 R², jeweils zeitlich begrenzt. Sicherheitskollektive 243 und 238.",
+        "followUp": "Median 14,8 Monate bei der publizierten Interimsanalyse.",
+        "efficacy": "Koprimäre Endpunkte ORR und PFS nach unabhängiger Begutachtung. ORR 95 % (KI 92–97) versus 79 % (74–84). PFS-HR für Epcoritamab + R² gegenüber R² 0,21 (0,14–0,31), geschätztes PFS nach 16 Monaten 85,5 % versus 40,2 %.",
+        "toxicity": "Unerwünschte Ereignisse Grad ≥3 bei 219/243 versus 161/238. EU-Fachinformation: schwerwiegende Infektionen bei 81/243 (33 %) im Tripletarm. Das regulatorische Merkmal „schwerwiegend“ ist von CTCAE-Schweregraden zu unterscheiden.",
+        "limitation": "Belegt den Zusatznutzen gegenüber R². CAR-T war kein Vergleichsarm. Der Zulassungshinweis der EHA-Leitlinie zu Epcoritamab + R² ist überholt: Abschnitt 4.1 der aktuellen EU-Fachinformation führt die Kombination für r/r FL auf. Das im ASH-2026-Abstract angekündigte längere Follow-up bleibt abzuwarten.",
+        "links": [
+          {
+            "label": "Phase-III-Publikation",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41371238/"
+          },
+          {
+            "label": "EMA · Produktinformation, Abschnitte 4.1 und 4.8",
+            "url": "https://www.ema.europa.eu/en/documents/product-information/tepkinly-epar-product-information_en.pdf"
+          },
+          {
+            "label": "ASH 2026 · Originalabstract 3550",
+            "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691186"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:fc0b2b0e2aad31d482111317f5bf5109",
+            "label": "EPCORE FL-1 im Archiv"
+          }
+        ]
+      },
+      {
+        "id": "inmind",
+        "family": "inmind",
+        "title": "inMIND · Tafasitamab plus R² ab dem ersten Rezidiv",
+        "publication": "Randomisierte doppelblinde Phase III · Lancet 2026, Vorbericht ASH 2024",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "548 mit r/r FL nach mindestens einer systemischen Vorlinie. Tafasitamab + R² (n=273) versus Placebo + R² (n=275).",
+        "followUp": "Medianes PFS-Follow-up 14,1 Monate bei der Primäranalyse.",
+        "efficacy": "Primärendpunkt PFS nach Prüfarzt. Median 22,4 Monate (KI 19,2 bis nicht schätzbar) versus 13,9 (11,5–16,4). HR für Tafasitamab + R² gegenüber Placebo + R² 0,43 (0,32–0,58).",
+        "toxicity": "Neutropenie zählte in beiden Armen zu den häufigsten Nebenwirkungen. Nach dieser CD19-gerichteten Therapie empfiehlt die EHA bei erneutem Progress vor CD19-CAR-T die CD19-Expression mittels Rebiopsie zu prüfen.",
+        "limitation": "Weitere randomisiert belegte Option vor oder anstelle einer späteren Zelltherapie. HR aus EPCORE FL-1 und inMIND dürfen weder gegeneinander noch gegen einarmige CAR-T-Daten als direkte Effekte ausgelegt werden.",
+        "links": [
+          {
+            "label": "Phase-III-Publikation",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41360064/"
+          },
+          {
+            "label": "EMA · Indikation und Sicherheit",
+            "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/minjuvi"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:26e754707f5f0fd250e6a7626d929881",
+            "label": "inMIND · Vollpublikation"
+          },
+          {
+            "id": "zotero:doi:f97a59afcd50209886b6bd30d1fa872d",
+            "label": "inMIND · früher Kongressbericht"
+          }
+        ]
+      },
+      {
+        "id": "benda",
+        "family": "benda",
+        "title": "Bendamustin vor CAR-T · FL-spezifische Versorgungsdaten",
+        "publication": "Retrospektive TriNetX-Kohortenanalyse · Transplantation and Cellular Therapy 2026",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Mit CD19-CAR-T behandeltes r/r FL. Nach Matching je 46 mit Bendamustin innerhalb eines Jahres vor Infusion versus länger zurückliegender Gabe. Separater Vergleich länger zurückliegend versus nie: je 52.",
+        "followUp": "Zweijahres-OS nach CAR-T-Infusion, Abstand bezogen auf die Infusion.",
+        "efficacy": "Bei kürzerem versus längerem Abstand Zweijahres-OS 40 % (KI 23–57) versus 68 % (51–81), Mortalitäts-HR 2,277 (1,117–4,644). Bei länger zurückliegender Gabe versus nie HR 1,045 (0,469–2,328).",
+        "toxicity": "Bei absehbarer Zelltherapie erhöht dies den Stellenwert der Abstimmung vor einer erneuten Bendamustingabe. Es fehlen Daten zu Patienten, die nach Bendamustin nie zur Infusion kamen.",
+        "limitation": "Nicht randomisiert, kleine Paare und Restkonfundierung durch aggressivere Verläufe. Ein Abstand von genau zwölf Monaten ist keine validierte Wartepflicht. Eine dringend angezeigte Strategie allein deswegen zu verzögern ist durch diese Daten nicht gestützt.",
+        "links": [
+          {
+            "label": "Originalpublikation und Abb. 2",
+            "url": "https://doi.org/10.1016/j.jtct.2026.07.039"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "pubmed:42556536",
+            "label": "Klinische Archivbesprechung"
+          },
+          {
+            "id": "zotero:doi:159b657cdb30e343fcc00b2a31500580",
+            "label": "Dieselbe Publikation im Literaturarchiv"
+          }
+        ]
+      },
+      {
+        "id": "salvage",
+        "family": "salvage",
+        "title": "Was bleibt nach CAR-T? · Rezidivbiopsie und Bispezifikum",
+        "publication": "Internationale Fünf-Zentren-Kohorte und ergänzende 18er-Serie · zwei begutachtete Arbeiten, Blood Cancer Journal 2026",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Fünf-Zentren-Kohorte: 92 CAR-T-behandelte FL Grad 1–3A, 27 mit Progress, 22 systemisch weiterbehandelt. Nach CAR-T-Rezidiv erhielten 9 ein CD20×CD3-Präparat, 8 waren auswertbar. Zweite Arbeit: 18 Personen mit Bispezifikum nach CAR-T.",
+        "followUp": "In der 92er-Kohorte median 24 Monate ab Infusion. Nach Beginn des Bispezifikums median 18,6 Monate in der ergänzenden 18er-Serie.",
+        "efficacy": "In der 92er-Kohorte Zweijahres-PFS ab CAR-T 65 % (KI 55–77). Nach Progress 7/8 Ansprechen auf das Bispezifikum, darunter 5/8 CR. In der 18er-Serie ORR 61 % (36–83), CR 39 % (17–64), medianes PFS 6,0 Monate (4,6 bis nicht erreicht).",
+        "toxicity": "Bei 8/18 nach CAR-T-Progress untersuchten Proben der 92er-Kohorte fehlte CD20. Eine erneute Biopsie kann Transformation und Zielantigen klären. Der Befund stammt aus einer selektierten Teilgruppe.",
+        "limitation": "Beide Serien beschreiben Behandelte mit verfügbaren Befunden. Überlappung nicht sicher auszuschließen, keine Addition. Sie belegen mögliche Aktivität nach CAR-T. Für CAR-T nach Bispezifikum und eine optimale Reihenfolge bleibt die FL-spezifische Evidenz begrenzt.",
+        "links": [
+          {
+            "label": "Fünf-Zentren-Kohorte",
+            "url": "https://doi.org/10.1038/s41408-026-01664-y"
+          },
+          {
+            "label": "Weitere Serie nach CAR-T",
+            "url": "https://doi.org/10.1038/s41408-026-01546-3"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "pubmed:43086237",
+            "label": "Archivbesprechung · FL nach CAR-T"
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      "POD24 ist ein prognostischer Marker. Die klinische Schwelle zur Vorstellung kann deshalb sinken. Ob gerade POD24 einen größeren relativen Nutzen von CAR-T gegenüber einem Bispezifikum vorhersagt, würde einen belastbaren Vergleich mit Interaktionstest erfordern. Auch die Dauer der letzten Remission ist eine Entscheidungshilfe ohne validierten CAR-T-Grenzwert.",
+      "Die klinische Wahl fällt vor der Apherese. Vergleiche ab Infusion bzw. erster Antikörpergabe erfassen Personen, die an Progress, Infekt oder fehlender Herstellbarkeit vorher scheitern, unvollständig. Matching kann nicht gemessene Unterschiede in Krankheitsdynamik, Fitness und Zugang zum Zentrum nicht ausgleichen.",
+      "Für das Gespräch über Langzeitnutzen PFS, lymphomspezifische Kontrolle und behandlungsfreie Zeit getrennt beziffern. Eine CR beschreibt zunächst die Remissionstiefe. Ein Plateau mit wenigen noch beobachteten Personen lässt für einzelne Patienten langfristige Kontrolle plausibel erscheinen, seine Höhe ist keine individuelle Heilungswahrscheinlichkeit.",
+      "Regime und Produkte haben unterschiedliche Toxizitätsfenster. US-amerikanische Kontakttage lassen sich nicht eins zu eins auf deutsche Versorgung übertragen. Eine Therapiepause nach einem zeitlich begrenzten Antikörperregime und ein langer Zeitraum ohne nächste Behandlung nach CAR-T sind beide patientenrelevant."
+    ],
+    "openQuestions": [
+      {
+        "question": "Verbessert eine frühe CAR-T-Therapie nach POD24 das Ergebnis gegenüber einer verfügbaren Zweitlinie?",
+        "trigger": "Neubewertung bei Veröffentlichung der randomisierten ZUMA-22-Analyse mit PFS ab Randomisierung, absoluten Ereignisraten, Nichtinfusionen, OS, Folgetherapien und getrennten Ergebnissen für die Zweitlinie. Kontrollregime und heutige Antikörperkombinationen einzeln einordnen.",
+        "sources": [
+          "z22",
+          "epcore",
+          "inmind",
+          "transcend"
+        ]
+      },
+      {
+        "question": "Welche Sequenz bietet ab Drittlinie mehr gute Zeit ohne Behandlung?",
+        "trigger": "Ein direkter prospektiver Vergleich oder ein Register ab gemeinsamer Therapieentscheidung mit Krankheitslast, Alter/Fitness, Bridging, Vorbehandlung, Nichtinfusionen, PFS2, Lebensqualität, Kontakttagen und OS könnte die Priorisierung ändern. Besonders fehlen Daten zu CAR-T nach modernem Bispezifikum in der Zweitlinie.",
+        "sources": [
+          "major",
+          "ehr",
+          "mosun",
+          "salvage"
+        ]
+      },
+      {
+        "question": "Wie stabil sind die späten Remissionen, und welche Risiken stehen ihnen gegenüber?",
+        "trigger": "Erneut bewerten bei begutachteter Vier- bis Fünfjahresanalyse von TRANSCEND FL, reiferen randomisierten Antikörperdaten oder belastbaren längeren Registerdaten zu Spätrezidiven, Nichtrezidivmortalität, Infektionen und Zweitneoplasien. Änderungen der EU-Indikation ändern die früheste reguläre Therapielinie.",
+        "sources": [
+          "transcend",
+          "penn",
+          "z5",
+          "elara",
+          "epcore",
+          "eu"
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "date": "2026-12-02",
+        "text": "Erstfassung. EU-Indikationen und EHA-Leitlinie abgeglichen, direkte Vergleichskohorten eingeordnet und Langzeitdaten aus ZUMA-5, ELARA, TRANSCEND FL und der separaten Penn-Kohorte geprüft. Vierjahreszahlen aus TRANSCEND FL als vorab veröffentlichtes ASH-Abstract gekennzeichnet."
+      }
+    ]
   }
 ]
