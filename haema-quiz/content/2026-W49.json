@@ -1,0 +1,561 @@
+{
+  "id": "2026-W49",
+  "title": "KW 49 · Dezember 2026",
+  "sets": [
+    {
+      "title": "Allo-Nachsorge & Kombinationstherapie",
+      "questions": [
+        {
+          "topic": "Allo-Tx · Eisenentlastung",
+          "question": "Nach erfolgreicher Allo-HCT ist ein Erwachsener dauerhaft transfusionsfrei, hat stabile normale Erythropoese und bestätigte relevante Eisenüberladung. Welche Aussage zur Eisenentlastung entspricht dem EBMT Handbook 2024?",
+          "correct": "C",
+          "hint": "Überlege, welche Möglichkeit die wiederhergestellte Eigenblutbildung eröffnet.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Eine Chelation bleibt unabhängig vom Blutbild der einzig mögliche Weg.",
+              "feedback": "Bei ausreichender Erythropoese kommt auch eine Phlebotomie infrage."
+            },
+            {
+              "value": "B",
+              "label": "Ohne weitere Transfusionen ist eine Eisenentlastung grundsätzlich unnötig.",
+              "feedback": "Gespeichertes Eisen verschwindet durch Transfusionsfreiheit nicht automatisch."
+            },
+            {
+              "value": "C",
+              "label": "Aderlässe sind bei ausreichender Erythropoese eine Alternative zur Chelation.",
+              "feedback": "Eine funktionierende Erythropoese ermöglicht die Eisenmobilisierung durch Aderlässe."
+            },
+            {
+              "value": "D",
+              "label": "Eine hohe Transferrinsättigung ist nach HCT ein gewünschtes Therapieziel.",
+              "feedback": "Angestrebt wird eine normale Transferrinsättigung, nicht eine persistierende Übersättigung."
+            }
+          ],
+          "explanation": "EBMT Handbook, 11.04.2024: Nach erfolgreicher HCT kann Phlebotomie bei effektiver Erythropoese eine Alternative zur Chelation sein. Dies ist eine individualisierte Nachsorgestrategie, kein randomisierter Beleg für einen universellen OS-Vorteil; Anämie und Verträglichkeit begrenzen die Anwendung.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024 · Kapitel 46: Iron Overload",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608313/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "Allo-Tx · Minor-ABO-Inkompatibilität",
+          "question": "Ein Empfänger mit Blutgruppe A erhält ein Allograft von einem Spender mit Blutgruppe O. Nach RIC tritt verzögert eine immunhämolytische Anämie auf. Welcher Mechanismus passt nach EBMT Handbook 2024 besonders gut?",
+          "correct": "A",
+          "hint": "Ordne die Richtung der Isoagglutinine den verbliebenen Erythrozyten zu.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Spender-B-Lymphozyten bilden Anti-A gegen verbliebene Empfängererythrozyten.",
+              "feedback": "Dies erklärt die verzögerte Hämolyse bei Minor-ABO-Mismatch, besonders nach RIC."
+            },
+            {
+              "value": "B",
+              "label": "Empfänger-B-Lymphozyten bilden Anti-O gegen neue Spendererythrozyten.",
+              "feedback": "Ein natürliches Anti-O in diesem Sinne existiert nicht."
+            },
+            {
+              "value": "C",
+              "label": "Empfänger-Anti-A zerstört ausschließlich erythroide Spenderprogenitoren.",
+              "feedback": "Der A-Empfänger hat regelhaft kein Anti-A; außerdem besitzt der O-Spender kein A-Antigen."
+            },
+            {
+              "value": "D",
+              "label": "Die ABO-Differenz verursacht einen isolierten Ausfall der Granulopoese.",
+              "feedback": "Der beschriebene Mechanismus richtet sich gegen Erythrozyten."
+            }
+          ],
+          "explanation": "EBMT Handbook 2024: Minor-ABO-inkompatible HCT kann durch Isoagglutinine aus Spender-B-Zellen eine verzögerte Hämolyse verursachen. Die Konstellation stützt den Mechanismus, ersetzt aber nicht Hämolyseabklärung und Immunhämatologie.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024 · Kapitel 24: Transfusion Support",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608283/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "CAR-T · CLL/SLL 2026",
+          "question": "Was untersuchte die 2026 publizierte Kombinationskohorte von TRANSCEND CLL 004 bei vorbehandelter CLL/SLL tatsächlich?",
+          "correct": "D",
+          "hint": "Achte auf den Zeitraum der BTK-Inhibition relativ zur CAR-T-Infusion.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Randomisierten Ersatz von Liso-cel durch Ibrutinib allein.",
+              "feedback": "Es gab in dieser offenen Phase-I/II-Kohorte keinen solchen randomisierten Kontrollarm."
+            },
+            {
+              "value": "B",
+              "label": "Ibrutinib ausschließlich während der Leukapherese, danach obligates Absetzen.",
+              "feedback": "Ibrutinib wurde über die Infusion hinaus fortgeführt."
+            },
+            {
+              "value": "C",
+              "label": "Liso-cel ausschließlich bei bisher unbehandelter CLL ohne Hochrisikogenetik.",
+              "feedback": "Die Patienten waren stark vorbehandelt; 98 % hatten Hochrisikozytogenetik."
+            },
+            {
+              "value": "D",
+              "label": "Liso-cel mit begleitendem Ibrutinib ab Einschluss bis mindestens Tag 90 nach Infusion.",
+              "feedback": "Das Protokoll sah Ibrutinib bis Tag 90 oder nach Ermessen länger vor."
+            }
+          ],
+          "explanation": "Blood, online 28.07.2026, Heft 12.11.2026: offene Phase-I/II-Kohorte, 56 behandelte R/R-CLL/SLL-Patienten, median fünf Vortherapien. Bei DL2 (n=51) CR/CRi 45 %, ORR 86 %. Ein additiver Nutzen von Ibrutinib gegenüber Liso-cel allein ist ohne randomisierten Vergleich nicht bewiesen.",
+          "sources": [
+            {
+              "title": "Wierda et al. · Blood 2026 · TRANSCEND CLL 004, Liso-cel plus Ibrutinib",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42520199/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "Lymphom · EPCORE DLBCL-3",
+          "question": "EPCORE DLBCL-3 (2026) randomisierte in Stufe 1 je 44 ältere, anthrazyklinungeeignete Erstlinienpatienten zu Epcoritamab allein oder plus Lenalidomid. Welcher Arm wurde für Stufe 2 ausgewählt?",
+          "correct": "B",
+          "hint": "Die Auswahl berücksichtigte sowohl komplette Remissionen als auch Verträglichkeit.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Die Kombination, weil ihre CR-Rate höher lag.",
+              "feedback": "Die CR-Rate lag unter Monotherapie bei 63,6 %, unter Kombination bei 45,5 %."
+            },
+            {
+              "value": "B",
+              "label": "Die Monotherapie, aufgrund günstigerer CR- und Sicherheitsbefunde.",
+              "feedback": "CR-Rate und Sicherheitsprofil führten zur Auswahl der Monotherapie."
+            },
+            {
+              "value": "C",
+              "label": "Beide Arme, weil formale Äquivalenz gezeigt worden war.",
+              "feedback": "Eine formale Äquivalenz wurde nicht gezeigt; expandiert wurde die Monotherapie."
+            },
+            {
+              "value": "D",
+              "label": "Keiner der Arme, weil in beiden keine CR auftrat.",
+              "feedback": "In beiden Armen wurden komplette Remissionen beobachtet."
+            }
+          ],
+          "explanation": "Lancet Haematology, online 12.06.2026: offene randomisierte Phase II, anthrazyklinungeeignete ältere Patienten (≥80 oder ≥75 Jahre mit relevanten Komorbiditäten). Stufe 1: CR 28/44 versus 20/44 zugunsten Monotherapie. Das ist weder ein Vergleich mit R-miniCHOP noch eine Aussage zu Epcoritamab/Lenalidomid in anderen Populationen.",
+          "sources": [
+            {
+              "title": "Vitolo et al. · Lancet Haematology 2026 · EPCORE DLBCL-3",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42285113/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "Supportivtherapie · Bispezifika",
+          "question": "Welche Infektionsaussage passt zu Stufe 1 von EPCORE DLBCL-3 (2026) bei älteren anthrazyklinungeeigneten Erstlinienpatienten?",
+          "correct": "A",
+          "hint": "Unterscheide das Fehlen zytotoxischer Chemotherapie von einer fehlenden Immunsuppression.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Schwere Infektionen blieben relevant und waren im Kombinationsarm numerisch häufiger.",
+              "feedback": "Infektionen Grad ≥3 betrafen 8/44 unter Monotherapie und 16/42 unter Kombination."
+            },
+            {
+              "value": "B",
+              "label": "Der Verzicht auf Chemotherapie verhinderte sämtliche schweren Infektionen.",
+              "feedback": "Auch unter Monotherapie wurden schwere Infektionen beobachtet."
+            },
+            {
+              "value": "C",
+              "label": "Lenalidomid halbierte die Rate schwerer Infektionen gegenüber Monotherapie.",
+              "feedback": "Die beobachtete Richtung war umgekehrt: etwa 18 % versus 38 %."
+            },
+            {
+              "value": "D",
+              "label": "Schwere Infektionen traten ausschließlich nach einer späteren ASCT auf.",
+              "feedback": "Die Infektionen wurden während der Studienbehandlung dieser Erstlinienpopulation erfasst."
+            }
+          ],
+          "explanation": "EPCORE DLBCL-3, Publikation 2026, Sicherheitskollektiv Stufe 1: Grad-≥3-Infektionen 18 % bei Epcoritamab allein und 38 % mit Lenalidomid. Kleine Gruppen und das spezielle geriatrische Kollektiv erlauben keine universelle Risikoschätzung für sämtliche Bispezifika-Regime.",
+          "sources": [
+            {
+              "title": "Vitolo et al. · Lancet Haematology 2026 · EPCORE DLBCL-3",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42285113/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Komplikationen & Grenzen der Übertragbarkeit",
+      "questions": [
+        {
+          "topic": "Allo-Tx · Lungenprophylaxe",
+          "question": "Welche Konsequenz stützt ALLOZITHRO (JAMA 2017) für die routinemäßige langfristige Azithromycin-Prophylaxe ab Konditionierungsbeginn bei Allo-HSCT wegen hämatologischer Malignome?",
+          "correct": "D",
+          "hint": "Trenne Primärprävention bei allen Transplantierten von der Behandlung einer bereits diagnostizierten Lungenerkrankung.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Sie sollte wegen besseren lungenfunktionsbezogenen Überlebens generell eingeführt werden.",
+              "feedback": "Das Überleben ohne Lungenfunktionsabfall fiel im Azithromycinarm ungünstiger aus."
+            },
+            {
+              "value": "B",
+              "label": "Sie ist aufgrund einer nachgewiesenen Rezidivsenkung besonders bei AML angezeigt.",
+              "feedback": "Die post-hoc analysierten Rezidive waren unter Azithromycin häufiger."
+            },
+            {
+              "value": "C",
+              "label": "Sie ersetzt die Lungenfunktionskontrollen in der Nachsorge.",
+              "feedback": "Die Studie begründet keinen Verzicht auf Lungenfunktionskontrollen."
+            },
+            {
+              "value": "D",
+              "label": "Sie wird durch die Studie nicht gestützt; es bestand ein ungünstiges Nutzen-Risiko-Signal.",
+              "feedback": "Die randomisierte Studie wurde wegen eines unerwarteten Rezidivsignals vorzeitig beendet."
+            }
+          ],
+          "explanation": "ALLOZITHRO: doppelblinde randomisierte Studie ab 16 Jahren, Azithromycin versus Placebo ab Konditionierung, JAMA 08.08.2017. Ungünstigerer primärer kombinierter Endpunkt und erhöhtes Rezidivsignal in post-hoc Analysen. Dies ist keine randomisierte Prüfung von FAM zur Therapie eines bereits bestehenden BOS.",
+          "sources": [
+            {
+              "title": "Bergeron et al. · JAMA 2017 · ALLOZITHRO",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5817485/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "Allo-Tx · PTLD-Diagnostik",
+          "question": "Nach Allo-HCT bestehen EBV-DNAämie und neue FDG-aktive Lymphknoten. Eine Biopsie ist sicher möglich. Welche Untersuchung sichert eine EBV-assoziierte PTLD als proven disease am besten ab?",
+          "correct": "B",
+          "hint": "Virämie und Gewebemanifestation beantworten unterschiedliche diagnostische Fragen.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Eine zweite positive EBV-PCR im Blut allein.",
+              "feedback": "Eine wiederholte DNAämie beweist keine lymphoproliferative Gewebeläsion."
+            },
+            {
+              "value": "B",
+              "label": "Histologie des betroffenen Gewebes mit geeignetem EBV-Nachweis, insbesondere EBER-ISH.",
+              "feedback": "Histopathologie und EBV-Nachweis im betroffenen Gewebe sichern die Diagnose."
+            },
+            {
+              "value": "C",
+              "label": "Eine hohe FDG-Aufnahme ohne Gewebeuntersuchung.",
+              "feedback": "FDG-Aufnahme ist nicht spezifisch genug für eine histologisch gesicherte PTLD."
+            },
+            {
+              "value": "D",
+              "label": "Ein neuer positiver EBV-IgG-Titer im Serum.",
+              "feedback": "Serologie ersetzt weder Histologie noch den Nachweis im Gewebe."
+            }
+          ],
+          "explanation": "EBMT Handbook 2024, Kapitel 45: Proven EBV-Erkrankung erfordert passende Organmanifestation und EBV-Nachweis im Gewebe; PTLD benötigt histopathologische Einordnung. Bei nicht möglicher Biopsie kann eine probable PTLD klinisch begründet werden; dringliche Behandlung darf dadurch nicht unangemessen verzögert werden.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024 · Kapitel 45: Posttransplant Lymphoproliferative Syndromes",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608296/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "Lymphom · Odronextamab nach CAR-T",
+          "question": "ELM-1 berichtete 2025 60 Patienten mit R/R-DLBCL nach CAR-T-Progression. Welche Aussage trifft die präspezifizierte Odronextamab-Kohorte?",
+          "correct": "C",
+          "hint": "Betrachte Ansprechen und die Art des Vergleichs getrennt.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Die Kohorte belegt einen randomisierten OS-Vorteil gegenüber Glofitamab.",
+              "feedback": "Es fehlte ein randomisierter Vergleichsarm."
+            },
+            {
+              "value": "B",
+              "label": "Eine vorausgegangene CAR-T-Refraktärität war ein Ausschlusskriterium.",
+              "feedback": "71,7 % waren gegenüber der vorherigen CAR-T-Therapie refraktär."
+            },
+            {
+              "value": "C",
+              "label": "Es gab relevante Aktivität nach CAR-T-Versagen, jedoch keinen randomisierten Therapievergleich.",
+              "feedback": "ORR 48,3 % und CR 31,7 % stützen Aktivität in dieser einarmigen Kohorte."
+            },
+            {
+              "value": "D",
+              "label": "Die berichtete ORR bezog sich ausschließlich auf Patienten ohne vorherige CAR-T.",
+              "feedback": "Alle 60 Patienten dieser Expansionskohorte waren nach CAR-T progredient."
+            }
+          ],
+          "explanation": "ELM-1, Blood 03.04.2025: einarmige Phase-I-Expansionskohorte nach CAR-T, n=60, median drei Vortherapien; ORR 48,3 %, CR 31,7 %, medianes PFS 4,8 Monate. Aktivität ist belegt, Überlegenheit gegenüber anderen Bispezifika oder eine optimale Sequenz nicht.",
+          "sources": [
+            {
+              "title": "Topp et al. · Blood 2025 · ELM-1 nach CAR-T",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39786390/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "Lymphom · AETHERA-Population",
+          "question": "Ein Patient mit cHL erhielt bereits Brentuximab Vedotin in der Erstlinie. Warum ist AETHERA (Lancet 2015) kein direkter randomisierter Beleg für BV-Konsolidierung nach seiner späteren ASCT?",
+          "correct": "A",
+          "hint": "Prüfe ein substanzbezogenes Ausschlusskriterium vor der Transplantation.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Patienten mit vorangegangener BV-Therapie waren ausgeschlossen.",
+              "feedback": "Vorherige BV-Behandlung war ein explizites Ausschlusskriterium."
+            },
+            {
+              "value": "B",
+              "label": "AETHERA untersuchte ausschließlich Patienten nach allogener HCT.",
+              "feedback": "Die Studie untersuchte die Konsolidierung nach autologer Transplantation."
+            },
+            {
+              "value": "C",
+              "label": "AETHERA untersuchte nur Patienten mit primär mediastinalem B-Zell-Lymphom.",
+              "feedback": "Eingeschlossen war klassisches Hodgkin-Lymphom mit erhöhtem Rezidivrisiko."
+            },
+            {
+              "value": "D",
+              "label": "AETHERA verglich BV mit Nivolumab statt mit Placebo.",
+              "feedback": "Der Vergleich war doppelblind gegen Placebo."
+            }
+          ],
+          "explanation": "AETHERA, randomisierte Phase III, Lancet 2015: BV-naive cHL-Patienten mit erhöhtem Risiko nach ASCT. Das Protokoll schloss vorheriges BV aus. Das begrenzt die direkte Übertragbarkeit auf heute BV-vorbehandelte Patienten; es beweist nicht automatisch Wirkungslosigkeit einer erneuten BV-Gabe.",
+          "sources": [
+            {
+              "title": "AETHERA · Originalprotokoll, NCT01100502",
+              "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCT01100502"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "Supportivtherapie · Thrombozytenrefraktärität",
+          "question": "Nach Allo-HCT bleibt der 1-h-CCI trotz wiederholter HLA-kompatibler Thrombozytenkonzentrate niedrig. Nichtimmune Ursachen sind sorgfältig ausgeschlossen. Welche zusätzliche immunhämatologische Abklärung empfiehlt das EBMT Handbook 2024?",
+          "correct": "C",
+          "hint": "HLA ist nicht das einzige mögliche Antigensystem auf Thrombozyten.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Ausschließlich erneute Bestimmung der ABO-Blutgruppe.",
+              "feedback": "ABO-Kompatibilität ist relevant, beantwortet aber die verbleibende HPA-Frage nicht."
+            },
+            {
+              "value": "B",
+              "label": "Verzicht auf weitere Antikörperdiagnostik bei HLA-Kompatibilität.",
+              "feedback": "HLA-kompatible Produkte schließen HPA-vermittelte Refraktärität nicht aus."
+            },
+            {
+              "value": "C",
+              "label": "Suche nach Antikörpern gegen humane Plättchenantigene (HPA).",
+              "feedback": "Bei fortbestehender Refraktärität trotz HLA-passender Produkte wird HPA-Antikörperscreening empfohlen."
+            },
+            {
+              "value": "D",
+              "label": "Bestimmung des CD19-Expressionsstatus im Knochenmark.",
+              "feedback": "CD19 ist kein entsprechendes Thrombozytenantigensystem."
+            }
+          ],
+          "explanation": "EBMT Handbook 2024: Nichtimmune Faktoren verursachen die Mehrzahl der Refraktäritäten. Wenn diese unwahrscheinlich sind und HLA-gematchte Produkte nicht helfen, sollen HPA-Antikörper untersucht werden. Ein einzelner niedriger Inkrementwert genügt nicht für die umfassende Diagnose.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024 · Kapitel 24: Transfusion Support",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608283/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "title": "Transplantationspraxis & moderne Evidenz",
+      "questions": [
+        {
+          "topic": "Allo-Tx · Uroprotektion",
+          "question": "Welche Komplikation adressieren Hydratation und Mesna bei hoch dosiertem Cyclophosphamid im Allo-HCT-Kontext primär? Maßstab: EBMT Handbook 2024.",
+          "correct": "B",
+          "hint": "Denke an den Metaboliten Acrolein und seinen Kontakt mit dem Urothel.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Die spätere BKPyV-Reaktivierung durch direkte Virushemmung.",
+              "feedback": "Mesna ist kein direkt gegen BKPyV wirksames Virostatikum."
+            },
+            {
+              "value": "B",
+              "label": "Die frühe chemisch-toxische Blasenschädigung durch Cyclophosphamidmetaboliten.",
+              "feedback": "Hydratation und Mesna reduzieren die urotoxische Belastung durch Acrolein."
+            },
+            {
+              "value": "C",
+              "label": "Die chronische CNI-assoziierte Nierenfunktionsminderung.",
+              "feedback": "Die Maßnahmen sind keine spezifische Therapie der chronischen CNI-Nephrotoxizität."
+            },
+            {
+              "value": "D",
+              "label": "Die EBV-assoziierte lymphoproliferative Erkrankung.",
+              "feedback": "Sie verhindern keine EBV-assoziierte PTLD."
+            }
+          ],
+          "explanation": "EBMT Handbook 2024, Kapitel 51: Hydratation und Mesna dienen der Prävention der frühen toxischen hämorrhagischen Zystitis bei hoch dosiertem Cyclophosphamid, auch PTCy. Sie beseitigen nicht das Risiko einer späteren virusassoziierten Zystitis; Hydratation muss an die Organfunktion angepasst werden.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024 · Kapitel 51: Haemorrhagic Cystitis",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608279/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "Allo-Tx · Erythrozytenauswahl",
+          "question": "Bei Major-ABO-inkompatibler Allo-HCT hat der Empfänger Blutgruppe O, der Spender A. In der frühen Phase bestehen noch Empfänger-Anti-A. Welche ABO-Gruppe ist für Erythrozytenkonzentrate passend?",
+          "correct": "D",
+          "hint": "Die Erythrozyten müssen gegenüber den noch vorhandenen Isoagglutininen verträglich sein.",
+          "options": [
+            {
+              "value": "A",
+              "label": "A, weil die Stammzellspende bereits erfolgt ist.",
+              "feedback": "A-Erythrozyten würden durch verbliebene Empfänger-Anti-A gefährdet."
+            },
+            {
+              "value": "B",
+              "label": "AB, weil AB-Erythrozyten universell kompatibel sind.",
+              "feedback": "AB-Erythrozyten tragen A- und B-Antigene; Universalplasma und Erythrozyten sind zu unterscheiden."
+            },
+            {
+              "value": "C",
+              "label": "B, um sowohl A als auch O zu vermeiden.",
+              "feedback": "B-Erythrozyten sind wegen Anti-B nicht kompatibel."
+            },
+            {
+              "value": "D",
+              "label": "O, unter zusätzlicher Beachtung der übrigen transfusionsmedizinischen Anforderungen.",
+              "feedback": "O-Erythrozyten sind in dieser Phase mit Empfänger und Spender ABO-kompatibel."
+            }
+          ],
+          "explanation": "EBMT Handbook 2024: Bei ABO-inkompatibler HCT müssen Erythrozyten mit Empfänger und Spender verträglich sein. Für O-Empfänger/A-Spender werden in der beschriebenen frühen Phase O-EK verwendet. Ein späterer Wechsel erfordert transfusionsmedizinische Freigabe anhand der tatsächlichen Umstellung.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024 · Kapitel 24: Transfusion Support",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608283/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "CAR-T · Vergleichsdaten 2026",
+          "question": "Eine TriNetX-Target-Trial-Emulation (26.09.2026; 1.070 R/R-LBCL-Patienten) verglich Axi-cel und Liso-cel. Wie ist das sekundäre zeitabhängige OS-Signal zugunsten Axi-cel einzuordnen?",
+          "correct": "A",
+          "hint": "Unterscheide die primären Gesamtanalysen von sekundären zeitabhängigen Auswertungen.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Als ergänzendes Signal bei nichtsignifikanten primären OS/EFS-Analysen und verbleibendem Confounding.",
+              "feedback": "Primäre IPTW-Analysen waren nicht signifikant; unterschiedliche Nachbeobachtung und Restconfounding begrenzen das sekundäre Signal."
+            },
+            {
+              "value": "B",
+              "label": "Als randomisierten Nachweis eines konstanten OS-Vorteils ab Infusion.",
+              "feedback": "Es handelte sich um retrospektive Routinedaten, nicht um Randomisierung."
+            },
+            {
+              "value": "C",
+              "label": "Als Nachweis, dass Liso-cel zu jedem Zeitpunkt die höhere Sterbehazard hat.",
+              "feedback": "Ein zeitabhängiges Signal rechtfertigt keine Aussage für jeden Zeitpunkt."
+            },
+            {
+              "value": "D",
+              "label": "Als Widerlegung sämtlicher zuvor publizierter Wirksamkeitsvergleiche.",
+              "feedback": "Ein einzelner Beobachtungsvergleich ersetzt keine Gesamtschau der Evidenz."
+            }
+          ],
+          "explanation": "Transplant Cell Ther, 26.09.2026: 709 Axi-cel, 361 Liso-cel; IPTW-OS-HR für Liso versus Axi 1,20 (95%-KI 0,87–1,66), EFS-HR 1,22 (0,89–1,67). Sekundär OS-HR nach 24 Monaten 1,76 (1,01–3,06). Die zeitabhängige Auswertung ist hypothesengenerierend; Gruppen hatten unterschiedliche Nachbeobachtung.",
+          "sources": [
+            {
+              "title": "Real-World Comparison of Axi-cel and Liso-cel · Transplant Cell Ther · 26.09.2026",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42800585/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "Lymphom · BV-Erhaltung 2026",
+          "question": "Eine retrospektive Blood-Advances-Analyse 2026 untersuchte 1.091 cHL-Patienten nach ASCT und bildete 608 gematchte Patienten ab. Welche Aussage trifft auf Patienten mit BV- oder PD-1-Vorbehandlung zu?",
+          "correct": "C",
+          "hint": "Beachte sowohl den beobachteten Effekt als auch die Präzision kleiner Subgruppen.",
+          "options": [
+            {
+              "value": "A",
+              "label": "BV-Erhaltung verbesserte in jeder vorbehandelten Subgruppe das PFS signifikant.",
+              "feedback": "Signifikante PFS-Vorteile wurden in diesen vorbehandelten Subgruppen nicht nachgewiesen."
+            },
+            {
+              "value": "B",
+              "label": "Die Studie randomisierte BV-Erhaltung gegen Beobachtung nach PD-1-Salvage.",
+              "feedback": "Die Therapiezuordnung war retrospektiv; Propensity-Matching ersetzt keine Randomisierung."
+            },
+            {
+              "value": "C",
+              "label": "Ein signifikanter PFS-Zusatznutzen war dort nicht nachweisbar; ein genereller Nullnutzen ist damit nicht bewiesen.",
+              "feedback": "Die Beobachtung unterstützt eine individualisierte Bewertung, bei teils breiten Konfidenzintervallen."
+            },
+            {
+              "value": "D",
+              "label": "Die Analyse schloss sämtliche Patienten mit neuartigen Vortherapien aus.",
+              "feedback": "244 Patienten hatten PD-1-Antikörper und 443 BV vor ASCT erhalten."
+            }
+          ],
+          "explanation": "Blood Advances, 09.06.2026, ASCT 2010–2022: retrospektiv, 1:1-Propensity-Matching. Kein signifikanter PFS-Vorteil von BV-Erhaltung in Subgruppen mit neuartigen Vortherapien; insbesondere günstige Ergebnisse nach PD-1-Salvage in CR. Restconfounding, kleine Subgruppen und kürzeres Follow-up nach PD-1 begrenzen allgemeine Weglass-Empfehlungen.",
+          "sources": [
+            {
+              "title": "Impact of novel therapies on posttransplantation BV maintenance · Blood Advances · 09.06.2026",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41894690/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "topic": "Evidenz · Seltene Toxizitäten",
+          "question": "In der einarmigen ELM-1-Kohorte nach CAR-T (Blood 2025) wurde bei 60 mit Odronextamab behandelten Patienten kein ICANS beobachtet. Welche Aussage ist methodisch korrekt?",
+          "correct": "B",
+          "hint": "Null beobachtete Ereignisse und ein Nullrisiko sind unterschiedliche Aussagen.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Ein ICANS-Risiko ist damit für diese Therapie ausgeschlossen.",
+              "feedback": "Eine endliche Stichprobe kann seltene Risiken nicht sicher ausschließen."
+            },
+            {
+              "value": "B",
+              "label": "Seltene Ereignisse bleiben möglich; nach der näherungsweisen Dreierregel liegt die obere 95%-Grenze bei etwa 5 %.",
+              "feedback": "Für null Ereignisse liefert 3/n hier 3/60 = 0,05 als Näherung."
+            },
+            {
+              "value": "C",
+              "label": "Die obere 95%-Grenze beträgt zwingend exakt 0 %.",
+              "feedback": "Eine obere Konfidenzgrenze ist bei endlicher Stichprobe größer als null."
+            },
+            {
+              "value": "D",
+              "label": "Die Beobachtung beweist eine niedrigere ICANS-Rate als bei jedem anderen Bispezifikum.",
+              "feedback": "Ein Vergleich mit anderen Therapien benötigt ein geeignetes Vergleichsdesign."
+            }
+          ],
+          "explanation": "ELM-1, Blood 2025: keine berichteten ICANS-Fälle unter 60 behandelten Patienten. Eigene methodische Anwendung der Dreierregel: 3/60≈5 %; die exakte einseitige binomiale 95%-Obergrenze beträgt 1−0,05^(1/60)≈4,87 %. Voraussetzung sind vergleichbare, vollständig beobachtete unabhängige Risiken; dies ersetzt keine Pharmakovigilanz.",
+          "sources": [
+            {
+              "title": "Topp et al. · Blood 2025 · ELM-1 nach CAR-T",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39786390/"
+            }
+          ],
+          "reviewed_at": "2026-12-03"
+        }
+      ]
+    }
+  ]
+}
