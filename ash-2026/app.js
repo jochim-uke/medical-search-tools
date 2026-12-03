@@ -1,4 +1,5 @@
 import {createCommentSection} from '../updates/comments.mjs';
+import {copyEntryButton,entryLink,setEntryInAddressBar} from '../updates/entry-links.mjs';
 const base = 'https://tjjtemvclcgqmuhlnumr.supabase.co';
 const headers = {apikey:'sb_publishable_ZYbal6vsT-gcmAHu-eugKw_h7Fif-1x', 'Content-Type':'application/json'};
 const $ = id => document.getElementById(id);
@@ -99,7 +100,10 @@ function render() {
     source.rel = 'noopener noreferrer';
     const heading = node('div','','ash-card-heading');
     heading.append(node('small','Abstract #'+entry.number),priorityControl(entry));
-    card.append(heading,node('h2',entry.title),tags,node('p',entry.summary),source);
+    const open = () => openComments(entry);
+    const title = node('h2','');
+    title.append(entryLink(entry.title,entry.number,open,'open-entry'));
+    card.append(heading,title,tags,node('p',entry.summary),source);
     if (entry.supplementary_source) {
       const additional = node('a','Ergänzende Quelle ↗');
       additional.href = entry.supplementary_source;
@@ -113,11 +117,8 @@ function render() {
     const matchingComment = words.length && thread.find(c => words.some(word => norm(c.author+' '+c.body).includes(word)));
     if (matchingComment) card.append(node('p','Kommentar · '+matchingComment.author+' · '+matchingComment.body.slice(0,300),'search-match'));
     const bottom = node('div','','entry-bottom');
-    const read = node('button','Lesen & kommentieren →','text-button');
-    read.type = 'button';
+    const read = entryLink('Lesen & kommentieren →',entry.number,open,'text-button');
     read.dataset.commentNumber = entry.number;
-    read.setAttribute('aria-haspopup','dialog');
-    read.onclick = () => openComments(entry);
     bottom.append(read);
     if (commentsLoaded) bottom.append(node('span',thread.length+(thread.length === 1 ? ' Kommentar' : ' Kommentare')));
     card.append(bottom);
@@ -194,6 +195,12 @@ async function refresh() {
     }
     $('retry').hidden = true;
     render();
+    const id = new URLSearchParams(location.search).get('entry');
+    if (id !== null && !$('comments-dialog').open) {
+      const entry = entries.find(item => String(item.number) === id);
+      if (entry) openComments(entry);
+      else $('entry-status').textContent = 'Dieser Beitrag ist im ASH-Archiv nicht verfügbar.';
+    }
   } catch {
     $('status').textContent = 'Beiträge konnten nicht geladen werden. Bitte erneut versuchen.';
     $('retry').hidden = false;
@@ -244,11 +251,18 @@ async function writeComment(action, payload) {
 
 async function openComments(entry) {
   const dialog = $('comments-dialog');
+  setEntryInAddressBar(entry.number);
+  $('entry-status').textContent = '';
   openCommentNumber = entry.number;
   $('comments-meta').textContent = 'Abstract #'+entry.number;
   $('comments-title').textContent = entry.title;
   $('comments-summary').textContent = entry.summary;
   $('comments-source').href = entry.source;
+  const additional = $('comments-additional');
+  additional.hidden = !entry.supplementary_source;
+  if (entry.supplementary_source) additional.href = entry.supplementary_source;
+  else additional.removeAttribute('href');
+  $('comments-permalink').replaceChildren(copyEntryButton(entry.number));
   const root = $('comment-section');
   root.replaceChildren(node('p','Kommentare werden geladen …'));
   if (!dialog.open) dialog.showModal();
@@ -271,6 +285,8 @@ async function openComments(entry) {
 
 $('comments-close').onclick = () => $('comments-dialog').close();
 $('comments-dialog').addEventListener('close', () => {
+  if ($('comments-dialog').open) return;
+  setEntryInAddressBar(null);
   const trigger = document.querySelector('[data-comment-number="'+openCommentNumber+'"]');
   openCommentNumber = null;
   trigger?.focus({preventScroll:true});

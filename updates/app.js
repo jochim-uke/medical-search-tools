@@ -1,4 +1,5 @@
 import {createCommentSection} from './comments.mjs';
+import {copyEntryButton,entryLink,setEntryInAddressBar} from './entry-links.mjs';
 import {sourceOptions,zoteroSaveUrl} from './zotero.mjs';
 import {categories,normalize,plain,selectEntries,splitReport,makeDraft} from './core.mjs';
 const API='https://tjjtemvclcgqmuhlnumr.supabase.co/functions/v1/update-archive-api';
@@ -93,7 +94,7 @@ $('#admin-login').onclick=()=>{message($('#login-status'),'');$('#login').showMo
 $('#login-form').addEventListener('submit',event=>{event.preventDefault();busy(event.submitter,async()=>{message($('#login-status'),'Anmeldung wird geprüft …');const result=await api('login',{password:$('#password').value,remember:$('#remember').checked});token=result.token;sessionStorage.removeItem('update-archive-token');localStorage.removeItem('update-archive-token');($('#remember').checked?localStorage:sessionStorage).setItem('update-archive-token',token);$('#password').value='';await load();if(!isAdmin)throw new Error('Die Admin-Sitzung konnte nicht bestätigt werden. Bitte erneut anmelden.');$('#login').close();message($('#login-status'),'');message($('#status'),'Als Admin angemeldet.',true);},$('#login-status'));});
 $('#show-password').onclick=()=>{const visible=$('#password').type==='password';$('#password').type=visible?'text':'password';$('#show-password').textContent=visible?'Ausblenden':'Anzeigen';$('#show-password').setAttribute('aria-pressed',String(visible));};
 $('#logout').onclick=()=>busy($('#logout'),async()=>{try{await api('logout');}catch(error){if(error.status!==401)throw error;}forget();render();message($('#status'),'Admin abgemeldet. Du kannst das Archiv weiter lesen und kommentieren.',true);});
-$('#refresh').onclick=()=>busy($('#refresh'),async()=>{await load();message($('#status'),'Archiv aktualisiert.',true);});
+$('#refresh').onclick=()=>busy($('#refresh'),async()=>{await load();message($('#status'),'Archiv aktualisiert.',true);openLinkedEntry();});
 function setCategory(value){
   category=value;
   if(value===zoteroCategory || location.hash==='#zotero'){
@@ -131,11 +132,12 @@ function render(){
   if(lastFilter!==filterKey){visibleEntries=60;lastFilter=filterKey;}
   for(const entry of shown.slice(0,visibleEntries)){
     const card=el('article','entry');card.dataset.priority=entry.priority;const main=el('div'),meta=el('div','meta');meta.append(el('span','badge',entry.category),el('span','',entryDate(entry)));
-    const h=el('h3');h.append(button(entry.title,()=>openEntry(entry.id),'open-entry'));main.append(meta,h,el('p','excerpt',plain(entry.body).slice(0,260)+(plain(entry.body).length>260?' …':'')));
+    const open=()=>openEntry(entry.id);
+    const h=el('h3');h.append(entryLink(entry.title,entry.id,open,'open-entry'));main.append(meta,h,el('p','excerpt',plain(entry.body).slice(0,260)+(plain(entry.body).length>260?' …':'')));
     const tags=el('div','tags');entry.tags.forEach(t=>tags.append(el('span','tag',t)));main.append(tags);
     const terms=normalize(f.query).split(/\s+/).filter(Boolean),noteHit=[entry.notes,...entry.comments.map(c=>`${c.author||''}: ${c.body}`)].find(t=>terms.length&&terms.some(q=>normalize(t).includes(q)));
     if(noteHit)main.append(el('p','search-match','Notiz / Kommentar: '+noteHit.slice(0,300)));
-    const bottom=el('div','entry-bottom');bottom.append(button('Lesen & kommentieren →',()=>openEntry(entry.id),'text-button'),zoteroButton(entry),el('span','',`${entry.comments.length} Kommentare`),el('span','',`${entry.clicks} Aufruftage`));if(entry.notes.trim())bottom.append(el('span','','Notiz vorhanden'));if(doiLink(entry))bottom.append(link('DOI öffnen ↗',entry.source_url));main.append(bottom);
+    const bottom=el('div','entry-bottom');bottom.append(entryLink('Lesen & kommentieren →',entry.id,open,'text-button'),zoteroButton(entry),el('span','',`${entry.comments.length} Kommentare`),el('span','',`${entry.clicks} Aufruftage`));if(entry.notes.trim())bottom.append(el('span','','Notiz vorhanden'));if(doiLink(entry))bottom.append(link('DOI öffnen ↗',entry.source_url));main.append(bottom);
     if(isAdmin){
       const deleteStatus=el('p');
       deleteStatus.setAttribute('role','status');
@@ -146,19 +148,23 @@ function render(){
   }
   if(shown.length>visibleEntries)$('#results').append(button('Weitere Meldungen anzeigen',()=>{visibleEntries+=60;render();},'secondary'));
 }
+function openLinkedEntry(){
+  const id=new URLSearchParams(location.search).get('entry');
+  if(id!==null&&!$('#detail').open)openEntry(id);
+}
 async function openEntry(id){
   if(!data.entries.some(entry=>entry.id===id)){
     message($('#status'),'Dieser Eintrag ist nicht mehr im Archiv verfügbar. Du kannst nach dem Titel oder der DOI suchen.');
     return;
   }
-  const url=new URL(location.href);url.searchParams.set('entry',id);history.replaceState(null,'',url);
+  setEntryInAddressBar(id);
   activeId=id;notesDirty=false;drawDetail();$('#detail').showModal();
   try{const result=await api('visit',{id});const entry=data.entries.find(e=>e.id===id);if(entry){entry.clicks=result.clicks;render();}}catch(error){if(activeId===id&&$('#detail').open)message($('#detail-status'),error.message);}
 }
 function drawDetail(){
   const entry=data.entries.find(e=>e.id===activeId);if(!entry)return;const root=$('#detail-content');root.replaceChildren();const status=el('p');status.id='detail-status';status.setAttribute('role','status');
   const meta=el('div','meta');meta.append(el('span','badge',entry.category),el('span','',entryDate(entry)));root.append(meta,el('h2','detail-title',entry.title));
-  const tools=el('div','detail-tools');tools.append(priorityControl(entry,status),zoteroButton(entry));if(entry.source_url&&entry.category!==clinicalCategory)tools.append(link(doiLink(entry)?'DOI öffnen ↗':'Originalquelle öffnen ↗',entry.source_url));root.append(tools,rich(entry.body),status);
+  const tools=el('div','detail-tools');tools.append(priorityControl(entry,status),copyEntryButton(entry.id),zoteroButton(entry));if(entry.source_url&&entry.category!==clinicalCategory)tools.append(link(doiLink(entry)?'DOI öffnen ↗':'Originalquelle öffnen ↗',entry.source_url));root.append(tools,rich(entry.body),status);
   const related=clinicalQuestions.filter(question=>question.entryId!==entry.id&&question.studies.some(study=>study.archiveEntries.some(source=>source.id===entry.id)));
   if(related.length){
     const section=el('section','detail-section');section.append(el('h3','','Klinische Einordnung'));
@@ -181,7 +187,7 @@ function drawDetail(){
 function closeDialog(dialog){if(dialog.id==='detail'&&notesDirty&&!confirm('Die Notiz wurde noch nicht gespeichert. Trotzdem schließen?'))return;dialog.close();if(dialog.id==='detail')notesDirty=false;}
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeDialog(document.getElementById(b.dataset.close)));
 $('#detail').addEventListener('cancel',event=>{event.preventDefault();closeDialog($('#detail'));});
-$('#detail').addEventListener('close',()=>{const url=new URL(location.href);url.searchParams.delete('entry');history.replaceState(null,'',url);});
+$('#detail').addEventListener('close',()=>{if(!$('#detail').open)setEntryInAddressBar(null);});
 window.addEventListener('beforeunload',event=>{if(notesDirty){event.preventDefault();event.returnValue='';}});
 $('#reports-open').onclick=()=>{const root=$('#reports-list');root.replaceChildren();for(const r of [...data.reports].sort((a,b)=>b.report_date.localeCompare(a.report_date))){const details=el('details','report-item');details.append(el('summary','',`${formatDate(r.report_date)} · ${r.title}`),rich(r.body));root.append(details);}$('#reports-dialog').showModal();};
 $('#import-open').onclick=()=>{$('#import-dialog').showModal();if(!$('#import-date').value)$('#import-date').value=new Date().toLocaleDateString('sv-SE');};
@@ -194,7 +200,6 @@ $('#save-import').onclick=()=>busy($('#save-import'),async()=>{if(!importReport)
 $('#login-form button[type="submit"]').disabled=false;
 Promise.all([load(),loadClinicalQuestions()]).then(()=>{
   message($('#status'),'');
-  const id=new URLSearchParams(location.search).get('entry');
-  if(id)openEntry(id);
+  openLinkedEntry();
 }).catch(error=>message($('#status'),error.message));
 if('serviceWorker' in navigator)navigator.serviceWorker.register('../service-worker.js',{updateViaCache:'none'}).catch(()=>{});
