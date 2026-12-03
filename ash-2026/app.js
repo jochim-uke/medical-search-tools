@@ -1,5 +1,6 @@
 import {createCommentSection} from '../updates/comments.mjs';
-import {copyEntryButton,entryLink,setEntryInAddressBar} from '../updates/entry-links.mjs';
+import {copyEntryButton,entryLink,setEntryInAddressBar} from '../updates/entry-links.mjs?v=2';
+import {createDiscussion} from '../updates/discussion.mjs';
 const base = 'https://tjjtemvclcgqmuhlnumr.supabase.co';
 const headers = {apikey:'sb_publishable_ZYbal6vsT-gcmAHu-eugKw_h7Fif-1x', 'Content-Type':'application/json'};
 const $ = id => document.getElementById(id);
@@ -253,6 +254,12 @@ async function openComments(entry) {
   const dialog = $('comments-dialog');
   setEntryInAddressBar(entry.number);
   $('entry-status').textContent = '';
+  if (!dialog.open || openCommentNumber !== entry.number) {
+    $('discussion').replaceChildren(createDiscussion({
+      id:entry.number, reference:'ASH 2026 · Abstract #'+entry.number, title:entry.title,
+      sources:[entry.source,entry.supplementary_source].filter(Boolean), body:entry.summary
+    }));
+  }
   openCommentNumber = entry.number;
   $('comments-meta').textContent = 'Abstract #'+entry.number;
   $('comments-title').textContent = entry.title;

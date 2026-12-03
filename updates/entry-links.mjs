@@ -1,4 +1,4 @@
-function entryHref(id) {
+export function entryHref(id) {
   const url = new URL('./', location.href);
   url.searchParams.set('entry', id);
   return url.href;

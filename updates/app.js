@@ -1,5 +1,6 @@
 import {createCommentSection} from './comments.mjs';
-import {copyEntryButton,entryLink,setEntryInAddressBar} from './entry-links.mjs';
+import {copyEntryButton,entryLink,setEntryInAddressBar} from './entry-links.mjs?v=2';
+import {createDiscussion} from './discussion.mjs';
 import {sourceOptions,zoteroSaveUrl} from './zotero.mjs';
 import {categories,normalize,plain,selectEntries,splitReport,makeDraft} from './core.mjs';
 const API='https://tjjtemvclcgqmuhlnumr.supabase.co/functions/v1/update-archive-api';
@@ -165,6 +166,10 @@ function drawDetail(){
   const entry=data.entries.find(e=>e.id===activeId);if(!entry)return;const root=$('#detail-content');root.replaceChildren();const status=el('p');status.id='detail-status';status.setAttribute('role','status');
   const meta=el('div','meta');meta.append(el('span','badge',entry.category),el('span','',entryDate(entry)));root.append(meta,el('h2','detail-title',entry.title));
   const tools=el('div','detail-tools');tools.append(priorityControl(entry,status),copyEntryButton(entry.id),zoteroButton(entry));if(entry.source_url&&entry.category!==clinicalCategory)tools.append(link(doiLink(entry)?'DOI öffnen ↗':'Originalquelle öffnen ↗',entry.source_url));root.append(tools,rich(entry.body),status);
+  root.append(createDiscussion({
+    id:entry.id, reference:'Hämatologie-Update-Archiv · '+entry.category, title:entry.title,
+    sources:sourceOptions(entry).slice(0,2).map(source=>source.url), body:entry.body
+  }));
   const related=clinicalQuestions.filter(question=>question.entryId!==entry.id&&question.studies.some(study=>study.archiveEntries.some(source=>source.id===entry.id)));
   if(related.length){
     const section=el('section','detail-section');section.append(el('h3','','Klinische Einordnung'));
