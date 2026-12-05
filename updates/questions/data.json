@@ -1365,5 +1365,618 @@
         "text": "Erstfassung. EU-Indikationen und EHA-Leitlinie abgeglichen, direkte Vergleichskohorten eingeordnet und Langzeitdaten aus ZUMA-5, ELARA, TRANSCEND FL und der separaten Penn-Kohorte geprüft. Vierjahreszahlen aus TRANSCEND FL als vorab veröffentlichtes ASH-Abstract gekennzeichnet."
       }
     ]
+  },
+  {
+    "slug": "second-infusion-cd19-car-t-lbcl",
+    "entryId": "clinical:second-infusion-cd19-car-t-lbcl",
+    "title": "Second Infusion CD19-CAR-T: Wie stark ist die Evidenz? Welche Protokolle sind publiziert?",
+    "updated": "2026-12-05",
+    "tags": [
+      "LBCL",
+      "DLBCL",
+      "CAR-T",
+      "Zweitinfusion",
+      "Axi-cel",
+      "Liso-cel",
+      "Retreatment",
+      "Zellkinetik"
+    ],
+    "scope": "Erwachsene mit großzelligem B-Zell-Lymphom (LBCL). Im Mittelpunkt stehen eine geplante zweite autologe CD19-CAR-T-Gabe, zusätzliche Zyklen bei Restkrankheit und ein Retreatment bei Progress. Stand 5. Dezember 2026, vor dem ASH-Vortrag zu ENCORE-1.",
+    "answer": "Eine zweite CD19-CAR-T-Infusion kann erneut expandieren und einzelne lang anhaltende Remissionen ermöglichen. Für einen zusätzlichen PFS- oder Überlebensnutzen gegenüber einer einmaligen Infusion ist die Evidenz sehr niedrig. ENCORE-1 liefert ein prospektives Machbarkeitssignal für die frühe Axi-cel-Zweitgabe. JCAR014 bietet die längste Nachbeobachtung. Bei Liso-cel brachte die geplante Tag-15-Gabe keinen erkennbar höheren Expansionspeak. Nach Rezidiv aus CR sprachen auf erneutes Liso-cel 3/16 Patienten an. Eine routinemäßige Dosisverdopplung oder ein produktspezifisches Standard-Retreatment lässt sich daraus nicht ableiten.",
+    "answerSources": [
+      "encore",
+      "ortiz",
+      "liso-early",
+      "liso-rel",
+      "zuma7"
+    ],
+    "takeaways": [
+      {
+        "title": "Was spricht für eine geplante zweite Gabe?",
+        "text": "Bei ENCORE-1 kam es nach der zweiten vollen Dosis bei 15/17 erneut zur Expansion. Unter den 20 doppelt Infundierten traten nach Gabe 2 weder CRS noch ICANS ab Grad 2 auf. Für die Therapieentscheidung ist der Nenner 26 entscheidend. Vier Patienten mit schwerem ICANS und zwei mit Infektion erhielten Gabe 2 nicht. Die 80 % beste CR und das 6-Monats-PFS von 68,9 % gelten für die ausgewählten 20 ab Tag 0.",
+        "sources": [
+          "encore",
+          "ortiz",
+          "liso-early"
+        ]
+      },
+      {
+        "title": "Wie belastbar sind die Langzeitdaten?",
+        "text": "Im JCAR014-Vergleich betrug die CR-Rate 41 % mit zwei und 42 % mit einer Infusion. Nach acht Jahren waren geschätzt 63 % versus 26 % der Remissionen anhaltend (p = 0,16). Das PFS aller jeweils ausgewerteten Patienten betrug 29 % versus 16 % (p = 0,54). Drei für die Doppelgabe vorgesehene Patienten wurden nach frühem Progress oder schwerer Toxizität der Einmalgabe-Gruppe zugerechnet. Das begünstigt die Doppelgabe im Vergleich.",
+        "sources": [
+          "ortiz"
+        ]
+      },
+      {
+        "title": "Was bedeutet ein CD19-positives Rezidiv fürs Board?",
+        "text": "Die Auswahl für ein Retreatment beginnt mit einer möglichst aktuellen Biopsie samt CD19-Beurteilung, dem Ansprechen auf Gabe 1 und dessen Dauer. In ZUMA-7 hatten alle acht erneut Behandelten zuvor angesprochen. Sechs erhielten später eine Stammzelltransplantation. ZUMA-1 und TRANSCEND zeigen, wie kurz erneute Remissionen trotz nachweisbarer Aktivität sein können. Bei primärer Refraktärität oder CD19-Verlust geben die selektierten Axi-cel-Kohorten kaum Orientierung.",
+        "sources": [
+          "zuma1",
+          "zuma7",
+          "liso-rel",
+          "gauthier",
+          "switch"
+        ]
+      },
+      {
+        "title": "Ist eine frühe PR schon ein Anlass zur Nachinfusion?",
+        "text": "In TRANSCEND waren zusätzliche Zyklen nach PR oder SD in frühen Protokollfassungen möglich. Eine belastbare CR-Konversionsrate durch diese Maßnahme ist nicht belegt. Nach Axi-cel allein konvertierten in ZUMA-1 auch ohne weitere Therapie 11/35 Patienten mit initialer PR und 12/25 mit initialer SD später in CR. Ein früher PET-Restbefund für sich trägt die Entscheidung zur Nachinfusion daher nicht.",
+        "sources": [
+          "liso-add",
+          "zuma1",
+          "uppsala"
+        ]
+      }
+    ],
+    "evidenceNote": "Bezugszeitpunkt, Zellprodukt, erneute Lymphodepletion (LD) und Ausfälle vor Gabe 2 unterscheiden sich. Remissionsdauer (DOR) bezieht sich auf Responder, PFS auf die angegebene Auswertungskohorte. Die genannten Dosierungen dokumentieren Studienprotokolle. Die CD8- und CD4-Komponenten einer regulären Liso-cel-Dosis bilden zusammen eine Behandlung.",
+    "evidenceGroups": [
+      {
+        "title": "Geplante frühe Zweitgabe vor dokumentiertem Progress",
+        "studyIds": [
+          "encore",
+          "ortiz",
+          "liso-early"
+        ]
+      },
+      {
+        "title": "Zusätzliche Gabe bei Restkrankheit oder abhängig vom Verlauf",
+        "studyIds": [
+          "liso-add",
+          "uppsala",
+          "hu",
+          "savoldo"
+        ]
+      },
+      {
+        "title": "Retreatment mit demselben Produkt bei Progress oder unzureichendem Ansprechen",
+        "studyIds": [
+          "zuma1",
+          "zuma7",
+          "liso-rel",
+          "gauthier",
+          "tisa"
+        ]
+      },
+      {
+        "title": "Produktwechsel, neue Konstrukte und allogene Protokolle",
+        "studyIds": [
+          "switch",
+          "jcar021",
+          "il18",
+          "allo",
+          "wang"
+        ]
+      }
+    ],
+    "studies": [
+      {
+        "id": "encore",
+        "family": "encore-1",
+        "title": "ENCORE-1 · Axi-cel an Tag 0 und Tag 7–14",
+        "publication": "Lee et al. · ASH 2026 #703, vorab veröffentlichtes Oral Abstract · Phase Ib, Stanford",
+        "peerReviewed": false,
+        "directSecondLine": true,
+        "population": "2L-Hochrisiko-LBCL mit LDH über Norm. 26 eingeschlossen, 20 erhielten Gabe 2. Bridging auf Steroide und/oder Bestrahlung begrenzt. Einmalige LD, Axi-cel in Standarddosis an Tag 0. Gabe 2 im Safety-Run-in 0,5 × 10⁶/kg (n = 3), danach 2 × 10⁶/kg (n = 17).",
+        "followUp": "Gabe 2 median Tag 10 (8–14). Datenschnitt 21.07.2026, medianes Follow-up 14 Monate.",
+        "efficacy": "Beste ORR 19/20 (95 %), CR 16/20 (80 %). Sechsmonats-PFS 68,9 % (95%-KI 51,0–93,2), OS 95 %. Zweiter Expansionsanstieg bei 15/17 unter voller Zweitdosis.",
+        "toxicity": "Nach Gabe 2 vier CRS Grad 1 und ein ICANS Grad 1, keine DLT binnen 28 Tagen. Vier Patienten erhielten wegen ICANS ≥3, zwei wegen aktiver Infektion keine zweite Infusion.",
+        "limitation": "Per-Protokoll ab Erstinfusion. Primärer Endpunkt DLT. Der Abstract berichtet für den sekundären 12-Monats-PFS-Endpunkt noch keinen Schätzwert. Das Interim-Abstract 2025 beschreibt dieselbe Studie.",
+        "links": [
+          {
+            "label": "ASH 2026 · Originalabstract #703",
+            "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691685"
+          },
+          {
+            "label": "Studienregister NCT05794958",
+            "url": "https://clinicaltrials.gov/study/NCT05794958"
+          },
+          {
+            "label": "ASH 2025 · Interimsanalyse #671",
+            "url": "https://ashpublications.org/blood/article/146/Supplement%201/671/551195/Double-dose-axicabtagene-ciloleucel-Axi-Cel-2-as"
+          },
+          {
+            "label": "ENCORE-1 im ASH-Archiv",
+            "url": "https://jochim-uke.github.io/medical-search-tools/ash-2026/?entry=703"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "ortiz",
+        "family": "fred-hutch-014",
+        "title": "JCAR014 · Tag 0 und Tag 14",
+        "publication": "Ortiz-Maldonado et al. · Haematologica 2026 · begutachtete Phase-I/II-Pilotkohorte",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "20 mit vorbereiteter Doppelgabe, 17 erhielten beide Infusionen. Darunter acht de novo/transformierte DLBCL, vier HGBCL, drei FL, zwei MCL. Je 2 × 10⁶ CAR⁺-Zellen/kg an Tag 0 und 14. LD vor Gabe 1.",
+        "followUp": "Achtjahresauswertung. Exploratorischer Vergleich mit 52 Patienten unter einer Infusion im selben Studienprogramm.",
+        "efficacy": "Bei doppelter Gabe ORR 8/17, CR 7/17. CR 41 % vs. 42 % bei Einmalgabe. Achtjahres-DOR unter Respondern 63 % (95%-KI 37–100) vs. 26 % (14–48), p = 0,16. Achtjahres-PFS 29 % vs. 16 %, p = 0,54. Reexpansion 16/17.",
+        "toxicity": "Nach Dosis 2 ein CRS Grad 2. Bei zwei Patienten verhinderte früher Progress die Zweitgabe, bei einem CRS Grad 4 mit Neurotoxizität Grad 3.",
+        "limitation": "Alle drei Ausfälle zählten in der Vergleichsanalyse zur Einmalgabe. Bulky Disease ≥5 cm bei 0/17 vs. 11/52. Der Vergleich ist explorativ und nicht randomisiert. JCAR014 ist ein akademisches Produkt.",
+        "links": [
+          {
+            "label": "Vollpublikation und Abbildungen",
+            "url": "https://doi.org/10.3324/haematol.2025.300321"
+          },
+          {
+            "label": "PubMed 42389828",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42389828/"
+          },
+          {
+            "label": "Vorbericht · Tandem 2025",
+            "url": "https://www.astctjournal.org/article/S2666-6367(25)00344-6/fulltext"
+          },
+          {
+            "label": "Studienregister NCT01865617",
+            "url": "https://clinicaltrials.gov/study/NCT01865617"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:740e34f45bed8ccacb2da703fe2094dd",
+            "label": "Vollpublikation im Update-Archiv"
+          }
+        ]
+      },
+      {
+        "id": "liso-early",
+        "family": "transcend",
+        "title": "TRANSCEND DL1D · Liso-cel an Tag 1 und 15",
+        "publication": "Abramson et al., Lancet 2020 · Ogasawara et al., Clin Pharmacol Ther 2022 · Primäranalyse",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Sechs Patienten im geplanten Zweidosis-Schema. Je 50 × 10⁶ CAR⁺-Zellen als Fixdosis, insgesamt 100 × 10⁶. Standard-LD im Studienprogramm Flu 30 mg/m² + Cy 300 mg/m² täglich über drei Tage vor Erstgabe.",
+        "followUp": "14 Tage Abstand. Keine erneute LD vor Tag 15. Zellkinetik mittels qPCR.",
+        "efficacy": "Nach Tag 15 kein abgrenzbar höheres Cmax. Das Studienprogramm verfolgte dieses Schema nicht weiter. Für zusätzlichen klinischen Nutzen gibt es aus dieser Gruppe keinen belastbaren Schätzer.",
+        "toxicity": "Aus sechs Behandelten lässt sich das zusätzliche Toxizitätsrisiko kaum beziffern.",
+        "limitation": "Entspricht insgesamt der nominellen Einzeldosis von 100 × 10⁶. Bei ENCORE-1 kam die volle zweite Dosis zur bereits vollständigen Erstgabe hinzu.",
+        "links": [
+          {
+            "label": "Ogasawara et al. · Originalanalyse, Abb. 4–5",
+            "url": "https://doi.org/10.1002/cpt.2561"
+          },
+          {
+            "label": "Abramson et al. · TRANSCEND-Hauptpublikation",
+            "url": "https://doi.org/10.1016/S0140-6736(20)31366-0"
+          },
+          {
+            "label": "Studienregister NCT02631044",
+            "url": "https://clinicaltrials.gov/study/NCT02631044"
+          },
+          {
+            "label": "EMA Assessment Report · Tabelle 57",
+            "url": "https://www.ema.europa.eu/en/documents/assessment-report/breyanzi-epar-public-assessment-report_en.pdf"
+          },
+          {
+            "label": "FDA Clinical Review · Dosierung",
+            "url": "https://www.fda.gov/media/146424/download"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:ef8bd8826dbab2433f39fa131a55d53d",
+            "label": "TRANSCEND im Update-Archiv"
+          }
+        ]
+      },
+      {
+        "id": "liso-add",
+        "family": "transcend",
+        "title": "TRANSCEND · zusätzlicher Zyklus bei PR oder SD",
+        "publication": "TRANSCEND NHL 001 · Protokoll und regulatorische Primärdokumente",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "Sieben Patienten erhielten in frühen Protokollfassungen bei PR oder SD als bestem Ansprechen nach der ersten Auswertung einen zusätzlichen Liso-cel-Zyklus.",
+        "followUp": "Ansprechabhängige Entscheidung nach dem ersten Restaging. Im weiteren Studienverlauf entfiel diese Option.",
+        "efficacy": "FDA und EMA weisen die sieben Patienten gesondert aus. Der primäre Wirksamkeitsendpunkt der Zulassungsanalyse berücksichtigte das Ansprechen vor dem zusätzlichen Zyklus. Eine verlässliche Rate zusätzlicher CR ist daraus nicht ableitbar.",
+        "toxicity": "Die Berichte liefern für diese sieben keine robuste eigenständige Sicherheitsschätzung.",
+        "limitation": "Ein verspätetes Ansprechen auf die Erstinfusion kann denselben Verlauf erzeugen. Diese sieben haben eine andere Indikation als die 16 Patienten mit Rezidiv aus CR.",
+        "links": [
+          {
+            "label": "EMA Assessment Report · Tabelle 57",
+            "url": "https://www.ema.europa.eu/en/documents/assessment-report/breyanzi-epar-public-assessment-report_en.pdf"
+          },
+          {
+            "label": "FDA Clinical Review · Dosierung",
+            "url": "https://www.fda.gov/media/146424/download"
+          },
+          {
+            "label": "Studienregister NCT02631044",
+            "url": "https://clinicaltrials.gov/study/NCT02631044"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "uppsala",
+        "family": "uppsala",
+        "title": "Uppsala · verlaufsabhängige Zweitgabe mit möglichem Gemcitabin",
+        "publication": "Sarén et al. · Clin Cancer Res 2023 · offene Phase II, NCT03068416",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "28 eingeschlossen, 24 erstinfundiert (21 DLBCL, zwei indolente NHL, eine ALL). 14 erhielten zwei Gaben eines akademischen CD19-CAR der dritten Generation, zehn eine. Je 2 × 10⁸ Zellen/m², LD nur vor der ersten Gabe. Das Register beschreibt unzureichendes Ansprechen oder Rezidiv nach initialem Ansprechen.",
+        "followUp": "Erstes Restaging nach einem Monat. Bei elf Patienten kamen zwei Gemcitabin-Gaben im Zusammenhang mit der Zweitinfusion hinzu.",
+        "efficacy": "Nur 4/14 zeigten einen erneuten Anstieg zirkulierender CAR-T-Zellen. Im Vergleich zwischen einer und zwei Gaben zeigte sich kein signifikanter PFS- oder OS-Unterschied.",
+        "toxicity": "Zehn Ausfälle vor Gabe 2 durch Zytopenien (4), CRS Grad 3 (2), klinische Verschlechterung (3) oder zu wenig Zellprodukt (1).",
+        "limitation": "Selektierte Gruppen, Begleittherapie und gemischte Histologien. Die publizierte ORR von 9/24 nach einem Monat bezieht sich auf den Verlauf ab Erstgabe.",
+        "links": [
+          {
+            "label": "Vollpublikation und Supplement",
+            "url": "https://doi.org/10.1158/1078-0432.CCR-23-0178"
+          },
+          {
+            "label": "Ergebnisse im europäischen Studienregister",
+            "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-004043-36/results"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "hu",
+        "family": "hu-2018",
+        "title": "Frühe DLBCL-Serie · zweite Gabe nach 3–10 Monaten",
+        "publication": "Hu et al. · ASH 2018 #5385 · Kongressabstract",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "Vier von acht Patienten mit r/r großzelligem B-Zell-Lymphom einschließlich eines PCNSL erhielten eine zweite Gabe akademischer autologer CD19-CAR-T-Zellen. Erste Gabe nach Flu/Cy, 0,7–6 × 10⁶/kg.",
+        "followUp": "Zweitinfusion 3–10 Monate nach Erstgabe, medianes Follow-up der Serie 8,5 Monate.",
+        "efficacy": "Eine CR und eine PR hielten an, ein DLBCL verbesserte sich von SD auf PR, ein PCNSL blieb in SD.",
+        "toxicity": "Berichtete Nebenwirkungen sind überwiegend für die gesamte Serie zusammengefasst.",
+        "limitation": "Kein einheitlicher Rezidivtrigger. Bestehende Remissionen zählen nicht als neue Antworten durch die Zweitgabe.",
+        "links": [
+          {
+            "label": "ASH-Originalabstract",
+            "url": "https://doi.org/10.1182/blood-2018-99-119100"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "savoldo",
+        "family": "baylor-early",
+        "title": "Baylor · frühe klinische Daten zur erneuten Expansion",
+        "publication": "Savoldo et al. · J Clin Invest 2011 · explorative klinische Studie",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Drei Patienten einer kleinen Lymphomstudie erhielten bei stabiler Erkrankung oder klinischem Nutzen sechs Wochen nach der ersten Infusion erneut autologe CD19-CAR-T-Zellen. Untersucht wurden parallel Produkte mit und ohne CD28-Kostimulation.",
+        "followUp": "Serielle qPCR nach den Infusionen.",
+        "efficacy": "Nach Gabe 2 erneut erkennbare Expansion der CD28-kostimulierten Zellen.",
+        "toxicity": "Die frühen Daten liefern keinen präzisen Schätzer für zusätzliche Toxizität heutiger Produkte.",
+        "limitation": "Historischer mechanistischer Befund. Keine separat auswertbare LBCL-Wirksamkeit der zweiten Gabe.",
+        "links": [
+          {
+            "label": "Savoldo et al. · Volltext und Abb. 2",
+            "url": "https://doi.org/10.1172/JCI46110"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "zuma1",
+        "family": "zuma-1",
+        "title": "ZUMA-1 · erneutes Axi-cel nach Progress",
+        "publication": "Locke et al. · ASCO 2020 #8012 · Retreatment-Subgruppe der prospektiven Studie, Kongressabstract",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "13 LBCL aus Kohorten 1–4, bei lokal fehlendem Hinweis auf CD19-Verlust und ohne vorangegangene dosislimitierende oder vergleichbare Toxizität. Erneut Konditionierung und 2 × 10⁶ CAR⁺-Zellen/kg. Bestes Voransprechen 6 CR, 6 PR und 1 SD.",
+        "followUp": "Mediane Dauer des ersten Ansprechens 96 Tage. Früherer Datenstand mit neun Patienten ist eine überlappende Teilmenge.",
+        "efficacy": "7/13 sprachen erneut an (54 %), davon vier CR und drei PR. Nach vorheriger CR 5/6 erneute Antworten, nach PR 2/6, nach SD 0/1. Mediane DOR nach Retreatment 81 Tage.",
+        "toxicity": "Neurologische Ereignisse Grad 3 nach Retreatment bei 3/13. Medianer Expansionspeak 4,3 vs. 66,1 genmarkierte Zellen/µl bei Gabe 1.",
+        "limitation": "Kleine, vorselektierte Kohorte. Bei neun früher dokumentierten Fällen stammten drei Zweitgaben aus dem ersten Lot und sechs aus einem zweiten Lot aus kryokonserviertem Ausgangsmaterial.",
+        "links": [
+          {
+            "label": "Retreatment-Ergebnisse · ASCO #8012",
+            "url": "https://doi.org/10.1200/JCO.2020.38.15_suppl.8012"
+          },
+          {
+            "label": "ZUMA-1 · publiziertes Studienprotokoll",
+            "url": "https://www.nejm.org/doi/suppl/10.1056/NEJMoa1707447/suppl_file/nejmoa1707447_protocol.pdf"
+          },
+          {
+            "label": "CADTH · frühere neun Retreatments, Tabelle 19",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK551998/"
+          },
+          {
+            "label": "Erstinfusion und verzögerte CR · Neelapu et al.",
+            "url": "https://doi.org/10.1056/NEJMoa1707447"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "zuma7",
+        "family": "zuma-7",
+        "title": "ZUMA-7 · Axi-cel erneut als dritte Linie",
+        "publication": "Post-hoc-Analyse von ZUMA-7 · Blood Advances 2024 · begutachtete Vollpublikation",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Acht Patienten nach 2L-Axi-cel, CR/PR beim ersten Restaging und späterer PD. Erneut studiengemäße LD und 2 × 10⁶/kg. Sieben erhielten den zweiten Beutel aus der ursprünglichen Herstellung, einer ein aus Material der Erstapherese erneut hergestelltes Produkt.",
+        "followUp": "Von erster Infusion bis zur ersten PD-Feststellung median 3,0 Monate (2,6–17,1). PFS-Auswertung ab Beginn der dritten Linie.",
+        "efficacy": "ORR 6/8 (75 %), CR 4/8 (50 %). Medianes PFS 3,5 Monate. Sechs erhielten im weiteren Verlauf eine Transplantation (fünf allo, eine auto). Alle sechs lebten am Datenschnitt.",
+        "toxicity": "Die separate Retreatment-Gruppe ist für eine zuverlässige Häufigkeitsschätzung schwerer Ereignisse zu klein.",
+        "limitation": "PFS wurde bei Transplantation im Ansprechen zensiert. Das Überleben lässt sich der zweiten Infusion allein nicht zuschreiben. Der ursprüngliche randomisierte Vergleich galt der Zweitlinie.",
+        "links": [
+          {
+            "label": "Volltext mit Retreatment, Fig. 2 und Supplement",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11302377/"
+          },
+          {
+            "label": "Studienregister NCT03391466",
+            "url": "https://clinicaltrials.gov/study/NCT03391466"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "liso-rel",
+        "family": "transcend",
+        "title": "TRANSCEND · erneutes Liso-cel nach Rezidiv aus CR",
+        "publication": "Ogasawara et al. · Clin Pharmacol Ther 2022 · Primäranalyse, ergänzt durch Übersicht 2026",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "16 Patienten mit Progress nach vorheriger CR und verfügbarer weiterer Dosis. Alle erhielten vor dem Retreatment erneut eine LD. Protokolloption auf allen Dosisstufen.",
+        "followUp": "Für die drei Responder wurden individuelle Remissionsdauern berichtet.",
+        "efficacy": "3/16 objektive Antworten (19 %, Investigator Assessment). DOR <1, 3 und 8 Monate. Cmax und AUC₀–₂₈ nach Retreatment lagen tendenziell unter den Werten nach Erstgabe.",
+        "toxicity": "Die kleine Kohorte erlaubt keine belastbare eigenständige Schätzung seltener schwerer Toxizität.",
+        "limitation": "Trotz vormaliger CR hielt keine der drei dokumentierten Antworten länger als acht Monate. Der Vergleich mit ZUMA-1 oder ZUMA-7 ist durch andere Auswahlkriterien und kleine Fallzahlen begrenzt.",
+        "links": [
+          {
+            "label": "Ogasawara et al. · Originalanalyse, Abb. 4–5",
+            "url": "https://doi.org/10.1002/cpt.2561"
+          },
+          {
+            "label": "Klinisch-pharmakologische Übersicht 2026",
+            "url": "https://doi.org/10.1007/s11523-026-01246-9"
+          },
+          {
+            "label": "EMA Assessment Report · Tabelle 57",
+            "url": "https://www.ema.europa.eu/en/documents/assessment-report/breyanzi-epar-public-assessment-report_en.pdf"
+          },
+          {
+            "label": "Studienregister NCT02631044",
+            "url": "https://clinicaltrials.gov/study/NCT02631044"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "gauthier",
+        "family": "fred-hutch-014",
+        "title": "Fred Hutch · CART2 nach Progress, Refraktärität oder unzureichender PR",
+        "publication": "Gauthier et al. · Blood 2021 · Analyse aus einer Phase-I/II-Studie",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "44 Patienten mit B-Zell-Malignomen, davon 21 aggressive NHL unterschiedlicher Histologien einschließlich DLBCL, Transformationen, Burkitt und MCL. Medianer Abstand im Gesamtkollektiv 2,3 Monate. Bei 82 % höhere Zellzahl als bei CART1.",
+        "followUp": "Unter den elf NHL-Respondern erhielten alle Flu/Cy vor beiden Infusionen, zehn eine Steigerung von 2 × 10⁶ auf 2 × 10⁷ Zellen/kg.",
+        "efficacy": "NHL-ORR 11/21 (52 %), davon 4/21 CR (19 %). Mediane DOR der NHL-Responder sechs Monate.",
+        "toxicity": "Im gesamten CART2-Kollektiv CRS ≥3 bei 9 %, Neurotoxizität ≥3 bei 11 %.",
+        "limitation": "Die Assoziation von Flu/Cy vor CART1 und höherer CART2-Dosis mit dem Ergebnis ist explorativ. Das Protokoll NCT01865617 umfasst auch die gesondert berichtete geplante Tag-14-Strategie. Die Nenner werden getrennt geführt.",
+        "links": [
+          {
+            "label": "Gauthier et al. · Vollpublikation",
+            "url": "https://doi.org/10.1182/blood.2020006770"
+          },
+          {
+            "label": "PubMed 32967009",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32967009/"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "tisa",
+        "family": "tisa-cases",
+        "title": "Tisa-cel · derselbe Herstellungsansatz im Spätrezidiv",
+        "publication": "EHA 2022 PB2210 · Einzelfallbericht",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "CD19-positives, aus einem splenischen MZL transformiertes LBCL, Rezidiv elf Monate nach Tisa-cel. Zweite Dosis aus derselben Apherese und Produktion nach erneuter LD, zusätzlich Pembrolizumab an Tag −27 und +20.",
+        "followUp": "Zum Berichtszeitpunkt CR seit über 15 Monaten nach Gabe 2.",
+        "efficacy": "Ein anhaltendes Ansprechen auf diese Behandlungssequenz ist dokumentiert. In der Zulassungsstudie JULIET wurde kein Patient erneut mit Tisa-cel behandelt.",
+        "toxicity": "Nach Gabe 2 kein CRS oder ICANS. Vor Retreatment geringere Tumorlast und niedrigere Entzündungsparameter.",
+        "limitation": "Einzelfall mit Checkpointblockade. Zusätzliche Fallliteratur von Leroy et al. ist unten verlinkt. Aus dem bibliographisch verifizierten Bericht wurden keine Ergebniszahlen übernommen.",
+        "links": [
+          {
+            "label": "EHA PB2210 · Originalabstract",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9431479/"
+          },
+          {
+            "label": "Leroy et al. · DLBCL-Fallliteratur, Leuk Lymphoma 2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38440954/"
+          },
+          {
+            "label": "Dokumentation zum JULIET-Protokoll",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7467403/"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "switch",
+        "family": "switch-cases",
+        "title": "Wechsel auf Axi-cel nach einem anderen CD19-Produkt",
+        "publication": "Blood Advances 2020 · DLBCL-Fallserie. Ergänzend Joseph et al., SITC 2022 · Einzelfall",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Drei DLBCL erhielten nach einem 4-1BB-Produkt (einmal Tisa-cel, zweimal akademisches CD19-CAR) Axi-cel. Intervall 92–193 Tage, alle drei erhielten zwischenzeitlich eine Bestrahlung.",
+        "followUp": "Die drei Patienten wurden bis zum erneuten Progress bzw. Tod verfolgt.",
+        "efficacy": "Eine CR mit PD an Tag 160, zweimal PD. Separater Kongressfall nach Tisa-cel mit verminderter Viabilität, Polatuzumab/Rituximab und anschließend Axi-cel mit Remission nach zwölf Monaten.",
+        "toxicity": "In der Dreierserie zweimal CRS Grad 1, kein ICANS nach Axi-cel.",
+        "limitation": "Ein Wechsel der Kostimulation sichert keinen erneuten Nutzen. Die Fallberichte eignen sich weder für eine Erfolgsquote noch für eine Rangfolge der Produkte.",
+        "links": [
+          {
+            "label": "Fallserie mit Einzeldaten · Tabelle 1",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7556120/"
+          },
+          {
+            "label": "Joseph et al. · SITC 2022 #233",
+            "url": "https://jitc.bmj.com/content/10/Suppl_2/A247"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "jcar021",
+        "family": "fred-hutch-021",
+        "title": "JCAR021 · neuer CD19-Binder nach kommerziellem CAR-T",
+        "publication": "Gauthier et al. · ASH 2023 #6860 und Tandem 2024 · Phase-II-Kongressberichte",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "Acht CD19-positive LBCL nach CR/PR auf Liso-cel (4), Axi-cel (3) oder Tisa-cel (1). Nach erneuter Flu/Cy-LD JCAR021 mit vollständig humanem Binder. Sechs erhielten 7 × 10⁶/kg, zwei nach Dosisreduktion 2 × 10⁶/kg.",
+        "followUp": "Zwischen erstem CAR-T und JCAR021 median 304 Tage. Evaluation an Tag 28.",
+        "efficacy": "3/8 Antworten, darunter 2 CR. Ein Patient starb in CR, bei beiden übrigen Respondern Progress binnen drei Monaten. Medianes OS 105 Tage.",
+        "toxicity": "Vier CRS Grad 1–2. Ein tödliches neurologisches Ereignis mit intrazerebraler Blutung.",
+        "limitation": "Vorzeitiges Studienende nach acht von geplanten 27 Patienten. Geprüft wurde der Wechsel des Konstrukts nach dokumentiertem Voransprechen.",
+        "links": [
+          {
+            "label": "ASH-Originalabstract",
+            "url": "https://doi.org/10.1182/blood-2023-181273"
+          },
+          {
+            "label": "Tandem-Bericht derselben Kohorte",
+            "url": "https://doi.org/10.1016/j.jtct.2023.12.241"
+          },
+          {
+            "label": "Studienregister NCT03103971",
+            "url": "https://clinicaltrials.gov/study/NCT03103971"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "il18",
+        "family": "penn-il18",
+        "title": "huCART19-IL18 · Produktwechsel und Retreatment mit dem neuen Produkt",
+        "publication": "Svoboda et al. · NEJM 2025, Phase I · Langzeitupdate ASH 2026 #2409",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "21 CD19-positive NHL, davon zwölf LBCL. 20/21 hatten konventionelle CD19-CAR-T erhalten. Untersucht wurde ein neues IL-18-sezernierendes CD19-Produkt. Bei klinischem Nutzen war später erneut huCART19-IL18 möglich.",
+        "followUp": "Primärbericht median 17,5 Monate, ASH-Update 43 Monate. Zweite Gabe von huCART19-IL18 bei sieben im Median nach 7,6 Monaten.",
+        "efficacy": "Nach erstem huCART19-IL18 betrug die 3-Monats-ORR 8/12 (67 %) beim LBCL und 17/21 (81 %) im Gesamt-NHL. Bei späterer Wiederholung desselben IL-18-Produkts waren im NEJM unter fünf Retreatments zwei dauerhafte CR bei LBCL dokumentiert. Im ASH-Update fünf Antworten unter sieben erneut Behandelten, vier CR (gemischte Histologien).",
+        "toxicity": "Das aktuelle Abstract berichtet keine unerwartete späte Toxizität. Die kleine Retreatment-Gruppe erlaubt keine präzise Zweitdosis-Sicherheitsrate.",
+        "limitation": "Erste IL-18-Gabe und spätere IL-18-Wiederholung sind unterschiedliche Therapieschritte. Die sieben sind eine selektierte Teilmenge mit vorausgegangenem Nutzen. Das Ergebnis lässt sich nicht auf Wiederholung eines Standardprodukts übertragen.",
+        "links": [
+          {
+            "label": "Svoboda et al. · NEJM",
+            "url": "https://doi.org/10.1056/NEJMoa2408771"
+          },
+          {
+            "label": "ASH 2026 #2409 · Langzeit- und Retreatment-Daten",
+            "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=694148"
+          },
+          {
+            "label": "Studienregister NCT04684563",
+            "url": "https://clinicaltrials.gov/study/NCT04684563"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:1d3d97452168f18b8e9f28afc77b96e0",
+            "label": "NEJM-Arbeit im Update-Archiv"
+          }
+        ]
+      },
+      {
+        "id": "allo",
+        "family": "allo-multidose",
+        "title": "Allogene CD19-CAR-T · ALPHA/ALPHA2 und CTX110",
+        "publication": "Zwei unabhängige Studienprogramme · J Clin Oncol 2025 und Blood Advances 2026 · Vollpublikationen",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Bei Cema-cel/ALLO-501 qualifizierten CR, PR oder SD an Tag 28 für eine Konsolidierung mit Anti-CD52 (ALLO-647, 30 mg) an Tag 29 und 120 × 10⁶ Zellen an Tag 30. Bei CTX110 sah das Zweidosis-Schema Infusionen an Tag 1 und 35 jeweils nach erneuter bzw. initialer Flu/Cy-LD vor.",
+        "followUp": "CTX110 untersuchte zusätzlich einen neuen Behandlungszyklus bei späterem Progress.",
+        "efficacy": "Bei CTX110 ähnliche Ansprechraten und mediane DOR 4,2 vs. 1,7 Monate in den explorativ verglichenen Doppel- und Einmalgabegruppen. Bei erneutem Zyklus nach Progress sprachen 6/9 an, vier in CR. Mediane DOR dieser sechs 4,8 Monate.",
+        "toxicity": "Erneute Immunsuppression und allogene Zellprodukte verändern das Risikoprofil.",
+        "limitation": "Zusätzliche Protokollbeispiele für eine Wiederholungsdosis. Unterschiedliche Ausgangsdosen, Konditionierung und Empfängerselektion begrenzen jede Übertragung auf Axi-cel oder Liso-cel.",
+        "links": [
+          {
+            "label": "ALPHA/ALPHA2 · Vollpublikation",
+            "url": "https://doi.org/10.1200/JCO-24-01933"
+          },
+          {
+            "label": "CTX110 · Vollpublikation",
+            "url": "https://doi.org/10.1182/bloodadvances.2026020123"
+          },
+          {
+            "label": "CTX110 · Originalprotokoll als PDF",
+            "url": "https://cdn.clinicaltrials.gov/large-docs/34/NCT04035434/Prot_000.pdf"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "wang",
+        "family": "wang-cocktail",
+        "title": "CD19/CD22-Cocktail · zweite Zelltherapie nach Versagen",
+        "publication": "Wang et al. · Cancer Immunol Immunother 2025 · retrospektive Vergleichsserie",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "61 B-NHL nach Versagen eines CD19/CD22-Cocktails, davon 27 mit zweiter CAR-T-Therapie und 34 mit anderer Salvage.",
+        "followUp": "Frühes Ansprechen an Tag 30. Kurze und unterschiedliche Nachbeobachtung.",
+        "efficacy": "Tag-30-ORR 8/27 vs. 2/34. Kein signifikanter PFS-Unterschied. Die unadjustierten EFS- und OS-Analysen fielen für die Gruppe ohne zweite Zellgabe günstiger aus.",
+        "toxicity": "Mehr infektionsbedingte Todesfälle in der Gruppe mit erneuter Zelltherapie.",
+        "limitation": "Mehrzielansatz und erhebliche Therapieselektion. Ein kausaler Schaden oder Nutzen einer autologen CD19-Monoprodukt-Zweitgabe lässt sich daraus nicht ableiten.",
+        "links": [
+          {
+            "label": "Wang et al. · Vollpublikation",
+            "url": "https://doi.org/10.1007/s00262-025-04001-7"
+          }
+        ],
+        "archiveEntries": []
+      }
+    ],
+    "interpretation": [
+      "ENCORE-1 vergleicht die klinischen Endpunkte nicht randomisiert. Der Vergleich mit historischen Kontrollen betrifft vor allem die Zellkinetik. Ein PFS ab Tag 0 nur bei Patienten, die Tag 7–14 in geeignetem Zustand erreicht haben, lässt sich nicht unmittelbar neben das PFS einer unselektierten Erstinfusionskohorte stellen.",
+      "Beim Vergleich von Zellkinetik sind Reexpansion nach vorheriger Kontraktion, maximale Konzentration (Cmax) und kumulative Exposition (AUC) unterschiedliche Messgrößen. Für JCAR014 war der Peak in beiden Kohorten ähnlich. Unter den AUC-Vergleichen war die späte CD4-AUC an Tag 14–30 nominal höher (p = 0,038). Ein zweiter Anstieg oder eine höhere AUC beweist noch keinen PFS-Gewinn. In TRANSCEND wurde die insgesamt verabreichte Dosis von 100 Millionen über zwei Termine verteilt. ENCORE prüfte eine zusätzliche Gabe zur vollen Standarddosis.",
+      "Für Retreatment nach Progress sind CD19-Status, vorherige Remission, verfügbare Zellreserve, Zeit bis zur Zweitgabe und Folgetherapie zentrale Selektionsfaktoren. Die Unterschiede zwischen 3/16 für Liso-cel und 6/8 für Axi-cel erlauben keinen Produktvergleich. Für den Vergleich mit anderen Salvagetherapien fehlen randomisierte Daten.",
+      "Recherche bis 05.12.2026 über PubMed, Verlagstexte und Supplemente, ASH/ASCO/EHA, Studienregister, FDA/EMA und die beiden lokalen Themenarchive. Suchbegriffe umfassten second infusion, reinfusion, retreatment, redosing, dose-dense, double dose, additional cycle und die Produktnamen. Kongressupdates derselben Studie sind gemeinsam verlinkt. Gemischte NHL-Kohorten sind als solche ausgewiesen. Für reine CD22-/CD20-Zielwechsel und über mehrere Tage fraktionierte Erstinfusionen gilt eine andere klinische Fragestellung."
+    ],
+    "openQuestions": [
+      {
+        "question": "Verbessert eine geplante zweite Axi-cel-Gabe das PFS ab Einschluss?",
+        "trigger": "Neubewertung nach Publikation des 12-Monats-PFS, der Verläufe aller 26 Eingeschlossenen und eines kontrollierten Vergleichs. Eine Randomisierung vor Gabe 1 würde auch klinisch relevante Ausfälle bis Gabe 2 erfassen.",
+        "sources": [
+          "encore",
+          "ortiz"
+        ]
+      },
+      {
+        "question": "Wer profitiert nach dokumentiertem CD19-positivem Rezidiv und wie dauerhaft?",
+        "trigger": "Benötigt werden produktspezifische Daten ab Retreatment-Entscheidung mit CD19-Status, Dauer der ersten Remission, Herkunft der zweiten Dosis, erneuter LD, DOR sowie Transplantationen und anderen Folgetherapien.",
+        "sources": [
+          "zuma1",
+          "zuma7",
+          "liso-rel",
+          "gauthier",
+          "il18"
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "date": "2026-12-05",
+        "text": "Erstfassung. ENCORE-1 bis ASH 2026 #703, die drei TRANSCEND-Situationen, JCAR014-Langzeitdaten und zusätzliche Salvage- und Konsolidierungsprotokolle quellenbezogen ausgewertet."
+      }
+    ]
   }
 ]
