@@ -1401,6 +1401,18 @@
         ]
       },
       {
+        "title": "Gibt es Zweitinfusionen ab Tag +30 ohne erneute Lymphodepletion?",
+        "text": "Ja. Ramos et al. behandelten vier Patienten mit DLBCL ab Woche 6 ohne erneute LD mit denselben akademischen CD19-CAR-T-Produkten. Auch in Uppsala lag das Zeitfenster bei Woche 4–6, ohne erneute LD. Für eine geplante späte Zweitgabe von Axi-cel oder Liso-cel ohne erneute LD fehlt ein belastbarer klinischer Wirksamkeitsnachweis. Das Axi-cel-Protokoll von Tu et al. für Tag 30–90 verwendete ausdrücklich erneut Flu/Cy.",
+        "sources": [
+          "ramos",
+          "savoldo",
+          "uppsala",
+          "tu-axi",
+          "liso-early",
+          "liso-rel"
+        ]
+      },
+      {
         "title": "Wie belastbar sind die Langzeitdaten?",
         "text": "Im JCAR014-Vergleich betrug die CR-Rate 41 % mit zwei und 42 % mit einer Infusion. Nach acht Jahren waren geschätzt 63 % versus 26 % der Remissionen anhaltend (p = 0,16). Das PFS aller jeweils ausgewerteten Patienten betrug 29 % versus 16 % (p = 0,54). Drei für die Doppelgabe vorgesehene Patienten wurden nach frühem Progress oder schwerer Toxizität der Einmalgabe-Gruppe zugerechnet. Das begünstigt die Doppelgabe im Vergleich.",
         "sources": [
@@ -1442,6 +1454,8 @@
         "title": "Zusätzliche Gabe bei Restkrankheit oder abhängig vom Verlauf",
         "studyIds": [
           "liso-add",
+          "ramos",
+          "tu-axi",
           "uppsala",
           "hu",
           "savoldo"
@@ -1608,6 +1622,58 @@
         "archiveEntries": []
       },
       {
+        "id": "ramos",
+        "family": "baylor-2g-3g",
+        "title": "Baylor · zweite Gabe ab Woche 6 ohne erneute Lymphodepletion",
+        "publication": "Ramos et al. · Molecular Therapy 2018 · Phase I",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Vier Patienten mit DLBCL erhielten dieselbe Dosis der beiden gleichzeitig infundierten akademischen autologen CD19-CAR-T-Produkte zweiter und dritter Generation ein zweites Mal. Tabelle 2 nennt einen Patienten mit de novo DLBCL und drei mit transformiertem follikulärem Lymphom (Nr. 1, 2, 12 und 13).",
+        "followUp": "Die Erstinfusion bei aktiver Erkrankung erfolgte nach Lymphodepletion. Ab sechs Wochen (≥42 Tage) erlaubte das Protokoll bei mindestens stabiler Erkrankung eine weitere Gabe ohne erneute Lymphodepletion.",
+        "efficacy": "Nach Gabe 2 fiel die Spitzenexpansion geringer aus als nach Gabe 1 (Abb. 1D). Patient 2 hatte bereits beim Restaging sechs Wochen nach Gabe 1 eine CR.",
+        "toxicity": "Die Auswertung berichtet keine eigene Toxizitätsrate für die vier Zweitinfusionen.",
+        "limitation": "Vier selektierte Patienten, zwei gleichzeitig infundierte Konstrukte, keine Kontrollgruppe. Der eigenständige Beitrag der Zweitinfusion zur Remission bleibt offen.",
+        "links": [
+          {
+            "label": "Ramos et al. · Vollpublikation, Tabelle 2 und Abbildung 1D",
+            "url": "https://doi.org/10.1016/j.ymthe.2018.09.009"
+          },
+          {
+            "label": "PubMed 30309819",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30309819/"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "tu-axi",
+        "family": "guangzhou-axi",
+        "title": "Guangzhou · Axi-cel an Tag 30–90 nach erneuter Flu/Cy-Lymphodepletion",
+        "publication": "Tu et al. · EHA 2026 PF1248 und ASH 2026 #1917 · prospektive einarmige Studie, NCT06902012",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "Erwachsene mit R/R LBCL und PET-PR oder ctDNA-positiver PET-CR innerhalb von 60 Tagen nach Axi-cel. Vor der zweiten Axi-cel-Dosis von 2 × 10⁶ Zellen/kg zwischen Tag 30 und 90 wurde erneut Flu/Cy gegeben.",
+        "followUp": "Bis 30.07.2026 elf Patienten zweimal infundiert, neun auswertbar. Medianes Follow-up nach zweiter Gabe 7,7 Monate. EHA PF1248 berichtete zuvor sieben Patienten derselben Studie.",
+        "efficacy": "Von vier initial ctDNA-positiven Patienten in PET-CR waren nach drei Monaten alle in ctDNA-negativer CR. Von fünf Patienten in PR erreichten zwei eine ctDNA-negative CR, einer blieb in ctDNA-negativer PR und zwei hatten einen frühen Progress.",
+        "toxicity": "Nach Gabe 2 CRS Grad 1 bei 3/9, kein ICANS. Neutropenie Grad 4 bei 6/9 und Thrombozytopenie Grad 3–4 bei 3/9.",
+        "limitation": "Kongressdaten, neun auswertbare Patienten und kein Kontrollarm. Eine verzögerte Response auf Gabe 1 und der Beitrag der zweiten Konditionierung lassen sich von der Wirkung der Zweitinfusion nicht trennen.",
+        "links": [
+          {
+            "label": "ASH 2026 · Originalabstract #1917",
+            "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691222"
+          },
+          {
+            "label": "EHA 2026 · Originalabstract PF1248 (PDF)",
+            "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.eha/temp/eha26_abstract/PF1248.pdf"
+          },
+          {
+            "label": "Studienregister NCT06902012",
+            "url": "https://clinicaltrials.gov/study/NCT06902012"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
         "id": "uppsala",
         "family": "uppsala",
         "title": "Uppsala · verlaufsabhängige Zweitgabe mit möglichem Gemcitabin",
@@ -1615,7 +1681,7 @@
         "peerReviewed": true,
         "directSecondLine": false,
         "population": "28 eingeschlossen, 24 erstinfundiert (21 DLBCL, zwei indolente NHL, eine ALL). 14 erhielten zwei Gaben eines akademischen CD19-CAR der dritten Generation, zehn eine. Je 2 × 10⁸ Zellen/m², LD nur vor der ersten Gabe. Das Register beschreibt unzureichendes Ansprechen oder Rezidiv nach initialem Ansprechen.",
-        "followUp": "Erstes Restaging nach einem Monat. Bei elf Patienten kamen zwei Gemcitabin-Gaben im Zusammenhang mit der Zweitinfusion hinzu.",
+        "followUp": "Die PET-Begleitanalyse derselben Studie beschreibt Gabe 2 nach vier bis sechs Wochen (Tag 28–42). Zehn von 16 Patienten dieser überlappenden Teilkohorte erhielten zwei Gaben. Wie viele genau ab Tag +30 behandelt wurden, ist nicht angegeben. In der Gesamtkohorte erhielten elf Patienten nach Gabe 2 zusätzlich Gemcitabin.",
         "efficacy": "Nur 4/14 zeigten einen erneuten Anstieg zirkulierender CAR-T-Zellen. Im Vergleich zwischen einer und zwei Gaben zeigte sich kein signifikanter PFS- oder OS-Unterschied.",
         "toxicity": "Zehn Ausfälle vor Gabe 2 durch Zytopenien (4), CRS Grad 3 (2), klinische Verschlechterung (3) oder zu wenig Zellprodukt (1).",
         "limitation": "Selektierte Gruppen, Begleittherapie und gemischte Histologien. Die publizierte ORR von 9/24 nach einem Monat bezieht sich auf den Verlauf ab Erstgabe.",
@@ -1627,6 +1693,10 @@
           {
             "label": "Ergebnisse im europäischen Studienregister",
             "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-004043-36/results"
+          },
+          {
+            "label": "Sjöholm et al. · Zeitfenster in der PET-Begleitanalyse",
+            "url": "https://doi.org/10.1186/s40644-022-00513-y"
           }
         ],
         "archiveEntries": []
@@ -1658,7 +1728,7 @@
         "publication": "Savoldo et al. · J Clin Invest 2011 · explorative klinische Studie",
         "peerReviewed": true,
         "directSecondLine": false,
-        "population": "Drei Patienten einer kleinen Lymphomstudie erhielten bei stabiler Erkrankung oder klinischem Nutzen sechs Wochen nach der ersten Infusion erneut autologe CD19-CAR-T-Zellen. Untersucht wurden parallel Produkte mit und ohne CD28-Kostimulation.",
+        "population": "Drei Patienten einer kleinen Lymphomstudie erhielten frühestens sechs Wochen nach der ersten Infusion dieselben autologen CD19-CAR-T-Produkte mit und ohne CD28-Kostimulation. Bei Patient 5 bestätigte die Biopsie eines progredienten Hautherdes ein großzellig transformiertes FL. Die letzte Chemotherapie lag bei jeder Zellgabe mindestens sechs Wochen zurück.",
         "followUp": "Serielle qPCR nach den Infusionen.",
         "efficacy": "Nach Gabe 2 erneut erkennbare Expansion der CD28-kostimulierten Zellen.",
         "toxicity": "Die frühen Daten liefern keinen präzisen Schätzer für zusätzliche Toxizität heutiger Produkte.",
@@ -1767,7 +1837,7 @@
         "peerReviewed": true,
         "directSecondLine": false,
         "population": "44 Patienten mit B-Zell-Malignomen, davon 21 aggressive NHL unterschiedlicher Histologien einschließlich DLBCL, Transformationen, Burkitt und MCL. Medianer Abstand im Gesamtkollektiv 2,3 Monate. Bei 82 % höhere Zellzahl als bei CART1.",
-        "followUp": "Unter den elf NHL-Respondern erhielten alle Flu/Cy vor beiden Infusionen, zehn eine Steigerung von 2 × 10⁶ auf 2 × 10⁷ Zellen/kg.",
+        "followUp": "Im NHL-Kollektiv lag der mediane Abstand bei 50 Tagen (IQR 44–307). Zwei der 21 Patienten erhielten wegen Zytopenien keine erneute LD. Histologie und Intervall dieser beiden sind nicht separat zugeordnet. Alle elf NHL-Responder erhielten Flu/Cy vor beiden Infusionen, zehn eine Steigerung von 2 × 10⁶ auf 2 × 10⁷ Zellen/kg.",
         "efficacy": "NHL-ORR 11/21 (52 %), davon 4/21 CR (19 %). Mediane DOR der NHL-Responder sechs Monate.",
         "toxicity": "Im gesamten CART2-Kollektiv CRS ≥3 bei 9 %, Neurotoxizität ≥3 bei 11 %.",
         "limitation": "Die Assoziation von Flu/Cy vor CART1 und höherer CART2-Dosis mit dem Ergebnis ist explorativ. Das Protokoll NCT01865617 umfasst auch die gesondert berichtete geplante Tag-14-Strategie. Die Nenner werden getrennt geführt.",
@@ -1904,7 +1974,7 @@
         "peerReviewed": true,
         "directSecondLine": false,
         "population": "Bei Cema-cel/ALLO-501 qualifizierten CR, PR oder SD an Tag 28 für eine Konsolidierung mit Anti-CD52 (ALLO-647, 30 mg) an Tag 29 und 120 × 10⁶ Zellen an Tag 30. Bei CTX110 sah das Zweidosis-Schema Infusionen an Tag 1 und 35 jeweils nach erneuter bzw. initialer Flu/Cy-LD vor.",
-        "followUp": "CTX110 untersuchte zusätzlich einen neuen Behandlungszyklus bei späterem Progress.",
+        "followUp": "Bei CTX110 betrug der tatsächliche Abstand in der Zweidosis-Kohorte median 42,5 Tage (35–92). Bei einem Patienten entfiel die zweite LD wegen anhaltender Zytopenien. CTX110 untersuchte zusätzlich einen neuen Behandlungszyklus bei späterem Progress.",
         "efficacy": "Bei CTX110 ähnliche Ansprechraten und mediane DOR 4,2 vs. 1,7 Monate in den explorativ verglichenen Doppel- und Einmalgabegruppen. Bei erneutem Zyklus nach Progress sprachen 6/9 an, vier in CR. Mediane DOR dieser sechs 4,8 Monate.",
         "toxicity": "Erneute Immunsuppression und allogene Zellprodukte verändern das Risikoprofil.",
         "limitation": "Zusätzliche Protokollbeispiele für eine Wiederholungsdosis. Unterschiedliche Ausgangsdosen, Konditionierung und Empfängerselektion begrenzen jede Übertragung auf Axi-cel oder Liso-cel.",
@@ -1973,6 +2043,10 @@
       }
     ],
     "changes": [
+      {
+        "date": "2026-12-05",
+        "text": "Späte Zweitinfusion mit und ohne erneute Lymphodepletion ergänzt. Neu aufgenommen wurden Ramos et al. sowie die Axi-cel-Studie von Tu et al. (EHA PF1248, ASH #1917). Die Angaben zu Uppsala, Savoldo, Gauthier und CTX110 wurden präzisiert."
+      },
       {
         "date": "2026-12-05",
         "text": "Erstfassung. ENCORE-1 bis ASH 2026 #703, die drei TRANSCEND-Situationen, JCAR014-Langzeitdaten und zusätzliche Salvage- und Konsolidierungsprotokolle quellenbezogen ausgewertet."
