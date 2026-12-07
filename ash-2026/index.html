@@ -3,6 +3,8 @@
 <title>ASH 2026 · Beitragsarchiv</title><link rel="stylesheet" href="../updates/styles.css?v=20261203-diskussion">
 <style>.ash-card{padding:1.1rem 1.25rem;background:white;border:1px solid var(--line);border-radius:12px}.ash-card h2{font-size:1.22rem;margin:.45rem 0}.ash-card p{line-height:1.55}.ash-card small{color:var(--muted)}.ash-card .tags{margin:.6rem 0}.ash-card .tag{white-space:normal}.filter-fields{display:flex;flex-wrap:wrap;gap:1rem;align-items:end}.filter-fields label{flex:1 1 13rem}dialog label{display:block;margin:.65rem 0}dialog input,dialog textarea{display:block;width:100%}.hero-row button{margin:.25rem 0}.results{margin-bottom:2rem}#feedback{color:#913a49}.ash-card{min-width:0;overflow-wrap:anywhere}.ash-card[data-priority="1"]{border-left:4px solid #e8bbc9}.ash-card[data-priority="2"]{border-left:4px solid #de8eaf}.ash-card[data-priority="3"]{border-left:4px solid #cc4279}.ash-card-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.ash-priority{display:flex;align-items:center;gap:9px}.ash-priority .priority-caption{margin:0}.ash-priority .priority-control button{min-width:44px;min-height:44px}.ash-priority .priority-readonly{font-size:.78rem}.filter-fields{margin-top:18px}@media(max-width:720px){.filter-fields label{flex-basis:calc(50% - 1rem);min-width:0}.hero-row>div:last-child{margin-top:18px}}@media(max-width:390px){.filter-fields label{flex-basis:100%}}
 .collection-tag{background:#e9eef7;color:#173b65;border:1px solid #cbd8e9}
+.ash-card .added-date{font-size:.8rem;color:var(--muted);margin:.65rem 0 0}
+.ash-card p{white-space:pre-line}
 dialog label.collection-check{display:flex;flex-direction:row;align-items:center;gap:10px;margin:1rem 0}
 dialog .collection-check input{flex:0 0 20px;width:20px;height:20px;margin:0}
 @media(max-width:720px){dialog input,dialog textarea{font-size:16px}}
@@ -57,13 +59,14 @@ dialog .collection-check input{flex:0 0 20px;width:20px;height:20px;margin:0}
   .topic-options input:checked + span { outline: 2px solid Highlight; outline-offset: -3px; }
 }
 </style>
-<script type="module" src="app.js?v=20261203-diskussion"></script></head>
+<script type="module" src="app.js?v=20261207-lba"></script></head>
 <body><header><div class="wrap"><nav><a href="../">← Alle Suchtools</a><a href="../updates/">Update-Archiv →</a></nav><div class="hero-row"><div><p class="eyebrow">American Society of Hematology</p><h1>ASH 2026<span>.</span></h1><p class="intro">Ausgewählte Kongressbeiträge mit klinischer Einordnung und Quellen.</p></div><div><button id="manage" class="ghost">Prioritäten bearbeiten</button> <button id="add">Beitrag hinzufügen</button> <button id="logout" class="ghost" hidden>Admin abmelden</button></div></div></div></header>
 <main class="wrap"><section id="workspace">
 <fieldset id="topic-filter" class="topic-filter">
   <legend>Hauptkategorien</legend>
   <div class="topic-options">
     <label><input id="topic-all" type="radio" name="topic" value="" checked><span>Alle</span></label>
+    <label><input type="radio" name="topic" value="late-breaking"><span>Late-Breaking</span></label>
     <label><input type="radio" name="topic" value="car-t"><span>CAR-T-Therapien</span></label>
     <label><input type="radio" name="topic" value="lymphome"><span>Lymphome</span></label>
     <label><input type="radio" name="topic" value="allo-tx"><span>Allo-Tx</span></label>
@@ -72,7 +75,7 @@ dialog .collection-check input{flex:0 0 20px;width:20px;height:20px;margin:0}
   </div>
 </fieldset>
 <div class="search-box"><label for="search">Beiträge durchsuchen</label><input id="search" type="search" placeholder="Studie, Wirkstoff oder Abstractnummer …"></div>
-<div class="filters filter-fields"><label>Erkrankung<select id="diseases"><option value="">Alle Erkrankungen</option></select></label><label>Kategorie / Methode<select id="methods"><option value="">Alle Methoden</option></select></label><label>Moderne CAR-T-Konstrukte<select id="collection-filter"><option value="hide" selected>Ausblenden (Standard)</option><option value="all">Mit anzeigen</option><option value="only">Nur diese Sammlung</option></select></label><label>Priorität<select id="priority"><option value="">Alle Prioritäten</option><option value="any">Nur priorisierte</option><option value="3">+++</option><option value="2">++</option><option value="1">+</option><option value="0">Ohne Priorität</option></select></label><label>Sortierung<select id="sort"><option value="number">Abstractnummer</option><option value="priority" selected>Priorität: +++ zuerst</option></select></label><button id="reset" class="text-button">Zurücksetzen</button></div>
+<div class="filters filter-fields"><label>Erkrankung<select id="diseases"><option value="">Alle Erkrankungen</option></select></label><label>Kategorie / Methode<select id="methods"><option value="">Alle Methoden</option></select></label><label>Moderne CAR-T-Konstrukte<select id="collection-filter"><option value="hide" selected>Ausblenden (Standard)</option><option value="all">Mit anzeigen</option><option value="only">Nur diese Sammlung</option></select></label><label>Priorität<select id="priority"><option value="">Alle Prioritäten</option><option value="any">Nur priorisierte</option><option value="3">+++</option><option value="2">++</option><option value="1">+</option><option value="0">Ohne Priorität</option></select></label><label>Sortierung<select id="sort"><option value="newest" selected>Zuletzt hinzugefügt (Standard)</option><option value="oldest">Zuerst hinzugefügt</option><option value="number">Abstractnummer</option><option value="priority">Priorität: +++ zuerst</option></select></label><button id="reset" class="text-button">Zurücksetzen</button></div>
 <p id="entry-status" role="status"></p><p id="priority-feedback" role="status" aria-live="polite"></p><p id="status" role="status">Beiträge werden geladen …</p><button id="retry" hidden>Erneut laden</button><p id="comment-load-status" role="status" hidden>Kommentare konnten nicht geladen werden. Öffne einen Beitrag, um es erneut zu versuchen.</p><div id="results" class="results"></div></section></main>
 <dialog id="comments-dialog" aria-labelledby="comments-title">
   <div class="dialog-head"><small id="comments-meta"></small><button type="button" class="icon-button" id="comments-close" aria-label="Schließen" autofocus>×</button></div>
@@ -93,3 +96,4 @@ dialog .collection-check input{flex:0 0 20px;width:20px;height:20px;margin:0}
 <label class="collection-check"><input name="collection" type="checkbox">Zur Sammlung „Moderne CAR-T-Konstrukte“ hinzufügen</label>
 <label>Zusammenfassung und klinische Einordnung<textarea name="summary" rows="5" maxlength="12000" required></textarea></label><label>Quelle (HTTPS)<input name="source" type="url" pattern="https://.+" required></label><button>Beitrag speichern</button></form><p id="feedback" role="status"></p></dialog>
 <footer class="wrap">Medizinische Suchtools <span>ASH 2026 · Beitragsarchiv</span></footer></body></html>
+

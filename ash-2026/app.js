@@ -1,6 +1,7 @@
 import {createCommentSection} from '../updates/comments.mjs';
 import {copyEntryButton,entryLink,setEntryInAddressBar} from '../updates/entry-links.mjs?v=2';
 import {createDiscussion} from '../updates/discussion.mjs';
+import {isLateBreaking,abstractLabel,priorityOf,compareEntries,defaultSort,addedLabel} from './core.mjs?v=20261207-lba';
 const base = 'https://tjjtemvclcgqmuhlnumr.supabase.co';
 const headers = {apikey:'sb_publishable_ZYbal6vsT-gcmAHu-eugKw_h7Fif-1x', 'Content-Type':'application/json'};
 const $ = id => document.getElementById(id);
@@ -18,7 +19,6 @@ let verifiedCommentSession = '';
 let openCommentNumber = null;
 let editorMode = 'add';
 const savingPriorities = new Set();
-const priorityOf = entry => entry.priority || 0;
 const norm = text => String(text).normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[‐‑–—]/g,'-');
 // A disease and a treatment can each place the same abstract in a main category.
 const diseaseTopics = {
@@ -31,13 +31,14 @@ const alloTxLabel = /\ballo[- ]?(?:hsct|hszt|hct|szt|tx)\b|\ballogen\w* (?:stamm
 
 function matchesTopic(entry, topic) {
   if (!topic) return true;
+  if (topic === 'late-breaking') return isLateBreaking(entry);
   if (topic === 'car-t') {
     return inCollection(entry) || entry.methods.some(tag => carTLabel.test(norm(tag))) || carTLabel.test(norm(entry.title));
   }
   if (topic === 'allo-tx') {
     return entry.methods.some(tag => alloTxLabel.test(norm(tag))) || alloTxLabel.test(norm(entry.title));
   }
-  return entry.diseases.some(tag => diseaseTopics[topic].test(norm(tag)));
+  return Boolean(diseaseTopics[topic]) && entry.diseases.some(tag => diseaseTopics[topic].test(norm(tag)));
 }
 function node(tag, text, cls) {
   const element = document.createElement(tag);
@@ -71,14 +72,14 @@ function render() {
   }
   const matches = entries.filter(entry => {
     if (!matchesTopic(entry, topic)) return false;
-    const haystack = norm(['#'+entry.number, entry.title, entry.summary,...entry.methods,...entry.diseases,...(byEntry.get(entry.number) || []).map(c => c.author+' '+c.body),inCollection(entry) ? collectionTitle : ''].join(' '));
+    const haystack = norm([abstractLabel(entry), entry.title, entry.summary,...entry.methods,...entry.diseases,...(byEntry.get(entry.number) || []).map(c => c.author+' '+c.body),inCollection(entry) ? collectionTitle : '',isLateBreaking(entry) ? 'Late-Breaking' : ''].join(' '));
     const priority = $('priority').value;
     const method = $('methods').value;
     const matchesMethod = !method || entry.methods.includes(method);
     const collection = $('collection-filter').value;
     const matchesCollection = collection === 'all' || (collection === 'only' ? inCollection(entry) : !inCollection(entry));
     return (!$('diseases').value || entry.diseases.includes($('diseases').value)) && matchesMethod && matchesCollection && words.every(word => haystack.includes(word)) && (priority === '' || (priority === 'any' ? priorityOf(entry) > 0 : priorityOf(entry) === Number(priority)));
-  }).sort((a,b) => ($('sort').value === 'priority' ? priorityOf(b)-priorityOf(a) : 0) || a.number-b.number);
+  }).sort((a,b) => compareEntries(a,b,$('sort').value));
   $('status').textContent = matches.length ? matches.length+' von '+entries.length+' Beiträgen' : 'Keine passenden Beiträge.';
   $('results').replaceChildren(...matches.map(entry => {
     const card = node('article','','ash-card');
@@ -94,17 +95,19 @@ function render() {
       tag.title = 'Manuelle Sammlung';
       tags.append(tag);
     }
+    if (isLateBreaking(entry)) tags.append(node('span','Late-Breaking','tag collection-tag'));
     const isAsh = /^https:\/\/onlineprogram\.hematology\.org\/paper-details\.aspx\?pid=\d+$/.test(entry.source);
     const source = node('a',isAsh ? 'Originalabstract bei ASH ↗' : 'Quelle öffnen ↗');
     source.href = entry.source;
     source.target = '_blank';
     source.rel = 'noopener noreferrer';
     const heading = node('div','','ash-card-heading');
-    heading.append(node('small','Abstract #'+entry.number),priorityControl(entry));
+    heading.append(node('small','Abstract '+abstractLabel(entry)),priorityControl(entry));
     const open = () => openComments(entry);
     const title = node('h2','');
     title.append(entryLink(entry.title,entry.number,open,'open-entry'));
     card.append(heading,title,tags,node('p',entry.summary),source);
+    if (addedLabel(entry)) card.append(node('p',addedLabel(entry),'added-date'));
     if (entry.supplementary_source) {
       const additional = node('a','Ergänzende Quelle ↗');
       additional.href = entry.supplementary_source;
@@ -135,7 +138,7 @@ function priorityControl(entry) {
   }
   const controls = node('div','','priority-control');
   controls.setAttribute('role','group');
-  controls.setAttribute('aria-label','Priorität für Abstract #'+entry.number);
+  controls.setAttribute('aria-label','Priorität für Abstract '+abstractLabel(entry));
   controls.setAttribute('aria-busy',String(savingPriorities.has(entry.number)));
   for (let priority=0; priority<=3; priority++) {
     const label = priority ? '+'.repeat(priority) : '–';
@@ -161,7 +164,7 @@ async function savePriority(entry,priority,controls) {
   try {
     const saved = await request('/rest/v1/rpc/ash2026_set_priority',{method:'POST',body:JSON.stringify({session_token:session(),abstract_number:entry.number,new_priority:priority,expected_version:entry.priority_version || 0})});
     entries = entries.map(item => item.number === entry.number ? {...item,...saved} : item);
-    $('priority-feedback').textContent = 'Abstract #'+entry.number+': '+(priority ? 'Priorität '+ '+'.repeat(priority)+' gespeichert.' : 'Priorität entfernt.');
+    $('priority-feedback').textContent = 'Abstract '+abstractLabel(entry)+': '+(priority ? 'Priorität '+ '+'.repeat(priority)+' gespeichert.' : 'Priorität entfernt.');
   } catch(error) {
     if (error.code === '42501') forget();
     if (error.code === '40001') await refresh();
@@ -256,12 +259,12 @@ async function openComments(entry) {
   $('entry-status').textContent = '';
   if (!dialog.open || openCommentNumber !== entry.number) {
     $('discussion').replaceChildren(createDiscussion({
-      id:entry.number, reference:'ASH 2026 · Abstract #'+entry.number, title:entry.title,
+      id:entry.number, reference:'ASH 2026 · Abstract '+abstractLabel(entry), title:entry.title,
       sources:[entry.source,entry.supplementary_source].filter(Boolean), body:entry.summary
     }));
   }
   openCommentNumber = entry.number;
-  $('comments-meta').textContent = 'Abstract #'+entry.number;
+  $('comments-meta').textContent = 'Abstract '+abstractLabel(entry);
   $('comments-title').textContent = entry.title;
   $('comments-summary').textContent = entry.summary;
   $('comments-source').href = entry.source;
@@ -311,7 +314,7 @@ $('sort').onchange = render;
 $('reset').onclick = () => {
   $('topic-all').checked = true;
   ['search',...fields,'priority'].forEach(field => $(field).value = '');
-  $('sort').value = 'priority';
+  $('sort').value = defaultSort;
   $('collection-filter').value = 'hide';
   render();
 };
@@ -376,3 +379,4 @@ $('form').onsubmit = async event => {
 account();
 refresh();
 loadComments().catch(() => { if (!commentsLoaded) $('comment-load-status').hidden = false; });
+
