@@ -1,0 +1,1675 @@
+[
+  {
+    "id": "EU-2025-522295-91-00",
+    "name": "HOVON 178 WM",
+    "entities": [
+      "Morbus Waldenström"
+    ],
+    "phase": "Ib/II",
+    "setting": "Rezidiv · r/r Waldenström",
+    "regimen": "Epcoritamab-Monotherapie",
+    "design": "Prospektive akademische Studie der HOVON bei r/r Morbus Waldenström mit Dosisfindung und anschließender Prüfung der Wirksamkeit.",
+    "endpoint": "In Phase Ib die empfohlene Phase-II-Dosis. In Phase II die Major Response Rate (mindestens PR) nach zwölf Zyklen.",
+    "evidence": "Studiendesign",
+    "assessment": "Die HOVON meldet die Aktivierung des ersten Zentrums am 5. Juni 2026. Als zentraler Wirksamkeitsendpunkt zählt hier ein mindestens partielles Ansprechen.",
+    "sources": [
+      {
+        "kind": "Studiengruppe",
+        "label": "HOVON · Rekrutierung, Design und Endpunkte",
+        "url": "https://hovon.nl/en/trials/ho178",
+        "date": "2026-06-08",
+        "note": "Mitteilung über die Öffnung des ersten Prüfzentrums."
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "HO178 HOVON178",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "WM LPL lymphoplasmozytisches Lymphom Makroglobulinämie Waldenstroem"
+    ],
+    "sponsor": "HOVON",
+    "status": "Rekrutiert",
+    "registry_url": "https://euclinicaltrials.eu/ctis-public/view/2025-522295-91-00",
+    "registry_date": null,
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT03625037",
+    "name": "EPCORE NHL-1",
+    "entities": [
+      "DLBCL / LBCL",
+      "FL",
+      "MCL"
+    ],
+    "phase": "I/II",
+    "setting": "Rezidiv · entitätsspezifische Kohorten",
+    "regimen": "Epcoritamab-Monotherapie",
+    "design": "First-in-Human-Studie mit Dosissteigerung, Expansion und Optimierung der Einleitungsdosis. Die zentralen LBCL- und FL-Kohorten untersuchten mehrfach vorbehandelte Patienten. Das Protokoll umfasst auch MCL.",
+    "endpoint": "Dosislimitierende Toxizität und Sicherheit in der Eskalation, ORR in der Expansion. Die Optimierungskohorten untersuchen unter anderem CRS.",
+    "evidence": "Fachpublikation",
+    "assessment": "In der LBCL-Zulassungskohorte wurden 157 Patienten behandelt. Im Dreijahres-Follow-up betrugen die prüfarztbeurteilten ORR/CR 59 %/41 %. In der separaten pivotalen FL-Kohorte erreichten 105/128 (82 %) ein Ansprechen und 80/128 (62,5 %) eine CR. Beide Kohorten waren einarmig.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "Journal of Clinical Oncology · Pivotale LBCL-Kohorte",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36548927/",
+        "date": "2022-12-22"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "The Lancet Haematology · Pivotale FL-Kohorte",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38889737/",
+        "date": "2024-06-15"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2025 · Vierjahres-Follow-up bei LBCL",
+        "url": "https://doi.org/10.1182/blood-2025-5513",
+        "date": "2025-11"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "Annals of Hematology · Dreijahres-Follow-up bei LBCL",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41634395/",
+        "date": "2026-02-04"
+      },
+      {
+        "kind": "Zulassungsbehörde",
+        "label": "EMA · Europäischer Bewertungsbericht",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepkinly"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "GCT3013-01",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma",
+      "Mantelzelllymphom mantle cell lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT03625037",
+    "registry_date": "2026-11-04",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT04542824",
+    "name": "EPCORE NHL-3",
+    "entities": [
+      "DLBCL / LBCL",
+      "FL"
+    ],
+    "phase": "I/II",
+    "setting": "Japan · Rezidiv und Kombinationen",
+    "regimen": "Epcoritamab allein oder mit Standardregimen",
+    "design": "Japanische Dosisfindungs- und Expansionsstudie. Monotherapie bei r/r B-NHL und separate Kombinations- bzw. Erhaltungsarme, unter anderem R², R-CHOP und GemOx.",
+    "endpoint": "Sicherheit und DLT in der Dosisfindung, ORR für die Monotherapie-Expansion.",
+    "evidence": "Fachpublikation",
+    "assessment": "In den japanischen Monotherapiekohorten lagen nach etwa drei Jahren die ORR/CR bei 56 %/47 % für DLBCL (n=36) und bei 95,2 %/76,2 % für FL (n=21). Die kleinen entitätsspezifischen Kohorten erlauben keinen direkten Vergleich.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "International Journal of Clinical Oncology · DLBCL-Follow-up",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40434509/",
+        "date": "2025-05-28"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "International Journal of Hematology · FL-Follow-up",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41548170/",
+        "date": "2026-01-18"
+      }
+    ],
+    "partners": [
+      "Rituximab",
+      "Lenalidomid",
+      "Gemcitabin",
+      "Oxaliplatin",
+      "Cyclophosphamid",
+      "Doxorubicin",
+      "Vincristin",
+      "Prednison"
+    ],
+    "keywords": [
+      "GCT3013-04",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT04542824",
+    "registry_date": "2026-11-04",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT04623541",
+    "name": "EPCORE CLL-1",
+    "entities": [
+      "CLL / SLL",
+      "Richter-Transformation"
+    ],
+    "phase": "Ib/II",
+    "setting": "CLL/SLL und Richter · getrennte Kohorten",
+    "regimen": "Epcoritamab allein oder in Kombination",
+    "design": "Mehrarmige Dosisfindungs- und Expansionsstudie. Für CLL/SLL und Richter-Transformation gelten unterschiedliche Kohorten und Ansprechkriterien. Weitere Arme prüfen unter anderem Venetoclax, Pirtobrutinib, Lenalidomid oder R-CHOP.",
+    "endpoint": "Sicherheit, DLT und Immuntoxizität in frühen Kohorten, ORR in der Expansion.",
+    "evidence": "Fachpublikation",
+    "assessment": "Unter Richter-Monotherapie sprachen 20/42 an (47,6 %), die präspezifizierte Alternativhypothese von 50 % wurde verfehlt. In der separaten r/r CLL-Expansion sprachen 14/23 (61 %) an, 39 % erreichten eine CR. Die Richter-Daten sind voll publiziert, die hier zitierte CLL-Analyse liegt als Abstract vor.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "The Lancet Haematology · Richter-Monotherapiekohorte",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41380698/",
+        "date": "2025-12-08"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2024 · CLL-Expansion und Dosisoptimierung",
+        "url": "https://ash.confex.com/ash/2024/webprogram/Paper199708.html",
+        "date": "2024-12"
+      }
+    ],
+    "partners": [
+      "Venetoclax",
+      "Pirtobrutinib",
+      "Lenalidomid",
+      "Rituximab",
+      "Cyclophosphamid",
+      "Doxorubicin",
+      "Vincristin",
+      "Prednison"
+    ],
+    "keywords": [
+      "GCT3013-03",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "chronische lymphatische Leukämie kleinzelliges lymphozytisches Lymphom",
+      "Richter-Syndrom Richtertransformation Richter syndrome"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT04623541",
+    "registry_date": "2026-11-04",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT04628494",
+    "name": "EPCORE DLBCL-1",
+    "entities": [
+      "DLBCL / LBCL"
+    ],
+    "phase": "III",
+    "setting": "Ab 2. Linie · ASCT ungeeignet oder nach ASCT",
+    "regimen": "Epcoritamab vs. R-GemOx oder BR",
+    "design": "Offene 1:1-Randomisierung bei vorbehandeltem CD20-positivem LBCL. Die Vergleichstherapie wurde vor der Zuteilung gewählt. Der Anteil mit nur einer Vortherapie war auf 25 % begrenzt.",
+    "endpoint": "Das EHA-Abstract nennt Gesamtüberleben (OS) und unabhängig bewertetes PFS als primäre Endpunkte. Für die US-Analyse war OS allein präspezifiziert.",
+    "evidence": "Kongressdaten",
+    "assessment": "PFS-HR 0,74 (95%-KI 0,60–0,92), OS-HR 0,96 (0,77–1,20). Somit wurde der alleinige US-Primärendpunkt verfehlt. Spätere Bispezifika, CAR-T oder Transplantation waren im Kontrollarm häufiger. Die nachträgliche Adjustierung für Folgetherapien ist explorativ.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "EHA 2026 · S235 · Randomisierter Vergleich",
+        "url": "https://s3.eu-central-1.amazonaws.com/m-anage.com.storage.eha/temp/eha26_abstract/S235.pdf",
+        "date": "2026-06-12"
+      },
+      {
+        "kind": "Sponsor-Mitteilung",
+        "label": "Genmab / AbbVie · Regionale Endpunkthierarchie",
+        "url": "https://news.abbvie.com/2026-07-23-Genmab-and-AbbVie-Provide-Clarification-on-Phase-3-EPCORE-R-DLBCL-1-Trial-Evaluating-Epcoritamab-DuoBody-R-CD3xCD20-in-Patients-With-Relapsed-Refractory-Diffuse-Large-B-cell-Lymphoma-DLBCL",
+        "date": "2026-07-23"
+      },
+      {
+        "kind": "Registerergebnisse",
+        "label": "ClinicalTrials.gov · Ergebnistabellen",
+        "url": "https://clinicaltrials.gov/study/NCT04628494?tab=results",
+        "date": "2026-11-03"
+      },
+      {
+        "kind": "Verwandtes Protokoll",
+        "label": "NCT07226752 · Chinesische Teilstudie",
+        "url": "https://clinicaltrials.gov/study/NCT07226752",
+        "date": "2026-11-10",
+        "note": "Separater Registereintrag zur chinesischen Teilstudie des Protokolls GCT3013-05."
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "GCT3013-05",
+      "Monotherapie",
+      "Bendamustin Rituximab Gemcitabin Oxaliplatin Autotransplantation",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT04628494",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT04663347",
+    "name": "EPCORE NHL-2",
+    "entities": [
+      "DLBCL / LBCL",
+      "FL"
+    ],
+    "phase": "Ib/II",
+    "setting": "Erstlinie, Rezidiv und Erhaltung",
+    "regimen": "Epcoritamab mit R-CHOP, R² oder Salvagetherapie",
+    "design": "Nicht randomisierte Plattform mit zehn Armen. Darunter R-CHOP und R-mini-CHOP in der LBCL-Erstlinie, R-DHAX/C oder R-ICE vor ASCT, GemOx bei fehlender ASCT-Eignung, R² oder BR beim FL sowie Epcoritamab-Erhaltung.",
+    "endpoint": "Je nach Arm werden dosislimitierende Toxizität, unerwünschte Ereignisse und die ORR in der Expansion erfasst.",
+    "evidence": "Fachpublikation",
+    "assessment": "Beim FL erreichten 39/41 Erstlinienpatienten unter Epcoritamab + R² ein Ansprechen (95 %). Infektionen Grad 3–4 betrafen 12/41, drei Patienten starben an therapieassoziierten Komplikationen. Unter R-DHAX/C bei r/r LBCL erreichten 20/29 eine CR und 16/29 die ASCT. Jeder Wert gehört zu einem eigenen Arm.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "Blood · Arm 1 · R-CHOP bei LBCL mit IPI 3–5",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42622258/",
+        "date": "2026-11-19",
+        "note": "Heftausgabe vom 19. November 2026."
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "The Lancet Haematology · Arm 6 · R² bei unbehandeltem FL",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42660129/",
+        "date": "2026-09"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "Haematologica · Arm 4 · R-DHAX/C vor ASCT",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41784015/",
+        "date": "2026-03-05"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "Blood · Arm 2 · R² bei r/r FL",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40920572/",
+        "date": "2025-11-27",
+        "note": "Heftausgabe vom 27. November 2025."
+      }
+    ],
+    "partners": [
+      "Rituximab",
+      "Lenalidomid",
+      "Bendamustin",
+      "Cyclophosphamid",
+      "Doxorubicin",
+      "Vincristin",
+      "Prednison",
+      "Gemcitabin",
+      "Oxaliplatin",
+      "Cytarabin",
+      "Carboplatin",
+      "Dexamethason",
+      "Ifosfamid",
+      "Etoposid"
+    ],
+    "keywords": [
+      "GCT3013-02",
+      "R2 R-miniCHOP R-DHAX R-DHAC R-ICE GemOx Rituximab Lenalidomid",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT04663347",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05201248",
+    "name": "EPCORE NHL-4",
+    "entities": [
+      "DLBCL / LBCL",
+      "FL"
+    ],
+    "phase": "Ib/II",
+    "setting": "China · Monotherapie und Kombinationen",
+    "regimen": "Epcoritamab allein, mit R-CHOP oder mit R²",
+    "design": "Chinesische Studie mit Sicherheitsvorlauf und Expansion. Die veröffentlichte DLBCL-Kohorte untersuchte Epcoritamab allein nach mindestens zwei Vortherapien.",
+    "endpoint": "Bestes Gesamtansprechen in der DLBCL-Expansion und dosislimitierende Toxizitäten in weiteren Kohorten.",
+    "evidence": "Kongressdaten",
+    "assessment": "In der DLBCL-Expansion (n=37) betrugen ORR und CR 65 % bzw. 38 % bei 18,5 Monaten medianer Nachbeobachtung. Die Ergebnisse beziehen sich auf die Monotherapie.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASCO 2025 · e19001 · DLBCL-Monotherapie",
+        "url": "https://doi.org/10.1200/JCO.2025.43.16_suppl.e19001",
+        "date": "2025-05"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ICML 2025 · #816 · Chinesische DLBCL-Kohorte",
+        "url": "https://doi.org/10.1002/hon.70096_816",
+        "date": "2025-06"
+      }
+    ],
+    "partners": [
+      "Rituximab",
+      "Lenalidomid",
+      "Cyclophosphamid",
+      "Doxorubicin",
+      "Vincristin",
+      "Prednison"
+    ],
+    "keywords": [
+      "M21-103",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05201248",
+    "registry_date": "2026-11-04",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05206357",
+    "name": "EPCORE PEDS-1",
+    "entities": [
+      "Pädiatrische B-NHL",
+      "Burkitt-Lymphom",
+      "DLBCL / LBCL"
+    ],
+    "phase": "Ib",
+    "setting": "Rezidiv · pädiatrische und junge Patienten",
+    "regimen": "Epcoritamab-Monotherapie",
+    "design": "Offene einarmige Studie bei r/r aggressiven reifen CD20-positiven B-Zell-Neoplasien. Für Burkitt- oder Burkitt-ähnliche Erkrankungen sind auch junge Erwachsene bis 25 Jahre zugelassen.",
+    "endpoint": "Sicherheit und Pharmakokinetik einschließlich maximaler Konzentration und AUC.",
+    "evidence": "Studiendesign",
+    "assessment": "17 Teilnehmende sind im Register dokumentiert. Die Studie untersucht Verträglichkeit und Exposition in dieser Altersgruppe.",
+    "sources": [],
+    "partners": [],
+    "keywords": [
+      "M20-429",
+      "Pädiatrie Kinder Jugendliche Burkitt",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05206357",
+    "registry_date": "2026-09-11",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05283720",
+    "name": "EPCORE NHL-5",
+    "entities": [
+      "DLBCL / LBCL",
+      "FL",
+      "MCL"
+    ],
+    "phase": "Ib/II",
+    "setting": "Erstlinie und Rezidiv · mehrere Kohorten",
+    "regimen": "Epcoritamab + Pola-R-CHP, Lenalidomid oder weitere Partner",
+    "design": "Dosisfindung und Expansion. Eigene Arme für Pola-R-CHP bei unbehandeltem DLBCL, Lenalidomid mit oder ohne Ibrutinib bei r/r DLBCL, Golcadomid (CC-99282) bei DLBCL/FL und Ibrutinib beim MCL.",
+    "endpoint": "Dosislimitierende Toxizitäten. Kohortenspezifisch werden unter anderem Ansprechen und Remissionsdauer erfasst.",
+    "evidence": "Kongressdaten",
+    "assessment": "Der ASH-2026-Abstract berichtet zum Pola-R-CHP-Arm 37 Behandelte. 35 für das Ansprechen auswertbare DLBCL-Patienten erreichten eine CR. Das geschätzte 30-Monats-PFS lag bei 94,3 % in der DLBCL-Analyse. Bei kleiner Kohorte ohne Kontrollarm bleibt der Zusatznutzen von Epcoritamab offen.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #622 · Pola-R-CHP in der Erstlinie, 33 Monate Follow-up",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684823",
+        "date": "2026-11-04",
+        "ash": 622
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2024 · #3110 · Epcoritamab + Lenalidomid beim r/r DLBCL",
+        "url": "https://ashpublications.org/blood/article/144/Supplement%201/3110/533212/Fixed-Duration-Epcoritamab-Plus-Lenalidomide-in",
+        "date": "2024-11"
+      }
+    ],
+    "partners": [
+      "Polatuzumab Vedotin",
+      "Rituximab",
+      "Lenalidomid",
+      "Ibrutinib",
+      "Golcadomid",
+      "Cyclophosphamid",
+      "Doxorubicin",
+      "Prednison"
+    ],
+    "keywords": [
+      "M22-132",
+      "Pola-R-CHP CC-99282",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma",
+      "Mantelzelllymphom mantle cell lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05283720",
+    "registry_date": "2026-07-07",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05409066",
+    "name": "EPCORE FL-1",
+    "entities": [
+      "FL"
+    ],
+    "phase": "III",
+    "setting": "Ab 2. Linie",
+    "regimen": "Epcoritamab + R² vs. R²",
+    "design": "Offene randomisierte Studie bei r/r FL nach mindestens einer Vortherapie. Im publizierten Hauptvergleich erhielten 243 Patienten Epcoritamab + Rituximab/Lenalidomid und 245 R², jeweils zeitlich begrenzt. Das Register umfasst zusätzlich eine weitere Epcoritamab-Dosisgruppe.",
+    "endpoint": "Gesamtansprechrate und PFS durch unabhängige Begutachtung.",
+    "evidence": "Fachpublikation",
+    "assessment": "Nach median 14,8 Monaten betrug die ORR 95 % vs. 79 %. Die PFS-HR lag bei 0,21 (95%-KI 0,14–0,31). Unerwünschte Ereignisse Grad ≥3 waren unter dem Triplet häufiger (90 % vs. 68 %). Der ASH-2026-Abstract ergänzt Subgruppen. Ein längeres Follow-up ist dort angekündigt.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "The Lancet · Randomisierte Primäranalyse",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41371238/",
+        "date": "2025-12-07",
+        "note": "Online am 7. Dezember 2025, Heftausgabe Januar 2026."
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #3550 · Subgruppen der Primäranalyse",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691186",
+        "date": "2026-11-04",
+        "ash": 3550
+      },
+      {
+        "kind": "Zulassungsbehörde",
+        "label": "EMA · Europäische Produktinformation zu Tepkinly",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepkinly",
+        "note": "EU-Indikation für die Kombination mit Rituximab und Lenalidomid beim r/r FL."
+      },
+      {
+        "kind": "Zulassungsbehörde",
+        "label": "FDA · US-Zulassung der Kombination beim r/r FL",
+        "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-epcoritamab-bysp-follicular-lymphoma-indications",
+        "date": "2025-11-18"
+      }
+    ],
+    "partners": [
+      "Lenalidomid",
+      "Rituximab"
+    ],
+    "keywords": [
+      "M20-638",
+      "R2 R-squared",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05409066",
+    "registry_date": "2026-07-08",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05451810",
+    "name": "EPCORE NHL-6",
+    "entities": [
+      "DLBCL / LBCL",
+      "FL"
+    ],
+    "phase": "II",
+    "setting": "Ab 2. Linie · ambulante Einleitung",
+    "regimen": "Ambulante Epcoritamab-Monotherapie",
+    "design": "Prospektive offene Studie zur ambulanten Gabe bei r/r DLBCL oder klassischem FL. Die publizierte Interimsanalyse betrifft das DLBCL. Die Kohorte mit tatsächlich ambulanter Überwachung hat einen eigenen Nenner.",
+    "endpoint": "Anteil mit CRS, ICANS oder anderen neurologischen Toxizitäten Grad ≥3.",
+    "evidence": "Fachpublikation",
+    "assessment": "92 DLBCL-Patienten erhielten mindestens eine Dosis. Nach erster voller Dosis wurden 81 ambulant überwacht, davon 11 (13,6 %) wegen CRS hospitalisiert. Die Daten beschreiben die Durchführbarkeit unter Studienbedingungen.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "Clinical Lymphoma, Myeloma & Leukemia · Ambulante Interimsanalyse",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41881714/",
+        "date": "2026-02-19"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASCO 2026 · e19003 · DLBCL-Follow-up",
+        "url": "https://www.asco.org/abstracts-presentations/261817",
+        "date": "2026-06"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "Corrigendum zur ambulanten Interimsanalyse",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42749555/",
+        "date": "2026-09-17"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "M23-362",
+      "outpatient Step-up CRS ICANS",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05451810",
+    "registry_date": "2026-09-11",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05578976",
+    "name": "EPCORE DLBCL-2",
+    "entities": [
+      "DLBCL / LBCL"
+    ],
+    "phase": "III",
+    "setting": "Erstlinie · IPI 2–5",
+    "regimen": "Epcoritamab + R-CHOP vs. R-CHOP",
+    "design": "Offene 2:1-Randomisierung bei neu diagnostiziertem LBCL. Nach sechs Zyklen Epcoritamab + R-CHOP bzw. R-CHOP folgen zwei Zyklen Epcoritamab bzw. Rituximab.",
+    "endpoint": "PFS in der präspezifizierten Hochrisikogruppe mit IPI 3–5. Das PFS im Gesamtkollektiv mit IPI 2–5 ist ein wichtiger sekundärer Endpunkt.",
+    "evidence": "Sponsor-Topline",
+    "assessment": "Der Sponsor meldete für IPI 3–5 eine PFS-HR von 0,49 (95%-KI 0,35–0,69). Nach FDA-Rückmeldung am 4. Dezember kündigten die Partner eine zusätzliche unabhängige Prüfung der vorhandenen Daten an. Die geplante US-Einreichung verzögert sich.",
+    "sources": [
+      {
+        "kind": "Sponsor-Topline",
+        "label": "AbbVie / Genmab · Erste PFS-Ergebnisse",
+        "url": "https://news.abbvie.com/2026-10-05-AbbVie-and-Genmab-Announce-Epcoritamab-in-Combination-with-R-CHOP-Demonstrates-Significant-Improvement-in-Progression-Free-Survival-versus-R-CHOP-in-Patients-with-Newly-Diagnosed-Diffuse-Large-B-Cell-Lymphoma",
+        "date": "2026-10-05"
+      },
+      {
+        "kind": "Sponsor-Mitteilung",
+        "label": "AbbVie / Genmab · Zusätzliche unabhängige Auswertung",
+        "url": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline",
+        "date": "2026-12-04"
+      }
+    ],
+    "partners": [
+      "Rituximab",
+      "Cyclophosphamid",
+      "Doxorubicin",
+      "Vincristin",
+      "Prednison"
+    ],
+    "keywords": [
+      "M20-621",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05578976",
+    "registry_date": "2026-09-11",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05660967",
+    "name": "EPCORE DLBCL-3",
+    "entities": [
+      "DLBCL / LBCL"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · für Anthrazykline ungeeignet",
+    "regimen": "Epcoritamab allein oder mit Lenalidomid",
+    "design": "Zweistufige offene Studie bei älteren oder komorbiden Patienten, die für eine Anthrazyklintherapie ungeeignet waren. Stufe 1 randomisierte zwischen zwei experimentellen Armen. Für Stufe 2 wurde die Monotherapie ausgewählt.",
+    "endpoint": "Komplette Remission nach Lugano, durch die Prüfärzte beurteilt.",
+    "evidence": "Fachpublikation",
+    "assessment": "In Stufe 1 erreichten 28/44 (63,6 %) unter Monotherapie und 20/44 (45,5 %) unter der Kombination eine CR. Infektionen Grad ≥3 traten bei 18 % bzw. 38 % auf. Laut Register wurde die Studie nach ausreichender Datenerhebung beendet. Der Sponsor nennt keinen Sicherheitsgrund.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "The Lancet Haematology · Randomisierte Primäranalyse",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42285113/",
+        "date": "2026-06-12"
+      }
+    ],
+    "partners": [
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "GCT3013-06",
+      "frail unfit hochbetagt",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Vorzeitig beendet",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05660967",
+    "registry_date": "2026-10-23",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05783609",
+    "name": "Rituximab + Epcoritamab beim FL",
+    "entities": [
+      "FL"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · hohe Tumorlast",
+    "regimen": "Rituximab + Epcoritamab",
+    "design": "Multizentrische einarmige Phase II mit Initial- und Expansionskohorte bei unbehandeltem FL mit hoher Tumorlast. Die Expansion prüft eine modifizierte Gabe und reduzierte Steroidprophylaxe.",
+    "endpoint": "Komplette metabolische Remission am Therapieende.",
+    "evidence": "Kongressdaten",
+    "assessment": "Im ASH-Abstract waren 93 eingeschlossen und 79 für das Ansprechen auswertbar. Die beste CMR-Rate betrug 94 %. Das geschätzte 18-Monats-PFS von 97 % gilt für die Initialkohorte (n=35). Die Expansion hatte erst 6,7 Monate medianes Follow-up.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #166 · Initial- und Expansionskohorte",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=694841",
+        "date": "2026-11-04",
+        "ash": 166
+      }
+    ],
+    "partners": [
+      "Rituximab"
+    ],
+    "keywords": [
+      "22-702",
+      "Dana-Farber GELF FL1 high tumor burden",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma"
+    ],
+    "sponsor": "Reid Merryman, MD",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05783609",
+    "registry_date": "2026-05-22",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05791409",
+    "name": "AETHER · HOVON 165",
+    "entities": [
+      "CLL / SLL"
+    ],
+    "phase": "I/II",
+    "setting": "Rezidiv · CLL/SLL",
+    "regimen": "Venetoclax + sechs oder zwölf Zyklen Epcoritamab",
+    "design": "Akademische Dosisfindung mit anschließendem randomisiertem Vergleich zweier Epcoritamab-Therapiedauern. Beide Gruppen erhalten zeitlich begrenzt Venetoclax über 26 Zyklen.",
+    "endpoint": "In Phase I die empfohlene Phase-II-Dosis. In Phase II nicht nachweisbare MRD (<10⁻⁴) im Knochenmark ohne Progress zwölf Wochen nach Zyklus 26.",
+    "evidence": "Kongressdaten",
+    "assessment": "Die EHA-Interimsanalyse berichtet frühes klinisches und molekulares Ansprechen. Welche Epcoritamab-Dauer den primären Knochenmark-MRD-Endpunkt günstiger beeinflusst, bleibt damit offen.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "EHA 2026 · S153 · Interimsanalyse zu Ansprechen und MRD",
+        "url": "https://library.ehaweb.org/eha/2026/eha-2026/4206707/arnon.philip.kater.fixed.duration.venetoclax.plus.epcoritamab.shows.favorable.html",
+        "date": "2026-06"
+      },
+      {
+        "kind": "Studiengruppe",
+        "label": "DCLLSG · HOVON 165",
+        "url": "https://www.dcllsg.com/ho165/"
+      }
+    ],
+    "partners": [
+      "Venetoclax"
+    ],
+    "keywords": [
+      "HO165 CLL",
+      "HO165 BCL2-Inhibitor uMRD HOVON",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "chronische lymphatische Leukämie kleinzelliges lymphozytisches Lymphom"
+    ],
+    "sponsor": "Stichting Hemato-Oncologie voor Volwassenen Nederland",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05791409",
+    "registry_date": "2026-10-05",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05848765",
+    "name": "REFRACT",
+    "entities": [
+      "FL"
+    ],
+    "phase": "II",
+    "setting": "Ab 2. Linie",
+    "regimen": "Epcoritamab + Lenalidomid vs. Therapie nach Prüfarztwahl",
+    "design": "Randomisierte britische Plattformstudie für r/r FL Grad 1–3A. Runde 1 vergleicht Epcoritamab + Lenalidomid mit vorab gewählter Standardtherapie. Weitere experimentelle Behandlungen werden in eigenen Runden geprüft.",
+    "endpoint": "Komplette metabolische Remission im PET/CT nach 24 Wochen.",
+    "evidence": "Studiendesign",
+    "assessment": "Das peer-reviewte Studienprotokoll beschreibt Randomisierung und Auswertung der ersten Runde. Es enthält keine vergleichenden Ergebnisdaten dieser Runde.",
+    "sources": [
+      {
+        "kind": "Publiziertes Studienprotokoll",
+        "label": "BMC Cancer · Design der REFRACT-Plattform",
+        "url": "https://doi.org/10.1186/s12885-024-12112-0",
+        "date": "2024"
+      }
+    ],
+    "partners": [
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "RG_22-020",
+      "Plattform UK Birmingham",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma"
+    ],
+    "sponsor": "University of Birmingham",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05848765",
+    "registry_date": "2026-05-05",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05852717",
+    "name": "Epco-GDP",
+    "entities": [
+      "DLBCL / LBCL"
+    ],
+    "phase": "II",
+    "setting": "Salvage vor ASCT oder CAR-T",
+    "regimen": "Epcoritamab + Gemcitabin, Dexamethason und Cisplatin",
+    "design": "Multizentrische akademische Studie bei r/r LBCL mit Eignung für ASCT oder CAR-T. Nach drei Zyklen konnten die Patienten die geplante Zelltherapie erhalten.",
+    "endpoint": "Komplette Remission nach drei Zyklen nach Lugano.",
+    "evidence": "Kongressdaten",
+    "assessment": "Unter 28 Behandelten erreichten 75 % eine CR und 82,1 % ein Ansprechen. Elf erhielten anschließend CAR-T und zehn eine ASCT. Durch das einarmige Design bleibt offen, wie viele Patienten mit GDP allein die Zelltherapie erreicht hätten.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #1933 · Salvage vor Zelltherapie",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684941",
+        "date": "2026-11-04",
+        "ash": 1933
+      }
+    ],
+    "partners": [
+      "Gemcitabin",
+      "Dexamethason",
+      "Cisplatin"
+    ],
+    "keywords": [
+      "HCRN LYM22-565",
+      "Bridging Auto-HSCT Auto-Tx HCRN",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma"
+    ],
+    "sponsor": "Vijendra Singh",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05852717",
+    "registry_date": "2026-11-05",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06112847",
+    "name": "Epcoritamab + Lenalidomid beim FL",
+    "entities": [
+      "FL"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · behandlungsbedürftiges FL",
+    "regimen": "Epcoritamab + Lenalidomid",
+    "design": "Einarmige akademische Studie von City of Hope bei unbehandeltem CD20-positivem FL Grad 1–3A mit Therapieindikation nach GELF. Das zeitlich begrenzte Regime enthält zwei Wirkstoffe.",
+    "endpoint": "Komplette Remissionsrate.",
+    "evidence": "Kongressdaten",
+    "assessment": "28 Patienten eingeschlossen, 25 für das Ansprechen ausgewertet. 24/25 erreichten eine CR. Drei frühe Abbrüche wurden ersetzt. Das kurze Follow-up und der auswertbare Nenner sind für die Einordnung der 96 % relevant.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #167 · Interimsanalyse der Erstlinien-Doublette",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691576",
+        "date": "2026-11-04"
+      }
+    ],
+    "partners": [
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "22509",
+      "City of Hope E-Len FL GELF",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma"
+    ],
+    "sponsor": "City of Hope Medical Center",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06112847",
+    "registry_date": "2026-08-26",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06191744",
+    "name": "EPCORE FL-2",
+    "entities": [
+      "FL"
+    ],
+    "phase": "III",
+    "setting": "Erstlinie · behandlungsbedürftiges FL",
+    "regimen": "Epcoritamab + R² vs. Immunchemotherapie",
+    "design": "Offene randomisierte Mehrarmstudie. A1 prüft Epcoritamab + R² mit anschließender Epcoritamab-Gabe. A2 prüft eine kürzere Kombination. Arm B enthält Anti-CD20 (Rituximab oder Obinutuzumab) mit CHOP oder Bendamustin. Arm C erhält R².",
+    "endpoint": "Die ko-primären Endpunkte für A1 gegen B sind die unabhängig beurteilte komplette Remission nach 30 Monaten (CR30) und das PFS.",
+    "evidence": "Studiendesign",
+    "assessment": "Das Register weist 1.095 eingeschlossene Patienten aus. Für den randomisierten Erstlinienvergleich ist im Archiv bislang das Studiendesign belegt. Die publizierten Erstliniendaten zu Epcoritamab + R² stammen aus Arm 6 von EPCORE NHL-2.",
+    "sources": [],
+    "partners": [
+      "Lenalidomid",
+      "Rituximab"
+    ],
+    "keywords": [
+      "M22-003",
+      "R2 BR G-CHOP R-CHOP G-Benda Obinutuzumab",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06191744",
+    "registry_date": "2026-08-04",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06238648",
+    "name": "ACCRU-LY-2201",
+    "entities": [
+      "DLBCL / LBCL"
+    ],
+    "phase": "II",
+    "setting": "Partielle Remission nach CAR-T",
+    "regimen": "Epcoritamab vs. Beobachtung",
+    "design": "Randomisierte multizentrische Studie bei aggressivem CD20-positivem B-Zell-Lymphom mit PR im PET/CT an Tag +30 (±7 Tage) nach CD19-CAR-T. Kontrollarm mit Beobachtung.",
+    "endpoint": "Konversion zur kompletten Remission nach Lugano.",
+    "evidence": "Studiendesign",
+    "assessment": "Die Kontrollgruppe ermöglicht eine Schätzung, wie häufig sich eine frühe PR nach CAR-T auch ohne zusätzliche Therapie zur CR vertieft. Der Einschluss richtet sich nach dem radiologischen Ansprechen.",
+    "sources": [
+      {
+        "kind": "Studienprotokoll",
+        "label": "NCI · Randomisierter Vergleich mit Beobachtung",
+        "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2023-10170"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "ACCRU-LY-2201",
+      "Konsolidierung PET PMBCL primär mediastinal",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma"
+    ],
+    "sponsor": "Academic and Community Cancer Research United",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06238648",
+    "registry_date": "2024-09-26",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06414148",
+    "name": "EpLCART",
+    "entities": [
+      "DLBCL / LBCL"
+    ],
+    "phase": "II",
+    "setting": "ctDNA-positiv nach CAR-T",
+    "regimen": "Epcoritamab allein oder mit R² nach CD19-CAR-T",
+    "design": "Randomisierte, nicht vergleichend geplante Phase II mit zwei aktiven Armen. Aufnahme bei positiver ctDNA an Tag +25 bis +100 und metabolischer CR oder PR nach CAR-T. Die Kontrollgruppe einer reinen Beobachtung fehlt.",
+    "endpoint": "Komplette metabolische Remission zwölf Monate nach CAR-T.",
+    "evidence": "Kongressdaten",
+    "assessment": "Von 324 Gescreenten wurden 40 nach Axi-cel behandelt. Bei der Zwischenanalyse waren nach zwölf Monaten 11/17 auswertbaren Patienten in metabolischer CR. Das mediane Follow-up betrug erst 6,8 Monate. Der Registerstatus beruht auf einer älteren Meldung, der Abstract berichtet bereits 40/40 geplante Teilnehmer.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #79 · ctDNA-gesteuerte Intervention nach CAR-T",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684881",
+        "date": "2026-11-04",
+        "ash": 79
+      }
+    ],
+    "partners": [
+      "Rituximab",
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "22/012",
+      "MRD Axi-cel Axicabtagen Ciloleucel MRD-directed R2 Konsolidierung",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma"
+    ],
+    "sponsor": "Peter MacCallum Cancer Centre, Australia",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06414148",
+    "registry_date": "2025-06-05",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06458439",
+    "name": "Epcoritamab vor und nach CAR-T",
+    "entities": [
+      "DLBCL / LBCL"
+    ],
+    "phase": "II",
+    "setting": "Bridging und mögliche Konsolidierung",
+    "regimen": "Epcoritamab vor CD19-CAR-T, bei Restlymphom erneut ab Tag +28",
+    "design": "Einarmige Studie der University of Pennsylvania. Epcoritamab vor der Leukapherese oder als Bridging bei bereits vorhandenem Apheresat. Bei persistierendem Lymphom an Tag +28 sind weitere Zyklen vorgesehen.",
+    "endpoint": "Anteil der mit Epcoritamab behandelten und leukapherierten Teilnehmer, die eine CAR-T-Infusion erhalten.",
+    "evidence": "Studiendesign",
+    "assessment": "Das ASH-Abstract beschreibt das Protokoll und die geplanten 31 Teilnehmer. Eine Auswertung des Machbarkeitsendpunkts steht darin aus.",
+    "sources": [
+      {
+        "kind": "Studienprotokoll · Kongressabstract",
+        "label": "ASH 2026 · #5441 · Protokoll zur Sequenzierung",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688855",
+        "date": "2026-11-04",
+        "ash": 5441
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "UPCC 03424",
+      "UPenn Pennsylvania Apherese Bridging Konsolidierung",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma"
+    ],
+    "sponsor": "Abramson Cancer Center at Penn Medicine",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06458439",
+    "registry_date": "2026-05-27",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06508658",
+    "name": "EPCORE DLBCL-4",
+    "entities": [
+      "DLBCL / LBCL"
+    ],
+    "phase": "III",
+    "setting": "Ab 2. Linie · ASCT / CAR-T nicht durchführbar",
+    "regimen": "Epcoritamab + Lenalidomid vs. R-GemOx",
+    "design": "Primärvergleich bei r/r CD20-positivem DLBCL nach ≥1 Vortherapie, ASCT-Versagen oder -Nichteignung und fehlender Eignung oder Möglichkeit für CAR-T. 339 Patienten wurden zwischen E-Len (maximal zwölf Zyklen) und R-GemOx randomisiert. Das Register führt zusätzlich einen Monotherapiearm.",
+    "endpoint": "Unabhängig beurteiltes PFS im randomisierten Vergleich E-Len gegen R-GemOx.",
+    "evidence": "Kongressdaten",
+    "assessment": "Nach median 10,1 Monaten Nachbeobachtung betrug das mediane PFS 16,5 vs. 3,4 Monate, HR 0,40 (95%-KI 0,30–0,55). CR 51,4 % vs. 28,3 %. Infektionen Grad 3–4 betrafen 28,9 % vs. 9,4 %. Die OS-Analyse war bei 99 von 201 geplanten Ereignissen unreif (HR 0,998).",
+    "sources": [
+      {
+        "kind": "Sponsor-Topline",
+        "label": "AbbVie · Erste Meldung zum PFS",
+        "url": "https://news.abbvie.com/2026-06-29-AbbVie-Announces-Positive-Phase-3-Results-for-Epcoritamab-Plus-Lenalidomide-in-Patients-with-Relapsed-or-Refractory-Diffuse-Large-B-Cell-Lymphoma",
+        "date": "2026-06-29"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #919 · Primäranalyse von PFS und Sicherheit",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684776",
+        "date": "2026-11-04",
+        "ash": 919
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #5463 · Patientenberichtete Lebensqualität",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684963",
+        "date": "2026-11-04"
+      }
+    ],
+    "partners": [
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "M22-128",
+      "E-Len Gemcitabin Oxaliplatin Rituximab",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma"
+    ],
+    "sponsor": "Genmab",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06508658",
+    "registry_date": "2026-04-08",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06510491",
+    "name": "Epcoritamab bei vorbehandeltem Waldenström",
+    "entities": [
+      "Morbus Waldenström"
+    ],
+    "phase": "II",
+    "setting": "Rezidiv · behandlungsbedürftiger WM",
+    "regimen": "Epcoritamab-Monotherapie",
+    "design": "Akademische Phase II mit Sicherheitsvorlauf bei vorbehandeltem CD20-positivem lymphoplasmozytischem Lymphom / Morbus Waldenström.",
+    "endpoint": "Gesamtansprechrate nach modifizierten IWWM-6-Kriterien.",
+    "evidence": "Studiendesign",
+    "assessment": "Das US-Protokoll verwendet die WM-spezifische ORR. Bei einem Vergleich mit HOVON 178 sind die unterschiedlichen Ansprechschwellen zu beachten.",
+    "sources": [
+      {
+        "kind": "Studienprotokoll",
+        "label": "NCI · Einschluss und WM-spezifische Endpunkte",
+        "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2024-10206"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "24-121",
+      "Dana-Farber IWWM BTKi",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "WM LPL lymphoplasmozytisches Lymphom Makroglobulinämie Waldenstroem"
+    ],
+    "sponsor": "Gottfried von Keudell, MD PhD",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06510491",
+    "registry_date": "2026-03-13",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06563596",
+    "name": "EZR",
+    "entities": [
+      "FL",
+      "MZL"
+    ],
+    "phase": "II",
+    "setting": "Rezidiv · entitätsspezifische Kohorten",
+    "regimen": "Epcoritamab + Zanubrutinib + Rituximab",
+    "design": "Einarmige Phase II mit eigenen Kohorten für r/r FL und r/r MZL.",
+    "endpoint": "Beim FL beste komplette metabolische Remission und beim MZL komplette Remission innerhalb der ersten sechs Monate.",
+    "evidence": "Studiendesign",
+    "assessment": "Das Studienzentrum gibt für FL und MZL getrennte Ansprechkriterien an. Ein Vergleich mit einer BTK-Inhibitor-Monotherapie ist im Protokoll nicht vorgesehen.",
+    "sources": [
+      {
+        "kind": "Studienzentrum",
+        "label": "Dana-Farber · EZR-Studie",
+        "url": "https://www.dana-farber.org/clinical-trials/24-393"
+      }
+    ],
+    "partners": [
+      "Zanubrutinib",
+      "Rituximab"
+    ],
+    "keywords": [
+      "24-393",
+      "BTKi BTK-Hemmer",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma",
+      "Marginalzonenlymphom marginal zone lymphoma"
+    ],
+    "sponsor": "Reid Merryman, MD",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06563596",
+    "registry_date": "2026-09-25",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06672705",
+    "name": "Epcoritamab bei B-Zell-PTLD",
+    "entities": [
+      "PTLD"
+    ],
+    "phase": "Ib",
+    "setting": "Rezidiv nach solider Organtransplantation",
+    "regimen": "Epcoritamab-Monotherapie",
+    "design": "Einarmige Sicherheitsstudie für CD20-positive B-Zell-PTLD nach solider Organtransplantation und Versagen von Rituximab mit oder ohne Chemotherapie. EBV-positive und EBV-negative PTLD sind einschlussfähig.",
+    "endpoint": "Häufigkeit unerwünschter Ereignisse.",
+    "evidence": "Studiendesign",
+    "assessment": "Die Population umfasst Empfänger solider Organe. Für eine PTLD nach allogener Stammzelltransplantation liefert dieses Protokoll daher keine direkte Wirksamkeitsschätzung.",
+    "sources": [
+      {
+        "kind": "Studienzentrum",
+        "label": "Ohio State University · PTLD-Studie",
+        "url": "https://cancer.osu.edu/for-patients-and-caregivers/learn-about-cancers-and-treatments/innovation-at-the-james/clinical-trials/find-a-clinical-trial/phase-ib-study-to-assess-the-efficacy-and-safety-1"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "OSU-23408",
+      "Transplantation EBV SOT Ohio State",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "posttransplantationsassoziierte lymphoproliferative Erkrankung post-transplant lymphoproliferative disorder"
+    ],
+    "sponsor": "Timothy Voorhees",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06672705",
+    "registry_date": "2026-09-24",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06796998",
+    "name": "Epcoritamab beim unbehandelten MZL",
+    "entities": [
+      "MZL"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · behandlungsbedürftiges MZL",
+    "regimen": "Epcoritamab-Monotherapie",
+    "design": "Offene einarmige Phase II bei neu diagnostiziertem, therapiebedürftigem Marginalzonenlymphom. Für einzelne extranodale Manifestationen sind eigene Kriterien zur Beurteilbarkeit vorgesehen.",
+    "endpoint": "Komplette Remission nach zwölf Monaten.",
+    "evidence": "Studiendesign",
+    "assessment": "Die Studie prüft eine Epcoritamab-Monotherapie bereits in der ersten Linie. Das Register sieht 25 Teilnehmer vor.",
+    "sources": [
+      {
+        "kind": "Studienprotokoll",
+        "label": "NCI · Unbehandeltes Marginalzonenlymphom",
+        "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2025-06276"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "20240621",
+      "Miami MALT EMZL",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "Marginalzonenlymphom marginal zone lymphoma"
+    ],
+    "sponsor": "Izidore Lossos, MD",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06796998",
+    "registry_date": "2026-10-15",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06931652",
+    "name": "e-REVRI",
+    "entities": [
+      "Primäres ZNS-Lymphom"
+    ],
+    "phase": "II",
+    "setting": "Rezidiv · primäres ZNS-Lymphom",
+    "regimen": "Epcoritamab + Rituximab und Lenalidomid",
+    "design": "Einarmige akademische Studie bei rezidiviertem oder refraktärem primären großzelligen ZNS-Lymphom. Epcoritamab wird während Induktion und Erhaltung eingesetzt. Rituximab und Lenalidomid ergänzen die Induktion.",
+    "endpoint": "Beste objektive Ansprechrate in der r/r PCNSL-Kohorte.",
+    "evidence": "Studiendesign",
+    "assessment": "Das Protokoll untersucht die Kombination bei primärer ZNS-Erkrankung. Es liefert die Grundlage für eine gesonderte ZNS-Auswertung.",
+    "sources": [
+      {
+        "kind": "Studienregister",
+        "label": "CTIS · Europäisches e-REVRI-Protokoll",
+        "url": "https://euclinicaltrials.eu/ctis-public/view/2023-505834-84-00"
+      }
+    ],
+    "partners": [
+      "Rituximab",
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "e-REVRI",
+      "LYSA LYSARC ZNSL PCNSL CNS Lymphom",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "PCNSL PZNSL primäres ZNS-Lymphom primäres zerebrales Lymphom"
+    ],
+    "sponsor": "The Lymphoma Academic Research Organisation",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06931652",
+    "registry_date": "2026-06-15",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT07197307",
+    "name": "CLEAR · GLA 2024-2",
+    "entities": [
+      "DLBCL / LBCL"
+    ],
+    "phase": "II",
+    "setting": "Rezidiv · r/r LBCL",
+    "regimen": "Loncastuximab Tesirin + Epcoritamab",
+    "design": "Deutsche einarmige Phase II bei r/r aggressivem B-Zell-Lymphom. Die Kombination verbindet ein CD19-gerichtetes Antikörper-Wirkstoff-Konjugat mit einem CD20×CD3-Antikörper.",
+    "endpoint": "Beste Gesamtansprechrate innerhalb von zwölf Monaten ab Beginn der Studienbehandlung.",
+    "evidence": "Studiendesign",
+    "assessment": "Für die Kombination sind bis zu 120 Teilnehmer geplant. Die Studie untersucht die Aktivität bei zuvor behandelten Patienten.",
+    "sources": [
+      {
+        "kind": "Studienzentrum",
+        "label": "Charité · CLEAR, Protokoll WWU23_0006",
+        "url": "https://cccc-studien.charite.de/studie/07197307.html"
+      }
+    ],
+    "partners": [
+      "Loncastuximab Tesirin"
+    ],
+    "keywords": [
+      "WWU23_0006",
+      "Loncastuximab tesirine ADC Münster German Lymphoma Alliance",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma"
+    ],
+    "sponsor": "Universität Münster",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07197307",
+    "registry_date": "2026-07-30",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT07783594",
+    "name": "Epcoritamab vs. Watch and Wait",
+    "entities": [
+      "FL"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · niedrige Tumorlast",
+    "regimen": "Epcoritamab vs. aktive Beobachtung",
+    "design": "Offene randomisierte Studie von MD Anderson bei bisher unbehandeltem FL mit niedriger Tumorlast nach GELF. Der Kontrollarm wird beobachtet.",
+    "endpoint": "Im strukturierten Registerfeld stehen Sicherheit und unerwünschte Ereignisse. Als klinische Fragestellung nennt die Kurzbeschreibung die Zeit bis zur nächsten Behandlung.",
+    "evidence": "Studiendesign",
+    "assessment": "Es handelt sich um eine Frühintervention bei Patienten ohne unmittelbare Therapieindikation. Der Vergleich mit Beobachtung adressiert einen anderen Entscheidungspunkt als die FL-Erstlinienstudien bei hoher Tumorlast.",
+    "sources": [],
+    "partners": [],
+    "keywords": [
+      "2025-1839",
+      "watchful waiting watch and wait niedrig low tumor burden GELF MD Anderson",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "follikuläres Lymphom follikuläre Lymphome follicular lymphoma"
+    ],
+    "sponsor": "M.D. Anderson Cancer Center",
+    "status": "Rekrutierung ausstehend",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07783594",
+    "registry_date": "2026-11-02",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT07814001",
+    "name": "BiFAST",
+    "entities": [
+      "DLBCL / LBCL"
+    ],
+    "phase": "II",
+    "setting": "3. Linie · Rezidiv nach CAR-T in 2L",
+    "regimen": "Epcoritamab + Lenalidomid nach CAR-T-Versagen",
+    "design": "LYSA/LYSARC untersucht eine beschleunigte Aufdosierung mit Lenalidomid bei CD20-positivem LBCL nach CAR-T in zweiter Linie. Einarmiges Design bei bereits dokumentiertem Rezidiv oder refraktärer Erkrankung.",
+    "endpoint": "Gesamtansprechrate nach Lugano.",
+    "evidence": "Studiendesign",
+    "assessment": "Die Zielpopulation hat bereits ein Therapieversagen nach CAR-T. Damit prüft BiFAST eine andere Situation als die präemptive Intervention bei ctDNA-Positivität in EpLCART.",
+    "sources": [
+      {
+        "kind": "Studienregister",
+        "label": "CTIS · Europäisches BiFAST-Protokoll",
+        "url": "https://euclinicaltrials.eu/ctis-public/view/2025-520895-24-00"
+      }
+    ],
+    "partners": [
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "BiFAST",
+      "LYSA LYSARC post CAR-T",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "diffus großzelliges B-Zell-Lymphom diffus grosszelliges B-Zell-Lymphom großzellige B-Zell-Lymphome large B-cell lymphoma"
+    ],
+    "sponsor": "The Lymphoma Academic Research Organisation",
+    "status": "Rekrutierung ausstehend",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07814001",
+    "registry_date": "2026-09-10",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT07917780",
+    "name": "CLL-RT2",
+    "entities": [
+      "Richter-Transformation"
+    ],
+    "phase": "III",
+    "setting": "Ersttherapie der DLBCL-Typ-Richter-Transformation",
+    "regimen": "Pirtobrutinib + Epcoritamab vs. R-(mini)-CHOP",
+    "design": "Offene, 1:1-randomisierte multizentrische Studie bei bisher unbehandelter DLBCL-Typ-Richter-Transformation. Die DCLLSG plant 116 Teilnehmer und führt die Studie als rekrutierend.",
+    "endpoint": "Prüfarztbeurteiltes PFS nach Lugano.",
+    "evidence": "Studiendesign",
+    "assessment": "Studiengruppe, CTIS-Protokolltitel und offizieller NCT-Titel führen Phase III. Das strukturierte NCT-Phasenfeld nennt Phase II. Die NCT-Einschlusskriterien verweisen zudem auf CLL-Frail2. Phase und Zielpopulation folgen hier der DCLLSG.",
+    "sources": [
+      {
+        "kind": "Studiengruppe",
+        "label": "DCLLSG · CLL-RT2 mit Studienphase, Sponsor und Endpunkt",
+        "url": "https://www.dcllsg.com/cll-rt2/"
+      },
+      {
+        "kind": "Studienregister",
+        "label": "CTIS · EU-Prüfnummer 2024-513445-37-00",
+        "url": "https://euclinicaltrials.eu/ctis-public/view/2024-513445-37-00"
+      }
+    ],
+    "partners": [
+      "Pirtobrutinib"
+    ],
+    "keywords": [
+      "CLLRT2",
+      "CLLRT2 DCLLSG DCLL German CLL Study Group BTKi ncBTKi",
+      "CLL",
+      "Tepkinly Epkinly GEN3013 GEN-3013 ABBV-GMAB-3013 DuoBody",
+      "CD3xCD20 CD20xCD3 CD3 CD20 TCE T-cell engager T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "Richter-Syndrom Richtertransformation Richter syndrome"
+    ],
+    "sponsor": "Universität zu Köln · Deutsche CLL Studiengruppe",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07917780",
+    "registry_date": "2026-11-19",
+    "drugs": [
+      "Epcoritamab"
+    ],
+    "manufacturers": [
+      "AbbVie",
+      "Genmab"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (CD20×CD3)"
+    ],
+    "reviewed_on": "2026-12-08"
+  }
+]

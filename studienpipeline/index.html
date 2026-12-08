@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102744">
+  <meta name="description" content="Kuratierte hämatologische Studien nach Entität, Medikament, Wirkstoffgruppe und Hersteller durchsuchen. Studiendesigns, Ergebnisse und Originalquellen vergleichen.">
+  <title>Studienpipeline · Medizinische Suchtools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap">
+      <a class="back" href="../">← Werkzeugübersicht</a>
+      <h1>Studienpipeline</h1>
+      <p>Hämatologische Studien, ihre Ergebnisse und die Originalquellen.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <form id="filters" role="search" aria-label="Studien durchsuchen">
+      <label for="q">Archiv durchsuchen</label>
+      <input id="q" name="q" type="search" placeholder="Studienname, NCT-Nummer, Regime oder Stichwort" autocomplete="off">
+      <div class="filters">
+        <label>Entität<select id="entity" name="entity"><option value="">Alle Entitäten</option></select></label>
+        <label>Medikament<select id="drug" name="drug"><option value="">Alle Medikamente</option></select></label>
+        <label>Medikamentengruppe<select id="group" name="group"><option value="">Alle Gruppen</option></select></label>
+        <label>Hersteller / Entwickler<select id="company" name="company"><option value="">Alle Hersteller</option></select></label>
+      </div>
+    </form>
+    <div class="results-head">
+      <div><h2 id="count" aria-live="polite">Studien werden geladen …</h2><p id="freshness"></p></div>
+      <div class="actions">
+        <button id="reset" type="button" class="quiet" hidden>Filter zurücksetzen</button>
+        <label>Sortierung
+          <select id="sort">
+            <option value="phase">Höchste Phase zuerst</option>
+            <option value="entity">Entität A–Z</option>
+            <option value="drug">Medikament A–Z</option>
+            <option value="group">Medikamentengruppe A–Z</option>
+            <option value="company">Hersteller A–Z</option>
+            <option value="name">Studienname A–Z</option>
+            <option value="recent">Neueste Quelle zuerst</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <p id="notice" role="status" hidden></p>
+    <div id="catalog"></div>
+    <noscript>Bitte JavaScript aktivieren, um das Archiv zu durchsuchen.</noscript>
+  </main>
+  <dialog id="detail" aria-labelledby="study-title">
+    <div class="dialog-body">
+      <div class="dialog-top"><span id="study-id"></span><button id="close" type="button" autofocus>Schließen</button></div>
+      <div id="detail-content"></div>
+    </div>
+  </dialog>
+</body>
+</html>
