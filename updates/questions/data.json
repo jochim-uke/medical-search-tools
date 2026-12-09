@@ -2052,5 +2052,343 @@
         "text": "Erstfassung. ENCORE-1 bis ASH 2026 #703, die drei TRANSCEND-Situationen, JCAR014-Langzeitdaten und zusätzliche Salvage- und Konsolidierungsprotokolle quellenbezogen ausgewertet."
       }
     ]
+  },
+  {
+    "slug": "bcma-car-t-myelom-bridging-verlaengern",
+    "entryId": "clinical:bcma-car-t-myelom-bridging-verlaengern",
+    "title": "Sollten wir beim rezidivierten Myelom eine verfügbare BCMA-CAR-T-Infusion verschieben, um durch längeres Bridging eine tiefere Remission zu erreichen?",
+    "updated": "2026-12-09",
+    "tags": [
+      "Multiples Myelom",
+      "CAR-T",
+      "BCMA",
+      "Bridging",
+      "Talquetamab",
+      "Cilta-cel",
+      "Ide-cel"
+    ],
+    "scope": "Entscheidung vor Beginn der Lymphodepletion bei rezidiviertem oder refraktärem multiplem Myelom. Das BCMA-CAR-T-Produkt ist freigegeben, ein Termin steht zur Verfügung und die aktuelle Infusionsfähigkeit wird im Board geprüft. Betrachtet wird der freiwillige Aufschub allein zur weiteren Zytoreduktion. Holding vor Leukapherese, Bridging während der Herstellung und medizinisch erforderliche Verzögerungen haben andere Voraussetzungen.",
+    "answer": "Bei kontrollierter Erkrankung und medizinischer Eignung würden wir die geplante Lymphodepletion und Infusion beibehalten. Für einen zusätzlichen Bridging-Zyklus allein mit dem Ziel, aus einer PR eine VGPR oder CR zu machen, fanden wir keinen direkten Nachweis eines PFS-, Überlebens- oder Sicherheitsvorteils. Besonders ungünstig ist ein Progress unter Bridging. Das ist Anlass, Krankheitsdynamik, Organbedrohung und Infusionsfähigkeit neu zu bewerten. Eine klinisch relevante aktive Infektion oder schwere fortbestehende Toxizität kann einen Aufschub erforderlich machen.",
+    "answerSources": [
+      "ct4",
+      "hh",
+      "we",
+      "panel"
+    ],
+    "takeaways": [
+      {
+        "title": "Termin bei PR oder kontrollierter niedriger Tumorlast",
+        "text": "Bei klinischer Stabilität, erholten Organfunktionen und freigegebenem Produkt würden wir den vorgesehenen Termin nutzen. In CARTITUDE-4 lagen die 30-Monats-PFS-Schätzungen für PR und ≥VGPR dicht beieinander. Eine formale VGPR ist als Voraussetzung für die Infusion nicht validiert.",
+        "sources": [
+          "ct4",
+          "panel"
+        ]
+      },
+      {
+        "title": "Unkontrollierter Progress verändert die Entscheidung",
+        "text": "Bei rasch wachsendem extramedullärem Befall, Plasmazellleukämie oder drohendem Organverlust erneut prüfen, ob eine rasche andere Zytoreduktion die Infusion überhaupt sicher erreichbar macht. Ein zusätzlicher Zyklus des bereits unwirksamen Regimes hat dafür keine belegte Erfolgswahrscheinlichkeit. Erforderlichen Aufschub mit konkretem Ziel und zeitnaher Reevaluation vereinbaren.",
+        "sources": [
+          "ct4",
+          "at",
+          "panel"
+        ]
+      },
+      {
+        "title": "Tiefe Remission kann für die Sicherheit relevant sein",
+        "text": "Das Hamburger Signal für weniger Toxizität bei ≥VGPR ist klinisch bedeutsam. Ob eine bereits erreichte PR durch Weiterbehandlung so vertieft werden kann, dass sich dieses Risiko kausal senkt, ist offen. Bei eingeschränkter Knochenmarkreserve oder aktiver Infektion wiegt die zusätzliche Exposition besonders schwer.",
+        "sources": [
+          "hh",
+          "fr",
+          "ash26",
+          "panel"
+        ]
+      },
+      {
+        "title": "Die laufende Antwort anhand der passenden Marker beurteilen",
+        "text": "Bei messbarer Leichtkettensekretion kann der Verlauf der involvierten freien Leichtkette bzw. der Differenz zur nicht involvierten Leichtkette die Dynamik früher zeigen als ein intaktes M-Protein. Nierenfunktion und Ausgangswert mitlesen. Bei extramedullärer oder wenig sekretorischer Erkrankung klinische Befunde und gezielte Bildgebung einbeziehen. Ein einzelner Laborgrenzwert ist kein validiertes Kriterium für die Terminvergabe.",
+        "sources": [
+          "panel",
+          "at",
+          "ct4"
+        ]
+      }
+    ],
+    "evidenceNote": "Die randomisierte CARTITUDE-4-Hauptstudie untersuchte die Wahl der Therapie. Ihre Bridging-Auswertungen sind explorative Vergleiche innerhalb des Cilta-cel-Arms. Die übrigen klinischen Daten stammen überwiegend von bereits Infundierten. Keine dieser Studien teilt bei Produktfreigabe geeignete Patienten einer sofortigen Infusion oder einem zusätzlichen Zyklus zu.",
+    "evidenceGroups": [
+      {
+        "title": "Remissionstiefe vor Infusion und spätere Endpunkte",
+        "studyIds": [
+          "ct4",
+          "hh",
+          "we",
+          "at"
+        ]
+      },
+      {
+        "title": "Nutzen und Risiken der Überbrückung",
+        "studyIds": [
+          "dh",
+          "fr",
+          "ash26"
+        ]
+      },
+      {
+        "title": "Klinische Entscheidung bei Produktfreigabe",
+        "studyIds": [
+          "panel"
+        ]
+      }
+    ],
+    "studies": [
+      {
+        "id": "ct4",
+        "family": "cartitude-4",
+        "title": "CARTITUDE-4 · PFS nach Ansprechen auf DPd oder PVd",
+        "publication": "Randomisierte Phase III als Vollpublikation (NEJM 2023). Bridging-Analysen als Kongressdaten (IMS 2024 und ASH 2025 #2215).",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "Lenalidomid-refraktäres Myelom nach 1–3 Vortherapien. Von 208 dem Cilta-cel-Arm zugeteilten Patienten erhielten 176 das Produkt als Studientherapie, 20 weitere erst als Folgetherapie. Die spätere Analyse umfasst diese 196 Infundierten, davon 172 mit DPd und 24 mit PVd als Bridging.",
+        "followUp": "Median 2 Bridging-Zyklen (1–6). Im aktualisierten Studiendatenschnitt medianes Follow-up 33,6 Monate. PFS der Ansprechgruppen ab Infusion.",
+        "efficacy": "30-Monats-PFS bei ≥VGPR (n=42) 75,9 % (95%-KI 59,8–86,2), PR (n=70) 72,9 % (60,4–82,1), MR/SD (n=61) 56,5 % (42,8–68,1), PD (n=20) 30,0 % (12,3–50,1). Drei waren nicht beurteilbar. In der früheren Analyse erreichten 148/176 einen Paraproteinabfall ≥25 %. Gegenüber den übrigen 28 betrug die PFS-HR 0,32 (95%-KI 0,16–0,66) bei 15,9 Monaten Follow-up.",
+        "toxicity": "Für die Entscheidung, durch einen weiteren Zyklus schwere Toxizitäten zu vermeiden, liegt aus dieser Analyse kein kontrollierter Effektschätzer vor.",
+        "limitation": "Randomisiert wurde Cilta-cel versus DPd/PVd. Weder Zahl der Zyklen noch erzielte Remissionstiefe waren randomisiert. Die 32 Patienten mit Progress oder Tod vor protokollgemäßer Infusion fehlen in der frühen Analyse. Die spätere erfasst 20 davon wieder. Ähnliche Punktschätzer für PR und ≥VGPR belegen keine Gleichwertigkeit.",
+        "links": [
+          {
+            "label": "ASH 2025 · aktualisierte Bridging-Analyse",
+            "url": "https://ashpublications.org/blood/article/146/Supplement%201/2215/551052/Effectiveness-of-bridging-therapy-corresponds-to"
+          },
+          {
+            "label": "IMS 2024 · frühere Analyse derselben Studie",
+            "url": "https://www.sciencedirect.com/science/article/pii/S2152265024016987"
+          },
+          {
+            "label": "Randomisierte Hauptpublikation",
+            "url": "https://doi.org/10.1056/NEJMoa2303379"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:9bb7004b94fdbb9fdbc09401a3fac8c8",
+            "label": "CARTITUDE-4 · Hauptpublikation im Archiv"
+          }
+        ]
+      },
+      {
+        "id": "hh",
+        "family": "artzenroth-hamburg",
+        "title": "Hamburg · Holding, adaptives Bridging und Toxizität",
+        "publication": "Artzenroth et al. · Transplantation and Cellular Therapy 2026 · retrospektive Einzelzentrumsstudie, Vollpublikation.",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "88 konsekutiv Infundierte, median 4 Vortherapien. Ide-cel bei 22 und Cilta-cel bei 66. Holding bei 80/88, Bridging bei 87/88. Von 79 mit beiden Phasen wechselten 32 nach Apherese wegen unzureichenden Ansprechens das Regime.",
+        "followUp": "Explorative 12-Monats-PFS-Auswertung mit 5 Ereignissen unter 35 Patienten mit ≥VGPR und 20 unter 53 mit <VGPR.",
+        "efficacy": "60/88 erreichten mindestens eine PR vor Infusion. Geschätztes 12-Monats-PFS bei ≥VGPR 88,9 % (95%-KI 61,8–97,2), bei <VGPR 67,2 % (50,0–79,6), Log-Rank-p=0,062.",
+        "toxicity": "Primärer Endpunkt war mindestens eine Toxizität ≥Grad 2 aus sechs Kategorien, darunter CRS, ICANS, Hämatotoxizität und Infektion. Ereignisse bei 8/35 mit ≥VGPR und 25/53 mit <VGPR. Adjustiertes RR für ≥VGPR gegenüber <VGPR 0,50 (95%-KI 0,26–0,98), adjustiert für Produkt und extramedullären Befall.",
+        "limitation": "Die präinfusionelle Antwort kann Beiträge aus Holding und Bridging enthalten. Die 53 mit <VGPR umfassen auch 14 mit Progress. Das Komposit erlaubt keinen kausalen Schluss für eine einzelne Toxizität. Der Regimewechsel bei schlechtem Verlauf war eine klinische Entscheidung.",
+        "links": [
+          {
+            "label": "Originalarbeit mit ergänzender PFS-Analyse",
+            "url": "https://doi.org/10.1016/j.jtct.2026.08.044"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "we",
+        "family": "wesener-bridging",
+        "title": "Europäische Multizenterkohorte · Prognose und Regimewahl",
+        "publication": "Wesener et al. · Haematologica 2026 · retrospektive Vollpublikation mit Supplement.",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "399 BCMA-CAR-T-Empfänger aus 11 Zentren. 348 mit Bridging (median 6 Vortherapien), 51 ohne (median 5). Unter anderem 49 mit Talquetamab und 51 mit Chemotherapie. Extramedullärer Befall in diesen beiden Gruppen bei 20 % bzw. 37 %.",
+        "followUp": "Medianes Follow-up 14 Monate (95%-KI 13–15). Median 63 Tage von Apherese bis Infusion mit und 52 ohne Bridging.",
+        "efficacy": "Einjahres-PFS nach präinfusioneller Antwort 85 % bei ≥CR, 88 % bei VGPR, 73 % bei PR und 53 % bei <PR. Nach Regime 87 % unter Talquetamab und 52 % unter Chemotherapie. Im adjustierten Modell für Bridging gegenüber keinem Bridging betrug die PFS-HR ab Lymphodepletion 1,30 (95%-KI 0,78–2,24).",
+        "toxicity": "CRS ≥Grad 2 bei 19,5 % mit ≥VGPR und 33,7 % mit ≤PR. Infektionen jeglichen Grades nach Infusion bei 43 % mit versus 24 % ohne Bridging, unadjustiertes RR 1,82 (95%-KI 1,09–3,03).",
+        "limitation": "Die Adjustierung betrifft Bridging ja/nein. Sie liefert keinen bereinigten Talquetamab-Chemotherapie-Vergleich. Die unterschiedlichen Intervalle umfassen Herstellung und Versorgung. Zeitpunkt der Produktfreigabe und elektiver Aufschub wurden nicht als Behandlungsentscheidung verglichen.",
+        "links": [
+          {
+            "label": "Vollpublikation",
+            "url": "https://doi.org/10.3324/haematol.2026.301082"
+          },
+          {
+            "label": "Arbeit mit Supplement · Regimenenner und Ausgangsmerkmale in Tab. S2",
+            "url": "https://haematologica.org/article/download/14387/80807"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "pubmed:42687830",
+            "label": "Kuratierter Archiveintrag"
+          },
+          {
+            "id": "zotero:doi:c98eababc14c91793935c66d662f1bc9",
+            "label": "Bibliografieeintrag derselben Publikation"
+          }
+        ]
+      },
+      {
+        "id": "at",
+        "family": "strassl-austria",
+        "title": "Österreich · Wie viel des PFS-Signals erklärt die Krankheitsbiologie?",
+        "publication": "Strassl et al. · Transplantation and Cellular Therapy 2026 · nationale retrospektive Kohorte, Vollpublikation.",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "90 konsekutiv mit Ide-cel oder Cilta-cel behandelte Patienten mit rezidiviertem/refraktärem Myelom. Vergleich von Polychemotherapie, Talquetamab-basiertem und sonstigem Bridging.",
+        "followUp": "Medianes Follow-up 9,9 Monate. Geschätztes medianes PFS der Gesamtkohorte 17,1 Monate.",
+        "efficacy": "Der unadjustierte PFS-Nachteil der Polychemotherapie war nach Adjustierung für extramedullären Befall/Plasmazellleukämie und IMWG-Hochrisiko nicht mehr statistisch signifikant. Für extramedullären Befall/Plasmazellleukämie gegenüber deren Fehlen betrug die adjustierte PFS-HR 4,85 (KI im öffentlich zugänglichen Abstract nicht angegeben). Der Zusammenhang von ≥VGPR und besserem PFS blieb im zweiten Modell unsicher.",
+        "toxicity": "In dieser Kohorte zeigte sich kein Zusammenhang von Polychemotherapie mit prolongierten Zytopenien oder vermehrten Infektionen. Die hämatopoetische Reserve war prognostisch relevant.",
+        "limitation": "Kleine Gruppen und kurze Nachbeobachtung begrenzen die Adjustierung. Persistierende Aggressivität und Nutzen einer tatsächlich erreichten Zytoreduktion können gleichzeitig eine Rolle spielen.",
+        "links": [
+          {
+            "label": "Originalpublikation · PubMed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42392508/"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "dh",
+        "family": "dhakal-tal-bridge",
+        "title": "Talquetamab vor BCMA-CAR-T · Wer erreicht die Infusion?",
+        "publication": "Dhakal et al. · Blood 2025 · multizentrische retrospektive Vollpublikation.",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "134 Patienten mit Talquetamab-Bridging an 20 Zentren, median 5 Vortherapien. 119/134 erhielten anschließend CAR-T (98 Cilta-cel, 21 Ide-cel). Quellpopulation sind hier alle mit Talquetamab Behandelten.",
+        "followUp": "Talquetamab median 23 Tage. Medianes Follow-up 6,9 Monate ab erster Talquetamabgabe, 4,2 Monate ab CAR-T.",
+        "efficacy": "71 % sprachen auf das Bridging an. Von den 15 ohne CAR-T hatten 7 einen Progress, bei 6 scheiterte die Herstellung und 2 entschieden sich gegen die Infusion. Nach CAR-T betrug die berichtete Ansprechrate 88 %.",
+        "toxicity": "Unter Talquetamab keine CRS ≥Grad 3, 2 % ICANS Grad 3. Orale Nebenwirkungen bei 70 %. Nach CAR-T wurden 5 % Infektionen ≥Grad 3 berichtet.",
+        "limitation": "Belegt die Durchführbarkeit einer zeitlich begrenzten GPRC5D-gerichteten Überbrückung. Ein Vergleich mit Fortsetzung über die Produktfreigabe hinaus fehlt. Die 15 Ausfälle sind keine Schätzung des Risikos eines elektiven Zusatzzyklus.",
+        "links": [
+          {
+            "label": "Blood · Originalpublikation",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40749169/"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "fr",
+        "family": "frenking-hematorecovery",
+        "title": "Intensität der Chemotherapie · Hämatotoxizität und Infektionen",
+        "publication": "Frenking et al. · Blood Advances 2025 · retrospektive Vollpublikation.",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "158 Infundierte (136 Ide-cel, 22 Cilta-cel). 82 ohne klassische Zytostatika, 55 mit 1–2 und 21 mit ≥3 klassischen Zytostatika oder Hochdosistherapie mit Stammzellunterstützung.",
+        "followUp": "Medianes Follow-up 9,8 Monate (95%-KI 8,2–11,2). Frühe Hämatotoxizität bis Tag 30, späte an Tag 31–90.",
+        "efficacy": "PFS-HR 2,49 (95%-KI 1,27–4,87) für intensive gegenüber nicht klassisch zytotoxischer Überbrückung. Die Zuordnung zum Regime war klinisch bestimmt.",
+        "toxicity": "Unter intensivem Bridging erholten sich Neutrophile und Thrombozyten langsamer. Schwere späte Zytopenien und schwere Infektionen waren häufiger. Bereits vor Lymphodepletion hatten 33 % in der intensiven Gruppe schwere Zytopenien gegenüber 9,9 % in der Gruppe ohne klassische Zytostatika.",
+        "limitation": "Die Intensität bildet auch die klinische Ausgangssituation ab. Die Daten schätzen den zusätzlichen Schaden eines weiteren Zyklus desselben Regimes nicht.",
+        "links": [
+          {
+            "label": "Originalarbeit mit ergänzenden Tabellen",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12361772/"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "ash26",
+        "family": "moffitt-tal-cilta",
+        "title": "Talquetamab vor Cilta-cel · Spättoxizitäten trotz Zytoreduktion",
+        "publication": "Duca et al. · ASH 2026 #4180 · öffentliches Kongressabstract, monozentrische Auswertung.",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "73 konsekutiv nach Talquetamab-Bridging mit Cilta-cel Infundierte, median 4 Vortherapien. Alle waren gegenüber den drei wesentlichen Wirkstoffklassen exponiert.",
+        "followUp": "Median 43 Tage vom Talquetamab-Start bis zur Infusion (21–101). Follow-up ab Apherese median 12,7 Monate (2,3–30,0).",
+        "efficacy": "Bei 46/66 auswertbaren Patienten lag die Knochenmarkinfiltration vor Lymphodepletion unter 5 %. Dieser Befund beschreibt die Tumorlast im Knochenmark und erlaubt keinen Vergleich der Bridging-Dauer.",
+        "toxicity": "Kein CRS oder ICANS ≥Grad 3. Verzögerte Neuro- oder GI-Toxizität bei 11/73 (15,1 %), darunter 9 kraniale Neuropathien, 1 Parkinsonismus bei gleichzeitig bestehender Neuropathie und 3 Enterokolitiden. Die Kategorien überlappen.",
+        "limitation": "Ohne Vergleichsarm und mit wenigen Ereignissen lässt sich ein Risiko weder Talquetamab noch einem bestimmten Bridging-Intervall zuschreiben. Mögliche Überschneidungen mit anderen US-Kohorten sind nicht auflösbar. Nenner werden nicht addiert.",
+        "links": [
+          {
+            "label": "ASH 2026 · Originalabstract #4180",
+            "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=694157"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "panel",
+        "family": "entscheidung-bei-produktfreigabe",
+        "title": "Entscheidung vor Lymphodepletion · Expertenkonsens und Fachinformation",
+        "publication": "Europäisches Expertenpanel · Bone Marrow Transplantation 2026. Ergänzend IMWG-Sequenzierungsempfehlung und EU-Produktinformationen.",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Zehn europäische Experten, qualitative Interviews und Workshop zum Bridging vor BCMA-CAR-T. Keine prospektive Patientenkohorte.",
+        "followUp": "Kein patientenbezogenes Follow-up. Die Empfehlungen betreffen die Planung zwischen Apherese, Lymphodepletion und Infusion.",
+        "efficacy": "Das Panel hält bei geringer Tumorlast auch Krankheitsstabilität für ausreichend. Es erwägt bei rascher Antwort im Einzelfall einen Zusatzzyklus. Über Art und Dauer einer Verlängerung bestand kein Konsens. Bei erfolgreicher Herstellung befürwortet es die Infusion auch nach tiefer Remission.",
+        "toxicity": "Vor Therapiebeginn aktuelle Infektionssituation, Organfunktion und therapiebedingte Toxizität gemäß der jeweiligen Fachinformation prüfen. Für Cilta-cel zählt auch eine rasche Progression zu den Gründen, den Termin medizinisch neu zu bewerten.",
+        "limitation": "Expertenempfehlung und produktspezifische Sicherheitsvorgaben beantworten verschiedene Fragen. Keine der Quellen liefert eine Überlebens-HR für einen allein zur Remissionsvertiefung verschobenen Termin.",
+        "links": [
+          {
+            "label": "Europäisches Panel · Abschnitt zur Bridging-Dauer",
+            "url": "https://doi.org/10.1038/s41409-026-02905-1"
+          },
+          {
+            "label": "IMWG · Sequenzierung von Immuntherapien",
+            "url": "https://doi.org/10.1038/s41375-024-02482-6"
+          },
+          {
+            "label": "EMA · Cilta-cel, Produktinformation",
+            "url": "https://www.ema.europa.eu/en/documents/product-information/carvykti-epar-product-information_en.pdf"
+          },
+          {
+            "label": "EMA · Ide-cel, Produktinformation",
+            "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/abecma"
+          },
+          {
+            "label": "Serielle freie Leichtketten · prospektive Untersuchung außerhalb des CAR-T-Settings",
+            "url": "https://doi.org/10.1038/s41408-021-00600-6"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:faf328fee30a9b18e572bc6c58604802",
+            "label": "IMWG-Sequenzierungsempfehlung im Archiv"
+          }
+        ]
+      }
+    ],
+    "interpretation": [
+      "Die klinische Frage beginnt an dem Tag, an dem Produkt und Patient bereit sind. Ein PFS ab Infusion erfasst einen Progress, eine Infektion oder den Verlust der Eignung während eines elektiven Aufschubs bei anschließend nicht Infundierten überhaupt nicht. Auch die Dauer von der Apherese bis zur Infusion vermischt Herstellungszeit, Logistik, Krankheit und bewusste Therapieentscheidung.",
+      "Eine tiefe Antwort kann geringere Tumorlast bewirken und zugleich empfindlichere Krankheitsbiologie anzeigen. Regimewahl, Ausgangstumorlast, extramedullärer Befall und hämatopoetische Reserve beeinflussen sowohl das Ansprechen als auch den weiteren Verlauf. Der Unterschied zwischen PR und Progress ist für die Entscheidung anders zu gewichten als der zwischen PR und VGPR.",
+      "Eine belastbare Beobachtungsstudie müsste alle zum Zeitpunkt der Produktfreigabe geeigneten Patienten einschließen, beide Strategien ab diesem gemeinsamen Zeitpunkt vergleichen und die Gründe für den Aufschub dokumentieren. Endpunkte wären unter anderem Infusionswahrscheinlichkeit, Progression oder Tod ab Freigabe, schwere Toxizität und Lebensqualität. Nur später Infundierte retrospektiv nach Zahl der Zyklen aufzuteilen, selektiert für Patienten, die lange genug stabil blieben.",
+      "Die CARTITUDE-4-Auswertungen überlappen. Wesener ist im Archiv einmal als kuratierte Meldung und einmal als bibliografischer Datensatz vertreten. Mögliche Überschneidungen zwischen Real-World-Kohorten verhindern einen verlässlichen gepoolten Nenner."
+    ],
+    "openQuestions": [
+      {
+        "question": "Profitieren bei Freigabe klinisch geeignete Patienten in PR von einem zusätzlichen Zyklus?",
+        "trigger": "Neubewertung bei einem prospektiven Strategievergleich oder einer methodisch belastbaren Registeranalyse mit gemeinsamem Zeitnullpunkt bei Produktfreigabe, dokumentiertem Grund für den Aufschub und Endpunkten einschließlich Nichtinfusion.",
+        "sources": [
+          "ct4",
+          "we",
+          "panel"
+        ]
+      },
+      {
+        "question": "Welche Patienten mit hoher Tumorlast gewinnen durch zusätzliche Zytoreduktion mehr Sicherheit, als sie durch Aufschub verlieren?",
+        "trigger": "Neubewertung bei Vergleichsdaten mit Erfassung von extramedullärer Krankheitslast, Knochenmarkreserve, Infektionen und schweren Einzeltoxizitäten sowie dokumentierten Ausfällen vor Infusion.",
+        "sources": [
+          "hh",
+          "at",
+          "fr",
+          "ash26"
+        ]
+      },
+      {
+        "question": "Können frühe Marker helfen, ein unwirksames Bridging rechtzeitig zu beenden?",
+        "trigger": "Neubewertung nach prospektiver Validierung serieller Leichtketten, geeigneter Bildgebung oder anderer Tumorlastmarker ab Apherese mit dokumentierter Organfunktion und Vergleich klinischer Entscheidungen.",
+        "sources": [
+          "ct4",
+          "we",
+          "panel"
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "date": "2026-12-09",
+        "text": "Erstkuratierung. CARTITUDE-4-Fassungen zusammengeführt, europäische und US-amerikanische Kohorten sowie das ASH-2026-Sicherheitssignal und die Empfehlungen zum Infusionszeitpunkt eingeordnet."
+      }
+    ]
   }
 ]
