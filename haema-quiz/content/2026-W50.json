@@ -1,0 +1,565 @@
+{
+  "id": "2026-W50",
+  "title": "KW 50 · Dezember 2026",
+  "sets": [
+    {
+      "title": "Exposition, Stammzellreserve und neue CAR-T-Ansätze",
+      "questions": [
+        {
+          "topic": "Allo-HSCT · Pharmakokinetik",
+          "question": "Eine Erwachsene erhält intravenöses Busulfan zur myeloablativen Allo-HSCT-Konditionierung. Welche Konsequenz folgt aus dem EBMT-Leitfaden zum therapeutischen Drug-Monitoring von 2024?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Die IV-Gabe macht eine Expositionsmessung bei gewichtsadaptierter Dosierung entbehrlich.",
+              "feedback": "Auch bei IV-Gabe bleibt klinisch relevante pharmakokinetische Variabilität."
+            },
+            {
+              "value": "B",
+              "label": "Die Busulfan-Exposition sollte gemessen und die Dosis auf das regimenspezifische Ziel angepasst werden.",
+              "feedback": "Busulfan hat ein enges therapeutisches Fenster; TDM ermöglicht eine individuelle Expositionssteuerung."
+            },
+            {
+              "value": "C",
+              "label": "Ein universeller Talspiegel ersetzt die Bestimmung der Exposition für jedes Regime.",
+              "feedback": "Zielgrößen und Zielbereiche müssen zum Regime passen; ein universeller Talspiegel ist kein Ersatz."
+            },
+            {
+              "value": "D",
+              "label": "Eine möglichst hohe Exposition ist anzustreben, solange keine akute Mukositis vorliegt.",
+              "feedback": "Überexposition kann toxisch sein; fehlende frühe Mukositis belegt keine sichere Exposition."
+            }
+          ],
+          "correct": "B",
+          "hint": "Unterscheide verabreichte Dosis, Bioverfügbarkeit und tatsächlich erreichte systemische Exposition.",
+          "explanation": "Der EBMT-Praxisleitfaden von 2024 empfiehlt Busulfan-TDM. Expositions-Outcomes-Beziehungen sind besonders für Erwachsene unter myeloablativer Konditionierung und für Kinder belegt. IV-Gabe beseitigt die pharmakokinetische Variabilität nicht. Zielbereiche sind regimenabhängig; der Leitfaden ist keine einzelne randomisierte Studie und begründet keinen universellen AUC-Zielwert.",
+          "sources": [
+            {
+              "title": "Domingos et al. EBMT practical guide to busulfan TDM, 2024",
+              "url": "https://www.nature.com/articles/s41409-024-02413-0"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "Allo-HSCT · Poor graft function",
+          "question": "Drei Monate nach Allo-HSCT bestehen transfusionsabhängige Zytopenien bei vollem Spenderchimärismus. Rezidiv, relevante Infektion und myelotoxische Medikamente wurden ausgeschlossen; supportive Maßnahmen reichen nicht. Welche zelluläre Option nennt das EBMT Handbook 2024 für diese Poor graft function?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Unselektierte DLI zur gezielten Vermehrung hämatopoetischer Vorläufer.",
+              "feedback": "DLI liefert überwiegend Lymphozyten und birgt GvHD-Risiken; bei fallendem Chimärismus ist die Fragestellung eine andere."
+            },
+            {
+              "value": "B",
+              "label": "Autologe Stammzellen als regelhafte erste zelluläre Maßnahme.",
+              "feedback": "Autologe Zellen sind hier keine regelhafte EBMT-Strategie."
+            },
+            {
+              "value": "C",
+              "label": "Obligate zweite myeloablative Allo-HSCT unabhängig vom Verlauf.",
+              "feedback": "Eine erneute Transplantation ist keine zwingende erste Konsequenz bei vorhandenem Spendergraft."
+            },
+            {
+              "value": "D",
+              "label": "Ein CD34-selektierter Stammzellboost kann erwogen werden.",
+              "feedback": "Ein CD34-selektierter Boost ist eine beschriebene Option bei persistierender Poor graft function."
+            }
+          ],
+          "correct": "D",
+          "hint": "Welche Zellfraktion soll die hämatopoetische Reserve ergänzen?",
+          "explanation": "Das EBMT Handbook 2024 nennt einen CD34-Boost als Option. Die Unterstützung stammt unter anderem aus einer systematischen Übersicht und Metaanalyse; ein randomisiert gesicherter Überlebensvorteil oder optimaler Zeitpunkt ist damit nicht belegt. Die Entscheidung setzt die Abklärung reversibler Ursachen voraus.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024, Kapitel 41: Graft Failure",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608339/"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "CAR-T · Dosierungsstrategie",
+          "question": "Die im Juli 2026 publizierte Phase-I/II-Pilotstudie zu dosisverdichtetem JCAR014 bei R/R-LBCL behandelte 20 Patienten; 17 erhielten beide Infusionen. Welche Strategie wurde geprüft?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Eine zweite geplante CAR-T-Infusion an Tag 14 ohne erneute Lymphodepletion.",
+              "feedback": "Die zweite Gabe erfolgte an Tag 14 ohne zusätzliche Lymphodepletion; bei 16 von 17 Patienten wurde eine erneute Expansion beobachtet."
+            },
+            {
+              "value": "B",
+              "label": "Eine zweite Infusion erst bei dokumentiertem Rezidiv nach mindestens sechs Monaten.",
+              "feedback": "Untersucht wurde eine frühe geplante Zweitgabe, keine ausschließlich rezidivgesteuerte Reinfusion."
+            },
+            {
+              "value": "C",
+              "label": "Eine obligate erneute Flu/Cy-Lymphodepletion unmittelbar vor Tag 14.",
+              "feedback": "Vor der zweiten Gabe wurde gerade keine erneute Lymphodepletion verabreicht."
+            },
+            {
+              "value": "D",
+              "label": "Eine randomisierte Verdopplung der Einzeldosis gegen kommerzielles Axi-cel.",
+              "feedback": "Es handelte sich um eine kleine Pilotstudie, nicht um diesen randomisierten Produktvergleich."
+            }
+          ],
+          "correct": "A",
+          "hint": "Es geht um eine geplante frühe zweite Gabe; beachte die Behandlung zwischen den Infusionen.",
+          "explanation": "Die Publikation vom 2. Juli 2026 beschreibt zwei geplante JCAR014-Infusionen mit jeweils 2 × 10⁶ Zellen/kg. Von 20 behandelten R/R-LBCL-Patienten erhielten 17 beide Gaben. Die Beobachtung erneuter Expansion und länger anhaltender Remissionen ist hypothesengenerierend. Ein nicht randomisierter Vergleich mit einer früheren Einmalinfusionskohorte beweist keinen Standardvorteil.",
+          "sources": [
+            {
+              "title": "Dose-dense CD19 CAR-T / JCAR014, Haematologica 2026",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42389828/"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "CAR-T · Waldenström",
+          "question": "Die Blood-Publikation vom 5. November 2026 zu CAR-T bei stark vorbehandelter, BTK-Inhibitor-refraktärer Waldenström-Makroglobulinämie gehört zu NCT03277729. Welche Einordnung trifft zu?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Eine randomisierte Studie zeigte einen OS-Vorteil von CD19-CAR-T gegenüber Zanubrutinib.",
+              "feedback": "Ein randomisierter OS-Vergleich mit Zanubrutinib wurde nicht berichtet; auch das Zielantigen passt nicht."
+            },
+            {
+              "value": "B",
+              "label": "Die Daten prüfen BCMA-CAR-T als Erstlinie bei symptomatischer Waldenström-Erkrankung.",
+              "feedback": "Untersucht wurden CD20-CAR-T bei stark vorbehandelter BTKi-refraktärer Erkrankung."
+            },
+            {
+              "value": "C",
+              "label": "Die frühe Phase-I/II-Erfahrung untersucht autologe CD20-CAR-T und begründet weitere Studien.",
+              "feedback": "Das Aktivitätssignal stammt aus einer frühen CD20-CAR-T-Studie; ein vergleichender Nutzen ist daraus nicht bewiesen."
+            },
+            {
+              "value": "D",
+              "label": "Die Kohorte untersucht einen CD20×CD3-Bispezifikum-Vergleich ohne Zelltherapie.",
+              "feedback": "Die Intervention sind autologe CAR-T-Zellen, kein bispezifischer Antikörper."
+            }
+          ],
+          "correct": "C",
+          "hint": "Prüfe Zielantigen, Vorbehandlung und Entwicklungsphase getrennt.",
+          "explanation": "Shadman et al. berichten am 5. November 2026 CD20-gerichtete autologe CAR-T bei BTKi-refraktärer, stark vorbehandelter Waldenström-Makroglobulinämie. Die Studie NCT03277729 ist als Phase I/II registriert. Die im Abstract genannte CR/VGPR-Rate von 80 % ist ein Aktivitätssignal; ohne randomisierte Vergleichsgruppe belegt sie keine Überlegenheit gegenüber einer anderen Therapie.",
+          "sources": [
+            {
+              "title": "Shadman et al. CD20-directed CAR-T for Waldenström, Blood 2026",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42986912/"
+            },
+            {
+              "title": "NCT03277729: Register der Phase-I/II-Studie",
+              "url": "https://clinicaltrials.gov/study/NCT03277729"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "Supportivtherapie · Nephroprotektion",
+          "question": "Bei einem Erwachsenen ist eine systemische IV-Cidofovir-Gabe nach dem in der Fachinformation beschriebenen Schema geplant; Nierenfunktion und Gegenanzeigen wurden geprüft. Welche begleitende Maßnahme dient der Nephroprotektion?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Orales Probenecid plus intravenöse Kochsalzhydratation bei jeder Gabe.",
+              "feedback": "Die Fachinformation verlangt Probenecid und IV-Kochsalz bei jeder Infusion; Nierenkontrollen bleiben zusätzlich nötig."
+            },
+            {
+              "value": "B",
+              "label": "Mesna allein vor und nach jeder Infusion.",
+              "feedback": "Mesna ist kein Ersatz für die vorgeschriebene Cidofovir-Nephroprotektion."
+            },
+            {
+              "value": "C",
+              "label": "Folsäure plus Alkalisierung des Urins als Ersatz für Hydratation.",
+              "feedback": "Diese Kombination ersetzt weder Probenecid noch die erforderliche Hydratation."
+            },
+            {
+              "value": "D",
+              "label": "Eine einmalige Hydratation nur vor der ersten Cidofovir-Dosis.",
+              "feedback": "Die Nephroprotektion ist bei jeder Dosis vorgesehen, nicht nur bei Therapiebeginn."
+            }
+          ],
+          "correct": "A",
+          "hint": "Denke an die renale tubuläre Aufnahme des Wirkstoffs und die Begleitmedikation.",
+          "explanation": "Die am 10. Dezember 2026 geprüfte Fachinformation schreibt orales Probenecid und IV-Kochsalzhydratation bei jeder systemischen Cidofovir-Gabe vor. Zusätzlich sind Nierenfunktion und Proteinurie zu überwachen. Die zugelassene Population der zitierten Fachinformation ist CMV-Retinitis bei AIDS; dies ist eine Arzneimittelsicherheitsregel, kein Wirksamkeitsnachweis oder Zulassungsbeleg für einen Off-label-Einsatz nach HSCT.",
+          "sources": [
+            {
+              "title": "Cidofovir 75 mg/ml: Fachinformation, Abschnitte 4.2–4.4",
+              "url": "https://www.medicines.org.uk/emc/product/11151/smpc"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "title": "Gewebediagnostik, Biomarker und klinische Endpunkte",
+      "questions": [
+        {
+          "topic": "Allo-HSCT · Gastrointestinale Diagnostik",
+          "question": "An Tag +70 nach Allo-HSCT persistiert ausgeprägte Diarrhö trotz negativer initialer Stuhldiagnostik. Der Patient ist stabil, eine Endoskopie ist durchführbar. Welche weitere Abklärung entspricht dem EBMT Handbook 2024?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Die negative Stuhldiagnostik reicht aus, um eine akute GI-GvHD zu sichern.",
+              "feedback": "Negative Erregertests allein beweisen keine GvHD."
+            },
+            {
+              "value": "B",
+              "label": "Eine erneute Stuhlkultur ersetzt zunächst jede histologische Untersuchung.",
+              "feedback": "Wiederholte Stuhltests können ergänzen, ersetzen bei persistierender Symptomatik aber nicht die Gewebeabklärung."
+            },
+            {
+              "value": "C",
+              "label": "Endoskopie mit Biopsien, insbesondere zur Abklärung von GI-GvHD und CMV.",
+              "feedback": "Das Handbook nennt Endoskopie und Histopathologie einschließlich GvHD- und CMV-Abklärung."
+            },
+            {
+              "value": "D",
+              "label": "Ein erhöhtes fäkales Calprotectin allein trennt CMV von GvHD zuverlässig.",
+              "feedback": "Calprotectin zeigt Entzündung an, ist aber kein spezifischer Trennmarker für diese Diagnosen."
+            }
+          ],
+          "correct": "C",
+          "hint": "Welche Untersuchung kann Gewebeschädigung und Organbefall beurteilen?",
+          "explanation": "Das EBMT Handbook 2024 empfiehlt bei Diarrhö nach HCT mikrobiologische Stuhluntersuchungen und bei entsprechendem Verlauf Endoskopie mit Biopsien. Histopathologie dient unter anderem der GvHD- und CMV-Diagnostik. Das ist ein diagnostischer Expertenstandard; weder ein einzelner negativer Erregertest noch ein Entzündungsmarker ersetzt die klinisch-pathologische Gesamtschau.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024, Kapitel 50: Gastrointestinal Complications",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608278/"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "Allo-HSCT · HHV-6-Diagnostik",
+          "question": "Nach Allo-HSCT bleibt bei einem neurologisch unauffälligen Patienten die HHV-6-DNA im Vollblut wiederholt sehr hoch. Eine chromosomal integrierte HHV-6-Konstellation wird erwogen. Welcher Befund stützt sie nach ECIL 2017, publiziert 2019, besonders?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Eine einzelne positive Plasma-PCR ohne Quantifizierung.",
+              "feedback": "Ein einzelner Plasma-Nachweis unterscheidet Replikation und Integration nicht zuverlässig."
+            },
+            {
+              "value": "B",
+              "label": "Ein erhöhtes CRP bei gleichzeitig negativer Blutkultur.",
+              "feedback": "CRP und Blutkulturen beantworten die Integrationsfrage nicht."
+            },
+            {
+              "value": "C",
+              "label": "Ein positives HHV-6-IgG allein.",
+              "feedback": "Seropositivität ist kein Beleg einer chromosomalen Integration."
+            },
+            {
+              "value": "D",
+              "label": "Etwa eine HHV-6-Genomkopie pro zellulärem Genom beziehungsweise Nachweis in Haaren oder Nägeln.",
+              "feedback": "Die Kopienrelation oder der Nachweis in Haaren beziehungsweise Nägeln kann eine Integration bestätigen."
+            }
+          ],
+          "correct": "D",
+          "hint": "Unterscheide Virusreplikation von Virus-DNA, die Bestandteil des Zellgenoms ist.",
+          "explanation": "Die ECIL-Leitlinie beschreibt persistierend hohe Vollblutwerte, typischerweise über 5,5 log10 Kopien/ml, als Hinweis auf chromosomal integriertes HHV-6. Bestätigung ist unter anderem über eine virale Genomkopie pro Zellgenom oder Haar-/Nagelmaterial möglich. Hohe DNA-Werte allein belegen keine Enzephalitis und sind keine ausreichende Grundlage für eine antivirale Eskalation.",
+          "sources": [
+            {
+              "title": "Ward et al. ECIL HHV-6 guidelines, Haematologica 2019",
+              "url": "https://haematologica.org/article/view/9118"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "Lymphom · BTK-Inhibitoren",
+          "question": "Die ASPEN-Finalanalyse 2023 verglich randomisiert Zanubrutinib und Ibrutinib bei symptomatischer MYD88-mutierter Waldenström-Makroglobulinämie. Welches Sicherheitsprofil wurde beobachtet?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Unter Zanubrutinib mehr Vorhofflimmern, aber weniger Neutropenie.",
+              "feedback": "Die Richtung beider hier genannten Unterschiede ist vertauscht."
+            },
+            {
+              "value": "B",
+              "label": "Unter Zanubrutinib weniger Vorhofflimmern/-flattern, aber mehr Neutropenie.",
+              "feedback": "Vorhofflimmern/-flattern war unter Zanubrutinib seltener, Neutropenie häufiger."
+            },
+            {
+              "value": "C",
+              "label": "Unter beiden Substanzen identische Raten beider Ereignisse.",
+              "feedback": "Die dokumentierten Häufigkeiten waren unterschiedlich."
+            },
+            {
+              "value": "D",
+              "label": "Unter Zanubrutinib weniger Vorhofflimmern und auch weniger Neutropenie.",
+              "feedback": "Der Vorteil beim Vorhofflimmern ging nicht mit weniger Neutropenie einher."
+            }
+          ],
+          "correct": "B",
+          "hint": "Ein selektiverer BTK-Inhibitor muss nicht bei jeder Nebenwirkung günstiger abschneiden.",
+          "explanation": "Im randomisierten MYD88-mutierten ASPEN-Kollektiv lagen Vorhofflimmern/-flattern unter Ibrutinib versus Zanubrutinib bei 23,5 % versus 7,9 %, Neutropenie bei 20,4 % versus 34,7 %. Die Finalanalyse 2023 unterstützt eine differenzierte Nutzen-Risiko-Abwägung. Diese Gesamtnebenwirkungsraten sind keine Aussage, dass jedes einzelne Risiko oder das Gesamtüberleben unter Zanubrutinib überlegen wäre.",
+          "sources": [
+            {
+              "title": "Dimopoulos et al. ASPEN final analysis, JCO 2023",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10666987/"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "Bispezifika · Molekulare Endpunkte",
+          "question": "ELM-2 berichtete 2025 Odronextamab bei 127 Patienten mit R/R-DLBCL nach mindestens zwei Therapielinien. Nicht nachweisbare ctDNA-MRD an Zyklus 4, Tag 15 war mit besserem PFS assoziiert. Welche Konsequenz ist durch diese Phase-II-Analyse gedeckt?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Der MRD-Befund ist prognostisch interessant; eine sichere MRD-gesteuerte Beendigung wurde damit nicht bewiesen.",
+              "feedback": "Die beobachtete Assoziation ist kein Nachweis einer sicheren Absetzstrategie."
+            },
+            {
+              "value": "B",
+              "label": "Odronextamab kann bei diesem MRD-Befund regelhaft an Zyklus 4 beendet werden.",
+              "feedback": "Im Studienprotokoll wurde bis Progression oder inakzeptabler Toxizität behandelt; keine solche Stoppregel wurde geprüft."
+            },
+            {
+              "value": "C",
+              "label": "Die MRD-Assoziation beweist einen OS-Vorteil gegenüber CAR-T.",
+              "feedback": "Es gab keinen randomisierten CAR-T-Vergleich; PFS-Assoziation ist zudem kein OS-Beweis."
+            },
+            {
+              "value": "D",
+              "label": "Die Studie randomisierte MRD-negative Patienten zwischen Weiterbehandlung und Absetzen.",
+              "feedback": "Eine Randomisierung zur MRD-gesteuerten Therapiedauer war nicht Teil dieser Analyse."
+            }
+          ],
+          "correct": "A",
+          "hint": "Unterscheide einen mit dem Verlauf verbundenen Biomarker von einer prospektiv geprüften Therapieentscheidung.",
+          "explanation": "ELM-2 ist eine einarmige Phase-II-Studie; die DLBCL-Primäranalyse erschien am 17. März 2025. Die Assoziation zwischen nicht nachweisbarer MRD an C4D15 und PFS unterstützt die Erforschung des Biomarkers. Sie validiert weder eine Beendigung der Therapie noch MRD als Surrogat für einen vergleichenden Überlebensvorteil. Odronextamab wurde bis Progression oder inakzeptabler Toxizität gegeben.",
+          "sources": [
+            {
+              "title": "Kim et al. Odronextamab in DLBCL, ELM-2, Nature Cancer 2025",
+              "url": "https://www.nature.com/articles/s43018-025-00921-6"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "Supportivtherapie · CRS-Graduierung",
+          "question": "Ein LBCL-Patient mit gesichertem CRS nach CAR-T ist nach Tocilizumab afebril. CRS-bedingt benötigt er weiterhin niedrig dosiertes Noradrenalin als einzigen Vasopressor und 2 l/min Sauerstoff über Nasenbrille; andere Ursachen wurden ausgeschlossen. Welcher ASTCT-CRS-Grad liegt aktuell vor?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Grad 1, weil kein Fieber mehr besteht.",
+              "feedback": "Nach Antizytokintherapie ist Fieber für die weitere CRS-Graduierung nicht mehr erforderlich."
+            },
+            {
+              "value": "B",
+              "label": "Grad 2, weil lediglich Low-flow-Sauerstoff nötig ist.",
+              "feedback": "Low-flow-Sauerstoff entspräche Grad 2; der Vasopressorbedarf bestimmt hier den höheren Grad."
+            },
+            {
+              "value": "C",
+              "label": "Grad 3, wegen des Vasopressorbedarfs.",
+              "feedback": "Ein Vasopressor, mit oder ohne Vasopressin, entspricht Grad 3; das fortbestehende Fieber ist nach Tocilizumab nicht erforderlich."
+            },
+            {
+              "value": "D",
+              "label": "Grad 4, weil jede Vasopressorgabe als Grad 4 zählt.",
+              "feedback": "Grad 4 erfordert mehrere Vasopressoren ohne Zählung von Vasopressin oder positive Druckbeatmung."
+            }
+          ],
+          "correct": "C",
+          "hint": "Für den Grad zählt der schwerere der beiden Befunde Hypotonie und Hypoxie; beachte die bereits erfolgte Antizytokintherapie.",
+          "explanation": "Der ASTCT-Konsens 2019 graduiert nach dem schwereren CRS-bedingten Befund Hypotonie oder Hypoxie. Ein Vasopressor ergibt Grad 3. Nach antipyretischer oder Antizytokintherapie muss Fieber nicht fortbestehen. Voraussetzung bleibt die Zuordnung zum CRS und die Abklärung anderer Ursachen; dies ist eine Konsensusdefinition und kein Therapieeffektivitätsvergleich.",
+          "sources": [
+            {
+              "title": "Lee et al. ASTCT Consensus Grading, 2019",
+              "url": "https://doi.org/10.1016/j.bbmt.2018.12.758"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "title": "Konditionierung und Grenzen früher Therapiesignale",
+      "questions": [
+        {
+          "topic": "Allo-HSCT · Ganzkörperbestrahlung",
+          "question": "Welche Lehre zieht das EBMT Handbook 2024 aus historischen Studien zur Steigerung der TBI-Dosis bei myeloablativer Allo-HSCT?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Bessere Leukämiekontrolle übersetzt sich unabhängig von Toxizität in besseres Gesamtüberleben.",
+              "feedback": "Ein antileukämischer Vorteil kann durch zusätzliche behandlungsbedingte Todesfälle aufgehoben werden."
+            },
+            {
+              "value": "B",
+              "label": "Höhere Dosen können die Leukämiekontrolle verbessern, während zusätzliche Toxizität und transplantationsassoziierte Mortalität den Nutzen aufheben.",
+              "feedback": "Das Handbook beschreibt genau diesen Zielkonflikt bei historischen TBI-Dosiseskalationen."
+            },
+            {
+              "value": "C",
+              "label": "Eine Dosiserhöhung beeinflusst ausschließlich das Engraftment, nicht das Rezidivrisiko.",
+              "feedback": "Ein antileukämischer Dosis-Effekt wurde beschrieben; die Aussage verengt ihn fälschlich auf Engraftment."
+            },
+            {
+              "value": "D",
+              "label": "Die historische Evidenz belegt eine identische optimale TBI-Dosis für alle Altersgruppen und Erkrankungen.",
+              "feedback": "Historische Daten definieren keine universell optimale Dosis für jede Population."
+            }
+          ],
+          "correct": "B",
+          "hint": "Betrachte Rezidiv und nicht rezidivbedingte Todesfälle gemeinsam.",
+          "explanation": "Das EBMT Handbook 2024 beschreibt bei höheren TBI-Dosen bis 14,25 Gy eine stärkere antileukämische Wirkung, die durch mehr Toxizität und transplantationsassoziierte Mortalität aufgewogen wurde. Die Aussage betrifft historische Konditionierungsstudien und lässt sich nicht als Dosisempfehlung für jede moderne Plattform, Erkrankung oder Altersgruppe verwenden.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024, Kapitel Conditioning",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608297/"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "Allo-HSCT · Arzneimittelinteraktion",
+          "question": "Vor einer Busulfan-haltigen Konditionierung wird die antikonvulsive Prophylaxe geplant. Welche Aussage zu Phenytoin entspricht der Interaktionstabelle des EBMT Handbook 2024?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Phenytoin erhöht durch Enzymhemmung regelhaft die Busulfan-Exposition.",
+              "feedback": "Die im Handbook genannte Interaktion beruht auf Induktion mit niedrigeren Busulfan-Spiegeln."
+            },
+            {
+              "value": "B",
+              "label": "Phenytoin hat bei intravenösem Busulfan keine relevante Interaktion.",
+              "feedback": "Eine metabolische Interaktion wird durch intravenöse Gabe nicht grundsätzlich beseitigt."
+            },
+            {
+              "value": "C",
+              "label": "Phenytoin ersetzt ein Busulfan-TDM durch die Messung seines eigenen Spiegels.",
+              "feedback": "Ein Phenytoin-Spiegel misst nicht die Busulfan-Exposition."
+            },
+            {
+              "value": "D",
+              "label": "Phenytoin kann die Busulfan-Spiegel durch Enzyminduktion senken; eine Alternative ist Levetiracetam.",
+              "feedback": "Das Handbook nennt die Spiegelabsenkung durch Induktion und Levetiracetam als mögliche Alternative."
+            }
+          ],
+          "correct": "D",
+          "hint": "Prüfe, ob die Begleitmedikation den Metabolismus induziert oder hemmt.",
+          "explanation": "Die EBMT-Tabelle 31.2 von 2024 führt für Phenytoin eine Induktion von CYP450 beziehungsweise Glutathion-S-Transferase und dadurch niedrigere Busulfan-Spiegel an. Als Alternative wird beispielsweise Levetiracetam genannt. Es handelt sich um eine pharmakologische Interaktionsübersicht, nicht um den Nachweis eines generellen Überlebensvorteils eines Antikonvulsivums.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024, Tabelle 31.2: Drug interactions with busulfan",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608254/table/ch31.Tab2/"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "Lymphom · Richter-Transformation",
+          "question": "RT1 untersuchte Tislelizumab plus Zanubrutinib bei Richter-Transformation: 59 Patienten wurden eingeschlossen; die präspezifizierte Analyse von 48 Patienten ergab eine ORR von 58,3 %. Wie ist die Nature-Medicine-Publikation 2024 einzuordnen?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Als randomisierter Nachweis eines OS-Vorteils gegenüber R-CHOP.",
+              "feedback": "RT1 war nicht gegen R-CHOP randomisiert; ein vergleichender OS-Vorteil ist nicht belegt."
+            },
+            {
+              "value": "B",
+              "label": "Als ORR von 58,3 % in einer Analyse sämtlicher 59 eingeschlossener Patienten.",
+              "feedback": "Die 58,3 % entsprechen 28 von 48 Patienten und dürfen nicht als Rate aller 59 ausgegeben werden."
+            },
+            {
+              "value": "C",
+              "label": "Als einarmiges Phase-II-Signal mit einer auswertbaren Teilpopulation, nicht als vergleichender Überlegenheitsnachweis.",
+              "feedback": "Design und Analysepopulation begrenzen die Schlussfolgerung; frühe Abbrüche sind für die Interpretation relevant."
+            },
+            {
+              "value": "D",
+              "label": "Als Beleg, dass alle Responder eine komplette Remission erreichten.",
+              "feedback": "Die ORR umfasst komplette und partielle Remissionen; nur 9 von 48 Patienten erreichten eine CR."
+            }
+          ],
+          "correct": "C",
+          "hint": "Beachte sowohl die fehlende Kontrollgruppe als auch den Nenner der angegebenen Ansprechrate.",
+          "explanation": "RT1 wurde online im Dezember 2023 und im Januarheft 2024 publiziert. Die offene internationale Phase-II-Studie umfasste 59 eingeschlossene Patienten mit Richter-Transformation. Die protokollgemäße Analysepopulation bestand aus 48 Patienten mit mindestens zwei Behandlungszyklen; 28 sprachen an. Eine solche Auswahl kann gegenüber einer Auswertung aller Eingeschlossenen günstiger erscheinen. Die Studie liefert keinen randomisierten Vergleich mit Chemoimmuntherapie.",
+          "sources": [
+            {
+              "title": "Al-Sawaf et al. Tislelizumab plus zanubrutinib, RT1, Nature Medicine 2024",
+              "url": "https://www.nature.com/articles/s41591-023-02722-9"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "CAR-T · Reinfusion nach Versagen",
+          "question": "Gauthier et al. analysierten in Blood 2021 eine zweite CD19-CAR-T-Infusion bei 44 Patienten nach unzureichendem Ansprechen oder Rezidiv, darunter 21 mit NHL. Welche Aussage trifft diese Kohortenanalyse?",
+          "options": [
+            {
+              "value": "A",
+              "label": "In der NHL-Gruppe wurden komplette Remissionen beobachtet; ein Vorteil gegenüber einer anderen Salvage-Therapie ist damit nicht bewiesen.",
+              "feedback": "In der NHL-Untergruppe lag die CR-Rate bei 19 %; ohne randomisierte Kontrolle ist dies kein Überlegenheitsbeleg."
+            },
+            {
+              "value": "B",
+              "label": "Alle 44 Patienten hatten LBCL; deshalb ist die Gesamtgruppe direkt auf DLBCL übertragbar.",
+              "feedback": "Die Gesamtgruppe enthielt auch ALL und CLL; NHL ist zudem nicht mit ausschließlich LBCL gleichzusetzen."
+            },
+            {
+              "value": "C",
+              "label": "Die zweite Infusion war bei sämtlichen NHL-Patienten ohne antitumorale Aktivität.",
+              "feedback": "Die beobachteten kompletten Remissionen widersprechen einem generellen Fehlen von Aktivität."
+            },
+            {
+              "value": "D",
+              "label": "Die Studie randomisierte eine Zweitinfusion gegen einen CD20×CD3-Bispezifikum.",
+              "feedback": "Es gab keinen solchen randomisierten Vergleich."
+            }
+          ],
+          "correct": "A",
+          "hint": "Unterscheide die krankheitsübergreifende Gesamtgruppe von der NHL-Untergruppe und prüfe die Vergleichsgruppe.",
+          "explanation": "Die retrospektive Analyse von Patienten aus einer Phase-I/II-Studie erschien online 2020 und im Blood-Heft 2021. Sie umfasste ALL (14), CLL (9) und NHL (21). Nach der zweiten Infusion erreichten 19 % der NHL-Patienten eine CR. Patientenauswahl, kleine Untergruppen und fehlende randomisierte Vergleichstherapie begrenzen die Übertragbarkeit auf heutige Salvage-Entscheidungen.",
+          "sources": [
+            {
+              "title": "Gauthier et al. Second CD19 CAR-T infusion, Blood 2021",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7819764/"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "topic": "Supportivtherapie · Studieninterpretation",
+          "question": "Frigault et al. untersuchten 2025 einmal täglich prophylaktisches Anakinra bei Axi-cel für großzellige Lymphome, mit dem Ziel, hospitalisationspflichtige CRS-/Neurotoxizität zu vermeiden. Welche Schlussfolgerung passt zur prospektiven Studie?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Die untersuchte Prophylaxe machte eine stationäre Überwachung bei allen Patienten überflüssig.",
+              "feedback": "Das Ziel, relevante Toxizität bei den meisten Patienten zu verhindern, wurde nicht erreicht."
+            },
+            {
+              "value": "B",
+              "label": "Die einmal tägliche Prophylaxe verhinderte relevante Durchbruchtoxizität nicht ausreichend; daraus folgt keine pauschale Widerlegung aller Anakinra-Regime.",
+              "feedback": "Die Aussage bleibt beim geprüften Schema und vermeidet eine unzulässige Verallgemeinerung auf andere Dosierungen oder Indikationen."
+            },
+            {
+              "value": "C",
+              "label": "Die Studie belegt randomisiert, dass prophylaktisches Anakinra die Lymphomkontrolle verschlechtert.",
+              "feedback": "Die Arbeit liefert keinen solchen randomisierten Nachweis zur Lymphomkontrolle."
+            },
+            {
+              "value": "D",
+              "label": "Durchbruchtoxizität beweist, dass IL-1 an CAR-T-Toxizität grundsätzlich unbeteiligt ist.",
+              "feedback": "Durchbruchtoxizität unter einer Blockade beweist nicht die Bedeutungslosigkeit des blockierten Signalwegs."
+            }
+          ],
+          "correct": "B",
+          "hint": "Trenne das Ergebnis eines konkreten Dosierungsschemas von Aussagen über einen Wirkstoff oder einen Signalweg insgesamt.",
+          "explanation": "Die prospektive Studie NCT04150913 wurde 2025 in Blood Advances publiziert. Einmal täglich prophylaktisches Anakinra bei Axi-cel reichte nicht aus, um CRS oder Neurotoxizität mit Hospitalisationsbedarf bei den meisten Patienten zu verhindern. Molekulare Analysen identifizierten unter anderem IFN-γ-Signale bei Durchbruchtoxizität. Das Ergebnis betrifft dieses prophylaktische Schema und ist kein Vergleich sämtlicher Anakinra-Dosierungen oder der therapeutischen Anwendung.",
+          "sources": [
+            {
+              "title": "Frigault et al. Anakinra prophylaxis and breakthrough toxicities, Blood Advances 2025",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39928957/"
+            }
+          ],
+          "reviewed_at": "2026-12-10"
+        }
+      ]
+    }
+  ]
+}
