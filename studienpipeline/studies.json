@@ -116,6 +116,67 @@
     "reviewed_on": "2026-12-08"
   },
   {
+    "id": "NCT04108195",
+    "name": "TRIMM-2",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "Ib",
+    "setting": "Rezidiv · Kombination mit Anti-CD38",
+    "regimen": "Teclistamab oder Talquetamab + Daratumumab ± Pomalidomid",
+    "design": "Offene Dosisfindung und Expansion in getrennten Kohorten bei r/r Myelom. Insgesamt verzeichnet das Register 290 Teilnehmende. Beide Bispezifika werden jeweils mit Daratumumab untersucht.",
+    "endpoint": "Dosislimitierende Toxizitäten in der Dosisfindung, unerwünschte und schwerwiegende Ereignisse in der Expansion.",
+    "evidence": "Fachpublikation",
+    "assessment": "Mit Tal-Dara (n=65, median 18,6 Monate) lag die ORR bei 71,4 % unter wöchentlichem und 82,4 % unter zweiwöchentlichem Talquetamab. Mit gewichtsadaptierter Tec-Dara-Dosis (n=61, median 12 Monate) betrug die ORR 68,9 %, Infektionen Grad 5 traten bei 8,2 % auf. Die separate Tec-Fixdosiskohorte endete wegen tödlicher Infektionen vorzeitig. Ein direkter Vergleich der Kombinationen fehlt.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "Blood · Talquetamab mit Daratumumab",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40983036/",
+        "date": "2025"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "Blood Advances · Teclistamab mit Daratumumab",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42685673/",
+        "date": "2026"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2024 · #495 · Gepoolte Tec-Dara-Pom-Daten mit MajesTEC-2",
+        "url": "https://doi.org/10.1182/blood-2024-200181",
+        "date": "2024"
+      }
+    ],
+    "partners": [
+      "Daratumumab",
+      "Pomalidomid"
+    ],
+    "keywords": [
+      "64407564MMY1002 2023-503468-17-00 TRIMM2 Tec-DP Tec-Dara Tal-Dara",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT04108195",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
     "id": "NCT04542824",
     "name": "EPCORE NHL-3",
     "entities": [
@@ -175,6 +236,134 @@
       "Bispezifischer Antikörper (CD20×CD3)"
     ],
     "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT04557098",
+    "name": "MajesTEC-1",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "I/II",
+    "setting": "Rezidiv · stark vorbehandelt, auch nach BCMA-Therapie",
+    "regimen": "Teclistamab als Monotherapie",
+    "design": "Dosisfindung und einarmige Expansion bei r/r Myelom. Phase I und II laufen unter zwei NCT-Nummern mit gemeinsamer EU-Prüfnummer. Die Hauptanalyse umfasst 165 mit der empfohlenen Dosis Behandelte nach ≥3 Vorlinien einschließlich PI, IMiD und Anti-CD38. Kohorte C prüfte separat eine Vorbehandlung mit BCMA-ADC oder CAR-T.",
+    "endpoint": "Phase I prüfte dosislimitierende Toxizitäten und Sicherheit. Phase II erfasste die Gesamtansprechrate (ORR) nach IMWG.",
+    "evidence": "Fachpublikation",
+    "assessment": "Nach median 14,1 Monaten lag die ORR bei 63,0 %, die Rate ≥CR bei 39,4 % und das mediane PFS bei 11,3 Monaten. Infektionen Grad 3–4 betrafen 44,8 %. Im Update nach 30,4 Monaten erreichten 46,1 % ≥CR. In Kohorte C (n=40) lagen die ORR bei 52,5 % und das mediane PFS bei 4,5 Monaten. Die Kohorten erlauben keinen direkten Sequenzvergleich.",
+    "sources": [
+      {
+        "kind": "Studienregister",
+        "label": "ClinicalTrials.gov · NCT03145181 · Phase I",
+        "url": "https://clinicaltrials.gov/study/NCT03145181",
+        "date": "2026-11-03"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "Lancet · Dosisfindung und Expansion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34388396/",
+        "date": "2021-08-10"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "NEJM · Pivotalanalyse bei 165 Patienten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35661166/",
+        "date": "2022-06-05"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASCO 2024 · #7540 · Langzeitverlauf",
+        "url": "https://www.asco.org/abstracts-presentations/232764",
+        "date": "2024-06"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "Blood · Kohorte C nach BCMA-gerichteter Therapie",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39172760/",
+        "date": "2024"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "64007957MMY1001 TECLIMMY1001-P3 NCT03145181 2023-503438-40-00 Kohorte C CAR-T ADC",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "MajesTEC 1",
+      "MajesTEC1",
+      "Phase I Phase II"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT04557098",
+    "registry_date": "2026-07-31",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT04586426",
+    "name": "RedirecTT-1",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "Ib/II",
+    "setting": "Rezidiv · eigene Kohorte mit extramedullärer Erkrankung",
+    "regimen": "Talquetamab + Teclistamab",
+    "design": "Offene Dosisfindung und Expansion mit gleichzeitiger Bindung von GPRC5D und BCMA durch zwei Antikörper. Die separate Phase-II-Kohorte schloss Patienten mit echten extramedullären Läsionen ohne direkten Knochenkontakt ein.",
+    "endpoint": "Zunächst dosislimitierende Toxizitäten und Sicherheit, in der EMD-Kohorte Ansprechen unter Einbezug der Bildgebung.",
+    "evidence": "Fachpublikation",
+    "assessment": "In der Phase-II-Kohorte mit echter EMD (n=90, median 12,6 Monate Nachbeobachtung) lag die ORR bei 79 % (95%-KI 69–87 %). Nach zwölf Monaten betrugen PFS und OS 61 % bzw. 74 %. Bei 31 % traten Infektionen Grad 3–4 auf. Die frühere Dosisfindung mit 94 Behandelten ist separat publiziert. Der fehlende Kontrollarm begrenzt Vergleiche mit CAR-T.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "NEJM · Dosisfindung bei r/r Myelom",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39778168/",
+        "date": "2025-01-09"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "NEJM · Phase II bei echter extramedullärer Erkrankung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41358582/",
+        "date": "2025-12-07"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #2294 · Explorative Biomarkeranalyse der EMD-Kohorte",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=695269",
+        "date": "2026-11"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "64007957MMY1003 2023-503439-16-00 Redirect-TT-1 RedirecTT1 EMD extramedullär",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT04586426",
+    "registry_date": "2026-01-16",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
   },
   {
     "id": "NCT04623541",
@@ -303,6 +492,76 @@
     "reviewed_on": "2026-12-08"
   },
   {
+    "id": "NCT04634552",
+    "name": "MonumenTAL-1",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "I/II",
+    "setting": "Rezidiv · stark vorbehandelt, auch nach T-Zell-gerichteter Therapie",
+    "regimen": "Talquetamab als Monotherapie",
+    "design": "Dosisfindung und einarmige Expansion unter gemeinsamer EU-Prüfnummer. Ohne vorherige T-Zell-gerichtete Therapie erhielten 143 Patienten Talquetamab wöchentlich und 154 zweiwöchentlich. Eine dritte Kohorte (n=78) war mit CAR-T oder bispezifischen Antikörpern vorbehandelt.",
+    "endpoint": "Phase I prüfte dosislimitierende Toxizitäten und Sicherheit. Phase II erfasste die ORR nach IMWG.",
+    "evidence": "Fachpublikation",
+    "assessment": "Im Dreijahresbericht lagen die ORR zwischen 67 und 74 %. Bei median 38, 31 bzw. 30 Monaten Nachbeobachtung betrug das mediane PFS 7,5, 11,2 bzw. 7,7 Monate in den drei genannten Kohorten. Die Dosisintervalle wurden nicht randomisiert verglichen. Phase II rekrutiert laut Register weiter, die Rekrutierung in Phase I ist beendet.",
+    "sources": [
+      {
+        "kind": "Studienregister",
+        "label": "ClinicalTrials.gov · NCT03399799 · Phase I",
+        "url": "https://clinicaltrials.gov/study/NCT03399799",
+        "date": "2026-11-03"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "NEJM · Dosisfindung und frühe Aktivität",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36507686/",
+        "date": "2022-12-10"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "Lancet Haematology · Gemeinsame Phase-I/II-Analyse",
+        "url": "https://doi.org/10.1016/S2352-3026(24)00385-5",
+        "date": "2025"
+      },
+      {
+        "kind": "Fachpublikation",
+        "label": "Blood · Dreijahresverlauf in drei Kohorten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42561120/",
+        "date": "2026-11-26",
+        "note": "Datum der Heftausgabe."
+      },
+      {
+        "kind": "Studiensponsor",
+        "label": "J&J · Rekrutierung der Phase II",
+        "url": "https://clinicaltrials.jnj.com/en/study-detail/NCT04634552"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "64407564MMY1001 TALMMY1001-PT3 NCT03399799 2023-504581-29-00 TCR CAR-T",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "MonumenTAL 1",
+      "MonumenTAL1",
+      "Phase I Phase II"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT04634552",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
     "id": "NCT04663347",
     "name": "EPCORE NHL-2",
     "entities": [
@@ -383,6 +642,290 @@
       "Bispezifischer Antikörper (CD20×CD3)"
     ],
     "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT04696809",
+    "name": "Teclistamab Japan / MMY1002",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "I/II",
+    "setting": "Rezidiv · Japan, nach PI, IMiD und Anti-CD38",
+    "regimen": "Teclistamab als Monotherapie",
+    "design": "Eigenständige japanische Dosisfindung mit 14 Patienten und anschließende Phase II mit 26 Patienten an der empfohlenen Dosis. Das Protokoll erfasst insgesamt 40 Patienten.",
+    "endpoint": "Phase I prüfte Sicherheit und dosislimitierende Toxizitäten. Phase II erfasste die ORR.",
+    "evidence": "Fachpublikation",
+    "assessment": "In Phase I trat keine dosislimitierende Toxizität auf. Nach median 14,3 Monaten lag die ORR in Phase II bei 76,9 %, die Rate ≥CR bei 65,4 %. Die Ergebnisse der kleinen einarmigen Kohorte dürfen nicht als direkter Vergleich mit der globalen Studie gelesen werden.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "International Journal of Hematology · Japanische Phase I/II",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39607603/",
+        "date": "2024-11-28"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "64007957MMY1002 CR108949 japanisch",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär"
+    ],
+    "sponsor": "Janssen Pharmaceutical K.K.",
+    "status": "Abgeschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT04696809",
+    "registry_date": "2026-06-05",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT04722146",
+    "name": "MajesTEC-2",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "Ib",
+    "setting": "Rezidiv und Erstlinie · mehrere Kohorten",
+    "regimen": "Teclistamab in Kombinationen, u. a. mit Dara-Len, Dara-Pom oder Nirogacestat",
+    "design": "Offene Dosisfindung in mehreren Kohorten mit insgesamt 140 Teilnehmenden. Die Tec-Dara-Len-Kohorte schloss Patienten nach ein bis drei Vorlinien ein. Nirogacestat wird als Gamma-Sekretase-Hemmer in einer separaten Kohorte untersucht.",
+    "endpoint": "Häufigkeit und Schwere unerwünschter Ereignisse sowie Laborauffälligkeiten zur Beurteilung der Verträglichkeit.",
+    "evidence": "Kongressdaten",
+    "assessment": "In der frühen Tec-Dara-Len-Kohorte wurden 32 Patienten behandelt. Nach median 8,4 Monaten sprachen 29/31 Auswertbare an (93,5 %). Die ASH-Analyse zu Tec-Dara-Pom umfasst 17 Patienten aus MajesTEC-2 und zehn aus TRIMM-2. Die publizierten Kombinationsergebnisse beziehen sich jeweils auf Teilgruppen. Eine gemeinsame Ansprechrate für das Gesamtprotokoll wäre irreführend.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "P30 · Tec-Dara-Len bei 32 Patienten",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10171572/",
+        "date": "2023"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "EHA 2023 · S194 · Teclistamab und Nirogacestat",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10428426/",
+        "date": "2023-06"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2024 · #495 · Tec-Dara-Pom aus zwei Studien",
+        "url": "https://doi.org/10.1182/blood-2024-200181",
+        "date": "2024"
+      },
+      {
+        "kind": "Studiendaten",
+        "label": "J&J · Kohorte E, Ansprechen der auswertbaren Patienten",
+        "url": "https://www.jnjmedicalconnect.com/products/tecvayli/medical-content/tecvayli-majestec2-mmy1004-study-cohort-e"
+      }
+    ],
+    "partners": [
+      "Daratumumab",
+      "Lenalidomid",
+      "Pomalidomid",
+      "Nirogacestat",
+      "Bortezomib"
+    ],
+    "keywords": [
+      "64007957MMY1004 2023-503440-14-00 Tec-DR Tec-DP Gamma-Sekretase NDMM",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "MajesTEC 2",
+      "MajesTEC2"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT04722146",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT04773522",
+    "name": "Talquetamab Japan / MMY1003",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "I",
+    "setting": "Rezidiv · Japan, Dosisfindung",
+    "regimen": "Talquetamab als Monotherapie",
+    "design": "Japanische Studie mit drei subkutanen Dosiskohorten und insgesamt 15 Behandelten. Die Gruppen umfassten vier, fünf und sechs Patienten.",
+    "endpoint": "Unerwünschte und schwerwiegende Ereignisse sowie dosislimitierende Toxizitäten in der Dosisfindung.",
+    "evidence": "Registerergebnisse",
+    "assessment": "Nach median neun Monaten berichtete das japanische Register keine dosislimitierende Toxizität. Bei 60 % trat Neutropenie auf, bei 46,7 % ein CRS. Die kleinen Kohorten erlauben keinen belastbaren Vergleich der Dosisintervalle.",
+    "sources": [
+      {
+        "kind": "Registerergebnisse",
+        "label": "jRCT · Abschlussdaten aus Japan",
+        "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2061210001",
+        "note": "Datenschnitt vom 4. September 2025."
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "64407564MMY1003 jRCT2061210001 CR108930 japanisch",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär"
+    ],
+    "sponsor": "Janssen Pharmaceutical K.K.",
+    "status": "Abgeschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT04773522",
+    "registry_date": "2025-10-01",
+    "drugs": [
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT05050097",
+    "name": "MonumenTAL-2",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "Ib",
+    "setting": "Rezidiv und Erstlinie · mehrere Kohorten",
+    "regimen": "Talquetamab + Carfilzomib oder Lenalidomid jeweils ± Dara, außerdem Tal + Pom",
+    "design": "Offene Phase Ib mit 166 Teilnehmenden. A/B untersuchen Carfilzomib mit oder ohne Daratumumab, C/D Lenalidomid mit oder ohne Daratumumab und E Pomalidomid. Die Erstlinienkohorte mit Tal-Dara-Len ist von den Rezidivkohorten getrennt auszuwerten.",
+    "endpoint": "Häufigkeit und Schwere unerwünschter Ereignisse sowie klinisch relevante Laborveränderungen.",
+    "evidence": "Kongressdaten",
+    "assessment": "In Kohorte E (Tal-Pom, n=35) lag nach median 20,7 Monaten die ORR bei 85,7 %, die Rate ≥CR bei 45,7 % und das mediane PFS bei 25,8 Monaten. Infektionen Grad 3–4 betrafen 31,4 %, Geschmacksstörungen 85,7 %. Die randomisierte Prüfung von Tal-Pom erfolgt in MonumenTAL-6.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2025 · #2282 · Langzeitdaten zu Tal-Pom",
+        "url": "https://doi.org/10.1182/blood-2025-2282",
+        "date": "2025"
+      },
+      {
+        "kind": "Kongressvortrag",
+        "label": "ASH 2024 · #1975 · Erstlinienkohorte mit Tal-Dara-Len",
+        "url": "https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2024/ash/talquetamab-a-gprc5dcd3-bispecific-antibody-in-combination-slides.pdf",
+        "date": "2024-12"
+      },
+      {
+        "kind": "Studienregister",
+        "label": "ANZCTR · Kohorten A bis E",
+        "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=19996&isClinicalTrial=True"
+      }
+    ],
+    "partners": [
+      "Carfilzomib",
+      "Daratumumab",
+      "Lenalidomid",
+      "Pomalidomid"
+    ],
+    "keywords": [
+      "64407564MMY1004 2023-503620-60-00 Tal-K Tal-DK Tal-R Tal-DR Tal-Pom NDMM",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "MonumenTAL 2",
+      "MonumenTAL2"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05050097",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT05083169",
+    "name": "MajesTEC-3",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Rezidiv · 2.–4. Linie, keine Anti-CD38-Refraktärität",
+    "regimen": "Teclistamab + Daratumumab vs. DPd oder DVd",
+    "design": "587 Patienten nach ein bis drei Vorlinien einschließlich PI und Lenalidomid wurden zu Tec-Dara (n=291) oder Daratumumab und Dexamethason mit Pomalidomid oder Bortezomib (n=296) randomisiert. Nach nur einer Linie war Lenalidomid-Refraktärität erforderlich. Anti-CD38-refraktäre Patienten waren ausgeschlossen.",
+    "endpoint": "Unabhängig beurteiltes progressionsfreies Überleben (PFS).",
+    "evidence": "Fachpublikation",
+    "assessment": "Nach median 34,5 Monaten betrug das 36-Monats-PFS 83,4 % vs. 29,7 % (HR 0,17, 95%-KI 0,12–0,23), die Rate ≥CR 81,8 % vs. 32,1 % und die OS-HR 0,46. Schwerwiegende unerwünschte Ereignisse traten bei 70,7 % vs. 62,4 % auf. Die deutlich geringere Anti-CD38-Vorbehandlung begrenzt indirekte Vergleiche mit MajesTEC-9.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "NEJM · Randomisierte Phase III",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41363801/",
+        "date": "2025-12-09",
+        "note": "Druckausgabe vom 19. Februar 2026."
+      },
+      {
+        "kind": "Fachinformation",
+        "label": "EU · Tecvayli als Monotherapie und mit Daratumumab",
+        "url": "https://ec.europa.eu/health/documents/community-register/2026/20261022171275/anx_171275_en.pdf",
+        "date": "2026-10-22",
+        "note": "Abschnitte 4.1 und 5.1. Beide Indikationen gelten ab einer Vortherapie."
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #695 · Pharmakodynamik und Immunzellveränderungen",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=685883",
+        "date": "2026-11"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #2275 · Immunglobulinsubstitution in MajesTEC-3 und -9",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684227",
+        "date": "2026-11",
+        "note": "Modellrechnung für 574 Behandelte. Das geschätzte Einjahresrisiko für Infektionen ab Grad 3 lag mit durchgehender Substitution bei 21,0 % gegenüber 38,3 % unter der beobachteten Praxis. Die Substitution wurde nicht randomisiert."
+      }
+    ],
+    "partners": [
+      "Daratumumab"
+    ],
+    "keywords": [
+      "64007957MMY3001 2023-503441-55-00 Tec-Dara Tec-D Pomalidomid Bortezomib Dexamethason IVIG IgRT",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "MajesTEC 3",
+      "MajesTEC3",
+      "Phase 3"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05083169",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
   },
   {
     "id": "NCT05201248",
@@ -484,6 +1027,115 @@
     "reviewed_on": "2026-12-08"
   },
   {
+    "id": "NCT05231629",
+    "name": "MASTER-2",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · MRD-adaptierte Therapie nach D-VRd",
+    "regimen": "Bei MRD+ nach Induktion und anschließender ASCT Tec-Dara vs. Dara-Len",
+    "design": "Nach sechs Zyklen D-VRd erfolgt die Randomisierung getrennt nach MRD-Status. Bei MRD-Positivität erhalten alle zunächst eine ASCT, anschließend Tec-Dara oder Dara-Len zur Intensivierung und Erhaltung. In der MRD-negativen Kohorte wird der Aufschub der ASCT ohne Teclistamab untersucht.",
+    "endpoint": "Ansprechtiefe nach Induktion und bei initial MRD-Positiven insbesondere das Erreichen einer anhaltenden MRD-Negativität (10⁻⁵).",
+    "evidence": "Studiendesign",
+    "assessment": "Die 300 Teilnehmenden des Gesamtprotokolls umfassen beide MRD-Gruppen. Nur die MRD-positive Kohorte beantwortet die Frage nach dem Nutzen von Teclistamab nach ASCT.",
+    "sources": [
+      {
+        "kind": "Studienprotokoll",
+        "label": "NCI · Randomisierungen nach MRD-Status",
+        "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCT05231629"
+      }
+    ],
+    "partners": [
+      "Daratumumab",
+      "Bortezomib",
+      "Lenalidomid",
+      "Dexamethason"
+    ],
+    "keywords": [
+      "UAB-21107 64007957MMY2005 AHCT MASTER2",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 2",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "University of Alabama at Birmingham",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05231629",
+    "registry_date": "2026-09-22",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT05243797",
+    "name": "MajesTEC-4 / EMN30",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Erstlinie · Erhaltung nach ASCT",
+    "regimen": "Teclistamab mit oder ohne Lenalidomid vs. Lenalidomid",
+    "design": "Nach autologer Transplantation bei neu diagnostiziertem Myelom vergleicht die randomisierte Phase III zwei Teclistamab-Strategien jeweils mit der Lenalidomid-Erhaltung. Das Register zählt 1.594 Teilnehmende einschließlich der vorgeschalteten Sicherheitskohorten.",
+    "endpoint": "PFS und MRD-negative komplette Remission nach zwölf Monaten.",
+    "evidence": "Kongressdaten",
+    "assessment": "In den drei Sicherheitskohorten (zusammen n=94) lagen die geschätzten PFS-Raten nach 18 und 24 Monaten zwischen 94 und 97 %. Bei nur drei Progressionen und fehlender zeitgleicher Lenalidomid-Kontrolle bleibt der Zusatznutzen der Erhaltung offen. Ergebnisse des randomisierten Vergleichs stehen aus.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2024 · #494 · Erste Sicherheitskohorten",
+        "url": "https://doi.org/10.1182/blood-2024-205608",
+        "date": "2024"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "EHA 2026 · Verlauf der drei Sicherheitskohorten",
+        "url": "https://library.ehaweb.org/eha/2026/eha-2026/4206751/niels.w.c.j.van.de.donk.teclistamab.28tec29.2B.-.lenalidomide.28len29.versus.len.html",
+        "date": "2026-06"
+      },
+      {
+        "kind": "Studiendaten",
+        "label": "J&J · Ergebnisse getrennt nach Kohorte",
+        "url": "https://www.jnjmedicalconnect.com/products/tecvayli/medical-content/tecvayli-majestec-4-study"
+      }
+    ],
+    "partners": [
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "64007957MMY3003 EMN-30 ASCT auto-HSCT Erhaltung Tec-Len",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "MajesTEC 4",
+      "MajesTEC4",
+      "Phase 3",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "European Myeloma Network B.V.",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05243797",
+    "registry_date": "2026-11-10",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
     "id": "NCT05283720",
     "name": "EPCORE NHL-5",
     "entities": [
@@ -547,6 +1199,54 @@
       "Bispezifischer Antikörper (CD20×CD3)"
     ],
     "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05338775",
+    "name": "TRIMM-3",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "Ib",
+    "setting": "Rezidiv · Checkpoint-Inhibition",
+    "regimen": "Teclistamab oder Talquetamab + PD-1-Inhibitor",
+    "design": "Offene frühe Studie mit getrennten Kombinationen aus einem bispezifischen Antikörper und PD-1-Blockade. Das Register zählt insgesamt 74 Teilnehmende.",
+    "endpoint": "Sicherheit und Verträglichkeit anhand unerwünschter Ereignisse, ihrer Schwere und auffälliger Laborwerte.",
+    "evidence": "Kongressdaten",
+    "assessment": "In der Talquetamab-Cetrelimab-Kohorte (n=44, median fünf Vorlinien) betrug nach median zehn Monaten die ORR 70 %, die Rate ≥VGPR 66 %. Infektionen Grad 3–4 traten bei 27 % auf. Der zusätzliche Effekt der PD-1-Blockade ist ohne Kontrollarm unklar. Diese Daten betreffen ausschließlich die Talquetamab-Kohorte.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "EHA 2025 · S200 · Talquetamab mit Cetrelimab",
+        "url": "https://library.ehaweb.org/eha/2025/eha2025-congress/4159277/aurore.perrot.talquetamab.2B.cetrelimab.in.patients.with.relapsed.refractory.html",
+        "date": "2025-06"
+      }
+    ],
+    "partners": [
+      "Cetrelimab"
+    ],
+    "keywords": [
+      "64407564MMY1005 2022-502681-24-00 TRIMM3 PD-1 Checkpoint-Inhibitor",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05338775",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
   },
   {
     "id": "NCT05409066",
@@ -676,6 +1376,343 @@
     "reviewed_on": "2026-12-08"
   },
   {
+    "id": "NCT05455320",
+    "name": "MonumenTAL-3",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Rezidiv · ab 2. Linie, keine Anti-CD38-Refraktärität",
+    "regimen": "Talquetamab + Daratumumab ± Pomalidomid vs. DPd",
+    "design": "864 Patienten nach mindestens einer Vorlinie wurden zu Tal-Dara-Pom (n=287), Tal-Dara (n=287) oder Dara-Pom-Dexamethason (n=290) randomisiert. Anti-CD38-Refraktärität war ausgeschlossen. Im Tal-Dara-Pom-Arm begann Pomalidomid ab Zyklus 2.",
+    "endpoint": "Unabhängig beurteiltes PFS für jeden experimentellen Arm gegenüber DPd.",
+    "evidence": "Fachpublikation",
+    "assessment": "Nach median 24,6 Monaten betrug das 24-Monats-PFS 81,3 % / 77,6 % / 51,2 %. Die HR gegenüber DPd lag bei 0,28 (95%-KI 0,20–0,40) bzw. 0,33 (0,24–0,46). Das 24-Monats-OS erreichte 89,2 % / 87,9 % / 79,1 %. Bei 833 Behandelten traten Infektionen Grad 3–4 bei 37,7 % / 29,2 % / 42,4 % auf. Der Zusatznutzen von Pomalidomid gegenüber Tal-Dara allein bleibt offen.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "NEJM · Primäranalyse der drei Arme",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42294841/",
+        "date": "2026-06-13"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #5770 · Infektionen und humorale Immunität",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688071",
+        "date": "2026-11",
+        "note": "Sicherheitspopulation mit 276 / 274 / 283 Behandelten."
+      },
+      {
+        "kind": "CHMP-Votum",
+        "label": "EMA · Positives Votum für Tal-Dara mit oder ohne Pomalidomid",
+        "url": "https://www.ema.europa.eu/en/medicines/human/variation/talvey",
+        "date": "2026-10-15",
+        "note": "Das Votum ist der Empfehlungsschritt im EU-Verfahren."
+      },
+      {
+        "kind": "US-Zulassung",
+        "label": "FDA · Zwei zusätzliche Kombinationen nach ≥1 Vorlinie einschließlich PI und IMiD",
+        "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-two-additional-multiple-myeloma-indications-talquetamab-tgvs",
+        "date": "2026-12-10"
+      },
+      {
+        "kind": "Kongressvortrag",
+        "label": "EHA 2026 · Einschlusskriterien und randomisierte Primäranalyse",
+        "url": "https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2026/eha/phase-3-randomized-study-of-talquetamab-tal-plus-daratumumab-dara-pomalid.pdf",
+        "date": "2026-06"
+      }
+    ],
+    "partners": [
+      "Daratumumab",
+      "Pomalidomid"
+    ],
+    "keywords": [
+      "64407564MMY3002 2023-503467-41-00 Tal-DP Tal-D Tal-Dara-Pom Dexamethason",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "MonumenTAL 3",
+      "MonumenTAL3",
+      "Phase 3"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05455320",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT05461209",
+    "name": "MonumenTAL-5",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Rezidiv · ab 5. Linie, vor Studienbeginn zurückgezogen",
+    "regimen": "Talquetamab vs. Belantamab-Mafodotin",
+    "design": "Geplant war ein randomisierter Vergleich der Monotherapien nach mindestens vier Vortherapien einschließlich PI, IMiD und Anti-CD38.",
+    "endpoint": "ORR und PFS.",
+    "evidence": "Studiendesign",
+    "assessment": "Der Sponsor zog die Studie aus geschäftlichen Gründen vor dem ersten Einschluss zurück (n=0). Es liegen keine Wirksamkeits- oder Sicherheitsdaten aus diesem Vergleich vor.",
+    "sources": [
+      {
+        "kind": "Studienregister",
+        "label": "EudraCT · Geplanter Vergleich in Spanien",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-001442-38/ES"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "64407564MMY3008 2022-001442-38 Belantamab-Mafodotin Blenrep",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "MonumenTAL 5",
+      "MonumenTAL5",
+      "Phase 3"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Zurückgezogen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05461209",
+    "registry_date": "2025-08-15",
+    "drugs": [
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT05469893",
+    "name": "ImmunoPRISM",
+    "entities": [
+      "Smoldering Myelom"
+    ],
+    "phase": "II",
+    "setting": "Hochrisiko-SMM · frühe Intervention",
+    "regimen": "Zeitlich begrenztes Teclistamab vs. Lenalidomid + Dexamethason",
+    "design": "Nach einer Sicherheitskohorte mit sechs Patienten folgte der randomisierte Vergleich von Teclistamab mit Rd bei Hochrisiko-Smoldering-Myelom. Die Publikation umfasst 59 Behandelte. Die sechs Patienten aus der Sicherheitskohorte sind in der gesamten Tec-Gruppe enthalten.",
+    "endpoint": "Anteil mit kompletter Remission oder besser in der randomisierten Population.",
+    "evidence": "Fachpublikation",
+    "assessment": "Nach median 24,5 Monaten erreichten 29/39 (74 %) unter Tec gegenüber 0/14 unter Rd eine CR oder besser. Einschließlich der Sicherheitskohorte beträgt die Tec-Rate 77,8 % (35/45). Das berichtete Zweijahres-PFS lag bei 92 % vs. 49 %. Der kleine Kontrollarm und die begrenzte Nachbeobachtung erschweren Aussagen zum langfristigen Nutzen.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "Nature Medicine · Randomisierte Phase II",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42728379/",
+        "date": "2026-09-11"
+      },
+      {
+        "kind": "Volltext",
+        "label": "Nature Medicine · Primäranalyse und Sicherheitskohorte",
+        "url": "https://www.nature.com/articles/s41591-026-04642-w",
+        "date": "2026-09-11",
+        "note": "Die Publikation zählt 59 Behandelte. Im älteren Registereintrag sind 52 geplant. Der Rekrutierungsstatus bezieht sich auf den Registereintrag."
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "Immuno-PRISM 22-154 Lenalidomid Dexamethason frühe Intervention",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "SMM HR-SMM asymptomatisches Myelom smouldering smoldering multiple myeloma",
+      "Phase 2"
+    ],
+    "sponsor": "Irene Ghobrial, MD (Dana-Farber Cancer Institute)",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05469893",
+    "registry_date": "2026-07-16",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT05552222",
+    "name": "MajesTEC-7",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Erstlinie · ASCT ungeeignet oder nicht geplant",
+    "regimen": "Tec-Dara-Len oder Tal-Dara-Len vs. DRd",
+    "design": "Offene randomisierte Studie mit vorgeschalteten Sicherheitskohorten und geplant 1.590 Teilnehmenden. Die beiden bispezifischen Antikörper werden in getrennten Armen jeweils mit Daratumumab und Lenalidomid geprüft. Die Kontrolle erhält Daratumumab, Lenalidomid und Dexamethason.",
+    "endpoint": "PFS und MRD-negative CR nach zwölf Monaten (NGS, 10⁻⁵).",
+    "evidence": "Kongressdaten",
+    "assessment": "In der ersten Tec-Dara-Len-Sicherheitskohorte (n=26) lag die ORR nach median 13,8 Monaten bei 92,3 %. Für den Tal-Arm und den randomisierten Vergleich lässt sich daraus keine Wirksamkeitsaussage ableiten.",
+    "sources": [
+      {
+        "kind": "Kongressvortrag",
+        "label": "ASCO 2024 · #7506 · Tec-Dara-Len, Sicherheitskohorte 1",
+        "url": "https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2024/am/results-from-safety-runin-cohort-1-of-the-phase-3-majestec7-study-in-patients-with-transplant-inelig.pdf",
+        "date": "2024-06"
+      },
+      {
+        "kind": "Studiensponsor",
+        "label": "J&J · Aktuelles Dreiarmdesign",
+        "url": "https://clinicaltrials.jnj.com/en/study-detail/NCT05552222"
+      }
+    ],
+    "partners": [
+      "Daratumumab",
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "64007957MMY3005 2023-503442-30-00 TI-NDMM Tec-DR Tal-DR Dexamethason",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "MajesTEC 7",
+      "MajesTEC7",
+      "Phase 3",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05552222",
+    "registry_date": "2026-12-01",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT05572229",
+    "name": "TecLille / IFM 2021-01",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · ab 65 Jahren, nicht transplantationsgeeignet",
+    "regimen": "Teclistamab + Daratumumab oder Lenalidomid",
+    "design": "Französische Studie mit zwei Kohorten ohne geplante initiale ASCT. Insgesamt 74 Teilnehmende. Der zuerst berichtete Arm A prüft Tec-Dara, der zweite Arm Tec-Len.",
+    "endpoint": "Anteil mit mindestens sehr guter partieller Remission (≥VGPR) nach vier Zyklen.",
+    "evidence": "Kongressdaten",
+    "assessment": "In Kohorte A (n=37) erreichten 78 % nach vier Zyklen ≥VGPR. Bei median 7,6 Monaten Nachbeobachtung lag die beste ORR bei 100 %. Infektionen ab Grad 3 betrafen 14 %. Die Ergebnisse dieser Kohorte erlauben keinen Vergleich mit Tec-Len.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2025 · #367 · Tec-Dara bei älteren Patienten",
+        "url": "https://doi.org/10.1182/blood-2025-367",
+        "date": "2025"
+      }
+    ],
+    "partners": [
+      "Daratumumab",
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "IFM2021-01 2022-001594-31 2022_0174",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 2",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "Universitätsklinikum Lille",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05572229",
+    "registry_date": "2026-09-25",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT05572515",
+    "name": "MajesTEC-9",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Rezidiv · 2.–4. Linie nach Anti-CD38 und Lenalidomid",
+    "regimen": "Teclistamab als Monotherapie vs. PVd oder Kd",
+    "design": "Nach ein bis drei Vorlinien einschließlich Anti-CD38 und Lenalidomid wurden 593 Patienten zu Teclistamab (n=296) oder Pomalidomid-Bortezomib-Dexamethason bzw. Carfilzomib-Dexamethason (n=297) randomisiert. Das Gesamtregister (n=614) erfasst zusätzlich einen zweiten Studienteil.",
+    "endpoint": "Teil 1 prüft das unabhängig beurteilte PFS. Teil 2 erfasst Auftreten und Schweregrad des CRS.",
+    "evidence": "Fachpublikation",
+    "assessment": "Nach median 17,3 Monaten betrug das 18-Monats-PFS 69,8 % vs. 26,9 % (HR 0,29, 95%-KI 0,23–0,38). Die OS-HR lag bei 0,60 (95%-KI 0,43–0,83). Infektionen Grad 3–4 traten bei 41,6 % vs. 29,0 % auf. Anders als in MajesTEC-3 waren Anti-CD38-refraktäre Patienten stark vertreten. Der Zusatznutzen von Daratumumab lässt sich aus beiden Studien nicht bestimmen.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "NEJM · Randomisierte Monotherapie nach ein bis drei Vorlinien",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42212933/",
+        "date": "2026-05-29"
+      },
+      {
+        "kind": "Fachinformation",
+        "label": "EU · Tecvayli als Monotherapie und mit Daratumumab",
+        "url": "https://ec.europa.eu/health/documents/community-register/2026/20261022171275/anx_171275_en.pdf",
+        "date": "2026-10-22",
+        "note": "Abschnitte 4.1 und 5.1. Beide Indikationen gelten ab einer Vortherapie."
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #2275 · Immunglobulinsubstitution in MajesTEC-3 und -9",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684227",
+        "date": "2026-11",
+        "note": "Modellrechnung für 574 Behandelte. Das geschätzte Einjahresrisiko für Infektionen ab Grad 3 lag mit durchgehender Substitution bei 21,0 % gegenüber 38,3 % unter der beobachteten Praxis. Die Substitution wurde nicht randomisiert."
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "64007957MMY3006 2023-503444-13-00 Pomalidomid Bortezomib Carfilzomib Dexamethason IgRT IVIG",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "MajesTEC 9",
+      "MajesTEC9",
+      "Phase 3"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05572515",
+    "registry_date": "2026-11-04",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
     "id": "NCT05578976",
     "name": "EPCORE DLBCL-2",
     "entities": [
@@ -777,6 +1814,75 @@
       "Bispezifischer Antikörper (CD20×CD3)"
     ],
     "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05695508",
+    "name": "MajesTEC-5 / GMMG-HD10",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · transplantationsgeeignet",
+    "regimen": "Tec- oder Tal-basierte Induktion und Erhaltung mit oder ohne ASCT",
+    "design": "Offene Mehrkohortenstudie. A/A1/B prüfen Teclistamab mit Dara-Len und ggf. Bortezomib vor ASCT. Weitere Kohorten testen Talquetamab zur Induktion oder Erhaltung. In Arm D folgt auf Tec-DVRd eine Tec-Tal-Erhaltung ohne ASCT. Arm G untersucht separat den trispezifischen Antikörper Ramantamig mit Dara-Len.",
+    "endpoint": "Häufigkeit und Schwere unerwünschter Ereignisse einschließlich schwerwiegender Ereignisse.",
+    "evidence": "Fachpublikation",
+    "assessment": "In A/A1/B erreichten 45/49 Behandelte vor Erhaltung eine MRD-negative CR. Infektionen Grad 3–4 betrafen 36,7 %. Laut ASH #422 waren 44/47 Auswertbare ≥12 Monate und 41/47 ≥18 Monate durchgehend MRD-negativ (NGF, 10⁻⁵). Von 50 Eingeschlossenen gingen drei nicht in diese Verlaufsanalyse ein. Ein randomisierter Vergleich mit D-VRd fehlt.",
+    "sources": [
+      {
+        "kind": "Fachpublikation",
+        "label": "Nature Medicine · Teclistamab in den Kohorten A, A1 und B",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42350642/",
+        "date": "2026-06-25"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #422 · Anhaltende MRD-Negativität unter der Tec-Strategie",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684118",
+        "date": "2026-11"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #110 · Arm G mit Ramantamig",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688049",
+        "date": "2026-11",
+        "note": "Eigenständige Kohorte ohne Teclistamab und Talquetamab.",
+        "ash": 110
+      }
+    ],
+    "partners": [
+      "Daratumumab",
+      "Lenalidomid",
+      "Bortezomib",
+      "Dexamethason"
+    ],
+    "keywords": [
+      "DSMM-XX DSMM XX 64007957MMY2003 Tec-DRd Tec-DVRd Tal-DRd Tal-DVRd Ramantamig JNJ-79635322",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "MajesTEC 5",
+      "MajesTEC5",
+      "Phase 2",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "Universitätsklinikum Heidelberg",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05695508",
+    "registry_date": "2026-11-30",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
   },
   {
     "id": "NCT05783609",
@@ -926,6 +2032,58 @@
     "reviewed_on": "2026-12-08"
   },
   {
+    "id": "NCT05849610",
+    "name": "GEM-TECTAL",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · Hochrisiko, MRD-adaptierter Wechsel",
+    "regimen": "D-VRd → Tec-Dara → bei MRD+ Wechsel auf Tal-Dara",
+    "design": "Multizentrische Studie mit 30 Hochrisikopatienten. Auf vier Zyklen D-VRd folgen sechs Zyklen Tec-Dara. Bei negativer MRD folgt eine zweijährige Tec-Dara-Erhaltung, bei persistierender MRD ist Tal-Dara vorgesehen.",
+    "endpoint": "MRD-negative CR nach Tec-Dara-Intensivierung (NGF, 10⁻⁶). Das Register erfasst ergänzend die metabolische Remission im PET/CT.",
+    "evidence": "Kongressdaten",
+    "assessment": "Nach Induktion hatten 13,3 % eine MRD-negative CR erreicht, nach Tec-Dara 22/30 (73 % in der ITT-Population). 28 Patienten schlossen die Intensivierung ab. Bis zur Zwischenanalyse nach median 9,8 Monaten war nur ein Patient auf Tal-Dara gewechselt. Der Beitrag von Talquetamab ist damit offen.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "IMS 2026 · LBA-08 · MRD nach Intensivierung",
+        "url": "https://imsannual2026.eventscribe.net/fsPopup.asp?PresentationID=1890562&mode=presInfo",
+        "date": "2026"
+      }
+    ],
+    "partners": [
+      "Daratumumab",
+      "Bortezomib",
+      "Lenalidomid",
+      "Dexamethason"
+    ],
+    "keywords": [
+      "GEM TECTAL GEMTECTAL Janssen PETHEMA Hochrisiko High Risk EMD",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 2"
+    ],
+    "sponsor": "PETHEMA Foundation",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05849610",
+    "registry_date": "2026-05-11",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
     "id": "NCT05852717",
     "name": "Epco-GDP",
     "entities": [
@@ -974,6 +2132,203 @@
       "Bispezifischer Antikörper (CD20×CD3)"
     ],
     "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT05932680",
+    "name": "LimiTec",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Rezidiv · Therapiedauer bei ≥VGPR",
+    "regimen": "Teclistamab nach sechs bis neun Monaten pausieren, bei Bedarf wiederbeginnen",
+    "design": "Prospektive einarmige Studie mit historischer Vergleichsgruppe. Patienten mit ≥VGPR beenden Teclistamab nach sechs bis neun Monaten. Bei frühem Wiederanstieg oder Progress ist die Wiederaufnahme vorgesehen.",
+    "endpoint": "Anteil ohne protokolldefiniertes Therapieversagen nach sechs Monaten. Dazu zählen u. a. Progress trotz frühem Wiederbeginn, fehlendes erneutes Ansprechen und myelom- oder therapiebedingter Tod.",
+    "evidence": "Kongressdaten",
+    "assessment": "In der deskriptiven Zwischenanalyse mit 43 Patienten blieben geschätzt 77 % nach sechs und 73 % nach zwölf Monaten ohne Therapieversagen. Wiederansprechen nach Progress kann dabei als Erfolg zählen. Der Endpunkt unterscheidet sich somit vom PFS. Die formale Nichtunterlegenheit war noch ausstehend.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2025 · #5814 · Zwischenanalyse zum kontrollierten Absetzen",
+        "url": "https://doi.org/10.1182/blood-2025-5814",
+        "date": "2025"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "UPCC 08423 IRB 853459 limited duration fixed duration Absetzen Therapiepause Rechallenge",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "Phase 2"
+    ],
+    "sponsor": "Abramson Cancer Center at Penn Medicine",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05932680",
+    "registry_date": "2026-10-05",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT05972135",
+    "name": "OPTec / OPTal",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Rezidiv · ambulante Aufdosierung",
+    "regimen": "Tec oder Tal mit Tocilizumab-Prophylaxe, weiterer Tec-Arm mit Dexamethason",
+    "design": "Multizentrische, nicht randomisierte Phase II zur ambulanten Aufdosierung. Die Arme A und B prüfen Tocilizumab vor Teclistamab bzw. Talquetamab. Arm C untersucht orales Dexamethason unter Teclistamab. Geplant sind 100 Teilnehmende.",
+    "endpoint": "Auftreten eines CRS jeglichen Grades in den ersten zwei Zyklen.",
+    "evidence": "Kongressdaten",
+    "assessment": "Bei ASCO 2026 wurde unter Tocilizumab ein CRS bei 5 % von 43 Tec- und bei 14 % von sieben Tal-Behandelten berichtet. In Arm C waren im ASH-Abstract sieben von 13 Eingeschlossenen auswertbar, einer davon mit CRS Grad 1. Kleine Kohorten und die fehlende Randomisierung begrenzen den Vergleich der Prophylaxen.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASCO 2026 · #7510 · Aufdosierung unter Tocilizumab",
+        "url": "https://doi.org/10.1200/JCO.2026.44.16_suppl.7510",
+        "date": "2026"
+      },
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #2251 · Arm C mit oralem Dexamethason",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=693942",
+        "date": "2026-11"
+      }
+    ],
+    "partners": [
+      "Tocilizumab",
+      "Dexamethason"
+    ],
+    "keywords": [
+      "MM165 outpatient CRS Step-up Dosierung prophyDex",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "Phase 2"
+    ],
+    "sponsor": "SCRI Development Innovations, LLC",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05972135",
+    "registry_date": "2026-04-22",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT06066346",
+    "name": "MSK 23-072",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Rezidiv · Konsolidierung nach BCMA-CAR-T",
+    "regimen": "Talquetamab nach Ide-cel",
+    "design": "Einarmige Phase II mit geplant 17 Patienten nach BCMA-CAR-T bei vorbehandeltem Myelom. Das Studienzentrum beschreibt eine vorausgegangene Ide-cel-Infusion. Danach folgt die GPRC5D-gerichtete Konsolidierung.",
+    "endpoint": "Gesamtansprechrate (ORR). Die anhaltende MRD-Negativität wird zusätzlich erfasst.",
+    "evidence": "Studiendesign",
+    "assessment": "Ohne unbehandelte Kontrollgruppe lässt sich eine späte Vertiefung der CAR-T-Antwort nur schwer vom Effekt der Konsolidierung abgrenzen. MonumenTAL-8 prüft eine verwandte Fragestellung nach Cilta-cel.",
+    "sources": [
+      {
+        "kind": "Studienzentrum",
+        "label": "MSK · Talquetamab nach Ide-cel",
+        "url": "https://www.mskcc.org/cancer-care/clinical-trials/23-072"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "Idecabtagene vicleucel Abecma Ide-cel CAR-T Konsolidierung",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "Phase 2"
+    ],
+    "sponsor": "Memorial Sloan Kettering Cancer Center",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06066346",
+    "registry_date": "2026-03-04",
+    "drugs": [
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT06100237",
+    "name": "REVIVE",
+    "entities": [
+      "Smoldering Myelom"
+    ],
+    "phase": "II",
+    "setting": "Hochrisiko-SMM · frühe Intervention",
+    "regimen": "Tec-Dara für 24 Zyklen, Tal-Dara als weitere Registeroption",
+    "design": "Einzentrische Phase II bei zuvor unbehandeltem Hochrisiko-SMM. Das Register nennt beide Bispezifika. Der NCI-Eintrag legt zunächst Kohorte A mit Tec-Dara fest und lässt die Ausgestaltung von B offen. Der ASH-Bericht betrifft ausschließlich Tec-Dara.",
+    "endpoint": "MRD-Negativität bei 10⁻⁵ bis zum Ende von Zyklus 12.",
+    "evidence": "Kongressdaten",
+    "assessment": "Bei median 13 Monaten Nachbeobachtung waren 24 von 38 Eingeschlossenen für das Ansprechen auswertbar. 13/24 erreichten ≥CR und alle 13 waren auch bei 10⁻⁶ MRD-negativ. Das ist eine selektierte Teilgruppe. Anhaltende MRD-Negativität nach Therapieende bleibt offen.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #260 · Zwischenanalyse der Tec-Dara-Kohorte",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688712",
+        "date": "2026-11"
+      },
+      {
+        "kind": "Studienprotokoll",
+        "label": "NCI · Kohorten und Therapiedauer",
+        "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2023-09675"
+      }
+    ],
+    "partners": [
+      "Daratumumab"
+    ],
+    "keywords": [
+      "20221148 NCI-2023-09675 Hochrisiko",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "SMM HR-SMM asymptomatisches Myelom smouldering smoldering multiple myeloma",
+      "Phase 2"
+    ],
+    "sponsor": "Carl Ola Landgren, MD, PhD (University of Miami)",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06100237",
+    "registry_date": "2026-02-23",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
   },
   {
     "id": "NCT06112847",
@@ -1064,6 +2419,64 @@
     "reviewed_on": "2026-12-08"
   },
   {
+    "id": "NCT06208150",
+    "name": "MonumenTAL-6",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Rezidiv · 2.–5. Linie nach Anti-CD38 und Lenalidomid",
+    "regimen": "Tec + Tal oder Tal + Pomalidomid vs. EPd oder PVd",
+    "design": "838 Patienten nach ein bis vier Vorlinien wurden zu Tec-Tal (n=278), Tal-Pom (n=282) oder Pomalidomid-Dexamethason plus Elotuzumab oder Bortezomib (n=278) randomisiert. 80,2 % waren Anti-CD38-refraktär. Die bispezifischen Antikörper wurden für 26 Zyklen geplant, Pomalidomid bis zur Progression.",
+    "endpoint": "Unabhängig beurteiltes PFS je experimentellem Arm gegenüber der gemeinsamen Kontrolle.",
+    "evidence": "Kongressdaten",
+    "assessment": "Geplante Interimsanalyse nach median 13,4 Monaten. Das 12-Monats-PFS lag bei 88,6 % / 73,1 % / 30,4 %. Die PFS-HR gegenüber EPd/PVd betrug 0,11 (95%-KI 0,08–0,16) bzw. 0,27 (0,20–0,35), die OS-HR 0,38 bzw. 0,55. Infektionen Grad 3–4 traten bei 31,7 % / 25,4 % / 24,8 % auf, bei Ig-Substitution in 92,3 % / 79,6 % / 31,6 %. Der Vergleich klärt weder die Überlegenheit eines experimentellen Arms über den anderen noch die optimale Sequenz mit CAR-T.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #426 · Randomisierte Primäranalyse mit 838 Patienten",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=692431",
+        "date": "2026-11",
+        "ash": 426
+      },
+      {
+        "kind": "Kongressbericht",
+        "label": "ASH · Präsentation und Grenzen der Interimsanalyse",
+        "url": "https://www.hematology.org/News-and-Media/Press-Releases/2026/Bispecific-Antibody-Combo-Reduces-Risk-of-Death-or-Disease-Progression-in-Relapsed-or-Refractory-MM",
+        "date": "2026-12-12"
+      }
+    ],
+    "partners": [
+      "Pomalidomid"
+    ],
+    "keywords": [
+      "64407564MMY3009 2022-502446-27-00 Tec-Tal Tal-Tec Tal-Pom Tal-P Elotuzumab Bortezomib Dexamethason IVIG",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "MonumenTAL 6",
+      "MonumenTAL6",
+      "Phase 3"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06208150",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
     "id": "NCT06238648",
     "name": "ACCRU-LY-2201",
     "entities": [
@@ -1106,6 +2519,58 @@
       "Bispezifischer Antikörper (CD20×CD3)"
     ],
     "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06353022",
+    "name": "IFM 2022-01",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · MRD-adaptierte Konsolidierung",
+    "regimen": "D-VRd → Tec-Len bei MRD− oder Tec-Tal bei MRD+",
+    "design": "Offene französische Studie mit 103 transplantationsgeeigneten Patienten. Die NGS-Messung nach sechs Zyklen D-VRd entscheidet über die anschließende zweijährige Behandlung mit Tec-Len (A) oder Tec-Tal (B).",
+    "endpoint": "Anhaltende MRD-Negativität in A bzw. Konversion zu MRD-Negativität in B (NGS, 10⁻⁵).",
+    "evidence": "Kongressdaten",
+    "assessment": "In Kohorte B waren nach drei Zyklen Tec-Tal alle 43 auswertbaren von 46 eingeschlossenen Patienten MRD-negativ. Dysgeusien traten bei 63 %, Infektionen Grad 3–4 bei 2 % auf. Die erste Messung erlaubt weder eine Aussage zur Dauer der MRD-Negativität noch zum Ersatz der ASCT.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "IMS 2026 · OA-68 · Zwischenanalyse der MRD-positiven Kohorte",
+        "url": "https://imsannual2026.eventscribe.net/fsPopup.asp?PresentationID=1890700&mode=presInfo",
+        "date": "2026"
+      }
+    ],
+    "partners": [
+      "Lenalidomid",
+      "Daratumumab",
+      "Bortezomib",
+      "Dexamethason"
+    ],
+    "keywords": [
+      "IFM2022-01 RC23_0267 2023-508310-41 Tec-Tal Tec-Len",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 2"
+    ],
+    "sponsor": "Universitätsklinikum Nantes",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06353022",
+    "registry_date": "2026-03-17",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
   },
   {
     "id": "NCT06414148",
@@ -1157,6 +2622,50 @@
     "reviewed_on": "2026-12-08"
   },
   {
+    "id": "NCT06425991",
+    "name": "MajesTEC-10",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "I",
+    "setting": "Rezidiv · pharmakokinetische Vergleichbarkeit",
+    "regimen": "Teclistamab vor und nach Herstellungsänderung",
+    "design": "Randomisierter offener Vergleich zweier Herstellungsvarianten von Teclistamab bei r/r Myelom. Das Register führt 108 Teilnehmende. Beide Gruppen erhalten denselben Wirkstoff.",
+    "endpoint": "Serumspitzenspiegel und AUC über das Dosierungsintervall nach der ersten Behandlungsdosis sowie Talspiegel an Tag 1 von Zyklus 3.",
+    "evidence": "Studiendesign",
+    "assessment": "Geprüft wird die Vergleichbarkeit der Exposition. Die Studie ist für einen klinischen Überlegenheitsvergleich ungeeignet. Eine Ergebnisveröffentlichung war bei der Prüfung nicht belegbar.",
+    "sources": [
+      {
+        "kind": "Studienprotokoll",
+        "label": "UK Health Research Authority · Pharmakokinetischer Vergleich",
+        "url": "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/majestec-10/"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "64007957MMY1008 2023-508426-10-00 ISRCTN46766641 Pharmakokinetik Herstellung PK",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "MajesTEC 10",
+      "MajesTEC10"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06425991",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
     "id": "NCT06458439",
     "name": "Epcoritamab vor und nach CAR-T",
     "entities": [
@@ -1201,6 +2710,158 @@
       "Bispezifischer Antikörper (CD20×CD3)"
     ],
     "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06461988",
+    "name": "OPTIMMAL / BMT404",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · Erhaltung nach ASCT",
+    "regimen": "Talquetamab + Lenalidomid als Erhaltung",
+    "design": "Offene nicht randomisierte Phase II in Stanford. Zwischen Tag +60 und +120 nach ASCT beginnt die Behandlung mit Talquetamab, ab Zyklus 2 zusätzlich Lenalidomid. Geplant sind bis zu 13 Zyklen.",
+    "endpoint": "Anteil mit CR oder stringenter CR zwölf Monate nach Beginn von Talquetamab.",
+    "evidence": "Studiendesign",
+    "assessment": "Das Register führt 20 geplante Teilnehmende. Der fehlende Kontrollarm erschwert die Abgrenzung des Effekts von Talquetamab gegenüber Lenalidomid und der Remissionsvertiefung nach ASCT.",
+    "sources": [
+      {
+        "kind": "Studienzentrum",
+        "label": "Stanford · Erhaltung nach Transplantation",
+        "url": "https://clinicaltrials.stanford.edu/trials/t/NCT06461988.html"
+      },
+      {
+        "kind": "Studienprotokoll",
+        "label": "NCI · Zeitplan und Einschluss",
+        "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2024-06734"
+      }
+    ],
+    "partners": [
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "IRB-73317 NCI-2024-06734 post-ASCT",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 2",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "Stanford University",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06461988",
+    "registry_date": "2026-07-17",
+    "drugs": [
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT06500884",
+    "name": "TALISMAN",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Rezidiv · supportive Therapie",
+    "regimen": "Prophylaxe von Geschmacksstörungen unter Talquetamab",
+    "design": "Offene randomisierte Untersuchung verschiedener Prophylaxen gegenüber Talquetamab allein, mit zusätzlicher Kohorte unter Ramantamig. Für das Gesamtprotokoll sind 210 Teilnehmende geplant.",
+    "endpoint": "Anteil mit Dysgeusie während der Prophylaxe, objektiv erfasst mit dem Waterless Empirical Taste Test (WETT).",
+    "evidence": "Studiendesign",
+    "assessment": "Für die supportive Behandlung ist die Unterscheidung zwischen messbarer Geschmacksstörung und schwerer symptomatischer Dysgeusie relevant. Ein Nutzen der untersuchten Prophylaxen ist noch offen.",
+    "sources": [
+      {
+        "kind": "Studiensponsor",
+        "label": "J&J · Kohorten und Geschmackstest",
+        "url": "https://clinicaltrials.jnj.com/en/study-detail/NCT06500884"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "64407564MMY2006 2023-506260-14-00 WETT Dysgeusie Dysgeusia Ramantamig JNJ-79635322",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "Phase 2"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06500884",
+    "registry_date": "2026-09-25",
+    "drugs": [
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT06505369",
+    "name": "TALTEC / NMSG 33/23",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · transplantationsgeeignet, sequenzielle Konsolidierung",
+    "regimen": "D-VRd → Talquetamab → Teclistamab",
+    "design": "Einarmige Studie mit 50 Patienten. Auf je sechs Zyklen Induktion und Talquetamab folgen sechs Zyklen Teclistamab. Danach kann vor Lenalidomid-Erhaltung eine ASCT erfolgen.",
+    "endpoint": "Kombinierte Negativität von Bildgebung und MRD (FDG-PET/CT und NGS bei 10⁻⁶) nach Abschluss beider Konsolidierungen.",
+    "evidence": "Kongressdaten",
+    "assessment": "Nach median 17 Monaten war die NGS-MRD-Negativität von 5/50 nach D-VRd auf 35/50 nach Talquetamab gestiegen. Sieben Patienten (14 %) hatten Tal-assoziierte Neurotoxizität Grad 2–3. Teclistamab lief noch. Das ältere US-Register meldet weiter Rekrutierung, laut ASH waren bereits alle 50 vorgesehenen Patienten eingeschlossen.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #5768 · Zwischenauswertung nach Talquetamab",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688063",
+        "date": "2026-11"
+      },
+      {
+        "kind": "Studienregister",
+        "label": "CTIS · TALTEC",
+        "url": "https://euclinicaltrials.eu/ctis-public/view/2023-508212-38-00"
+      }
+    ],
+    "partners": [
+      "Daratumumab",
+      "Bortezomib",
+      "Lenalidomid",
+      "Dexamethason"
+    ],
+    "keywords": [
+      "2023-508212-38-00 Nordic Myeloma Study Group Tal-Tec",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 2",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "North Estonia Medical Centre",
+    "status": "Rekrutiert laut Register · Zielzahl laut ASH erreicht",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06505369",
+    "registry_date": "2024-07-17",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
   },
   {
     "id": "NCT06508658",
@@ -1307,6 +2968,53 @@
     "reviewed_on": "2026-12-08"
   },
   {
+    "id": "NCT06550895",
+    "name": "MonumenTAL-8",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Rezidiv · Hochrisiko, Konsolidierung nach CAR-T",
+    "regimen": "Cilta-cel → Talquetamab",
+    "design": "Im aktuellen Register ist Kohorte 1 der offenen Phase II mit Talquetamab nach Infusion von Cilta-cel ausgewiesen. Der aktuelle Registerstand erfasst elf Teilnehmende. Die beschriebene Rezidivkohorte umfasst Patienten nach mindestens drei Vorlinien.",
+    "endpoint": "Häufigkeit unerwünschter Ereignisse nach Schweregrad gemäß CTCAE v5.0.",
+    "evidence": "Studiendesign",
+    "assessment": "Die Studie untersucht die Sicherheit einer Konsolidierung nach BCMA-CAR-T. Bei der kleinen Fallzahl ohne Kontrollarm bleibt offen, ob ein Wechsel auf GPRC5D das PFS verlängert. Für Talquetamab als Bridging vor der Infusion siehe Cilta-Talq Fusion.",
+    "sources": [
+      {
+        "kind": "Studiensponsor",
+        "label": "J&J · Population und Reihenfolge der Therapien",
+        "url": "https://clinicaltrials.jnj.com/en/study-detail/NCT06550895"
+      }
+    ],
+    "partners": [
+      "Ciltacabtagene autoleucel"
+    ],
+    "keywords": [
+      "64407564MMY2008 2023-507989-76-00 Cilta-cel Carvykti CAR-T Sequenz",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "MonumenTAL 8",
+      "MonumenTAL8",
+      "Phase 2"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06550895",
+    "registry_date": "2026-11-03",
+    "drugs": [
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
     "id": "NCT06563596",
     "name": "EZR",
     "entities": [
@@ -1356,6 +3064,107 @@
     "reviewed_on": "2026-12-08"
   },
   {
+    "id": "NCT06577025",
+    "name": "aMMbition",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · Standardrisiko, Sequenz mit CAR-T",
+    "regimen": "Nach D-VRd entweder Tal-Dara → Cilta-cel oder Cilta-cel → Tal-Dara und Tec-Dara im Wechsel",
+    "design": "Randomisierte Phase II mit 43 registrierten Teilnehmenden. Nach vier Induktionszyklen folgt entweder Tal-Dara vor Cilta-cel oder zuerst Cilta-cel und anschließend eine alternierende Konsolidierung mit Bispezifika und Daratumumab.",
+    "endpoint": "PFS nach drei und fünf Jahren sowie ein kombinierter Endpunkt über fünf Jahre mit ≥CR, über mindestens zwei Jahre anhaltender MRD-Negativität und negativer PET/CT.",
+    "evidence": "Studiendesign",
+    "assessment": "Das Protokoll erfasst eine lang anhaltende tiefe Remission. Daraus lässt sich keine Heilung ableiten. Die Strategien unterscheiden sich in Reihenfolge und Wirkstoffen, sodass sich allein der Zeitpunkt der CAR-T-Infusion nicht isolieren lässt.",
+    "sources": [
+      {
+        "kind": "Studiensponsor",
+        "label": "J&J · Therapiesequenzen bei Standardrisiko",
+        "url": "https://clinicaltrials.jnj.com/en/study-detail/NCT06577025"
+      },
+      {
+        "kind": "Studienregister",
+        "label": "CTIS · aMMbition",
+        "url": "https://euclinicaltrials.eu/ctis-public/view/2023-505792-71-00"
+      }
+    ],
+    "partners": [
+      "Ciltacabtagene autoleucel",
+      "Daratumumab",
+      "Bortezomib",
+      "Lenalidomid",
+      "Dexamethason"
+    ],
+    "keywords": [
+      "54767414MMY2093 2023-505792-71-00 Cilta-cel Carvykti CAR-T",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 2"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06577025",
+    "registry_date": "2026-12-01",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT06649695",
+    "name": "TeclistAMY / EMN40",
+    "entities": [
+      "AL-Amyloidose"
+    ],
+    "phase": "II",
+    "setting": "Rezidiv oder unzureichendes Ansprechen · nach Dara und Bortezomib",
+    "regimen": "Teclistamab als Monotherapie",
+    "design": "Internationale einarmige Studie mit 30 AL-Patienten nach mindestens einer Behandlung einschließlich Daratumumab und Bortezomib. Ausgeschlossen waren kardiales Mayo-Stadium IIIb und symptomatisches Myelom. Geplant waren sechs Zyklen mit möglicher Verlängerung auf zwölf.",
+    "endpoint": "Hämatologische komplette Remission am Ende von Zyklus 3.",
+    "evidence": "Kongressdaten",
+    "assessment": "Von 29 auswertbaren Patienten erreichten 13 (45 %) eine hämatologische CR und 27 (93 %) mindestens eine VGPR oder eine Response bei niedriger dFLC. Alle erhielten Immunglobulinsubstitution. Die Übertragbarkeit auf kardiales Stadium IIIb und die Dauer des Organansprechens sind offen.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #827 · Prospektive Phase II bei vorbehandelter AL-Amyloidose",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688677",
+        "date": "2026-11"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "64007957AMY2002 EMN-40 IVIG dFLC",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "AL Leichtkettenamyloidose amyloidosis",
+      "Phase 2"
+    ],
+    "sponsor": "European Myeloma Network B.V.",
+    "status": "Aktiv, Rekrutierung geschlossen",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06649695",
+    "registry_date": "2026-07-20",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
     "id": "NCT06672705",
     "name": "Epcoritamab bei B-Zell-PTLD",
     "entities": [
@@ -1398,6 +3207,42 @@
       "Bispezifischer Antikörper (CD20×CD3)"
     ],
     "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT06699394",
+    "name": "PKUPH · Systemische AL-Amyloidose",
+    "entities": [
+      "AL-Amyloidose"
+    ],
+    "phase": "Entfällt",
+    "setting": "Systemische AL-Amyloidose · hämatologisches Ansprechen",
+    "regimen": "Teclistamab in einer prospektiven AL-Kohorte",
+    "design": "Prospektive interventionelle Untersuchung mit geplant 20 Patienten. Die Studie erfasst neben der hämatologischen Remission die Knochenmark-MRD und das stringente dFLC-Ansprechen. Im Register ist keine Arzneimittelphase zugeordnet.",
+    "endpoint": "Hämatologische CR nach ISA-Kriterien nach drei und sechs Monaten.",
+    "evidence": "Studiendesign",
+    "assessment": "Der Registereintrag beschreibt eine kleine Kohorte ohne randomisierten Vergleich. Die Angaben zur Rekrutierung stammen aus 2025. Eigenständige Resultate waren bei der Prüfung nicht sicher zuzuordnen.",
+    "sources": [],
+    "partners": [],
+    "keywords": [
+      "2023PHB319-001-03 ISA",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "AL Leichtkettenamyloidose amyloidosis"
+    ],
+    "sponsor": "Peking University People's Hospital",
+    "status": "Rekrutiert laut Registerstand 2025",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06699394",
+    "registry_date": "2025-04-24",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
   },
   {
     "id": "NCT06796998",
@@ -1491,6 +3336,316 @@
     "reviewed_on": "2026-12-08"
   },
   {
+    "id": "NCT06935162",
+    "name": "Tec-001 / PUMCH",
+    "entities": [
+      "AL-Amyloidose"
+    ],
+    "phase": "II",
+    "setting": "Rezidiv oder unzureichende hämatologische Remission",
+    "regimen": "Teclistamab bei vorbehandelter AL-Amyloidose",
+    "design": "Einarmige Studie mit geplant 30 Patienten nach Rezidiv oder unzureichendem Ansprechen auf eine Vorbehandlung. Einschluss unter anderem bei weniger als PR nach zwei oder weniger als VGPR nach drei Zyklen.",
+    "endpoint": "Hämatologische CR drei Monate nach Therapiebeginn.",
+    "evidence": "Studiendesign",
+    "assessment": "Eigenständiges Protokoll desselben Zentrums, das auch die Erstlinienbehandlung im Stadium IIIb untersucht. Der gemeldete Rekrutierungsstatus stammt aus 2025. Eine aktuelle Bestätigung für offene Plätze fehlt.",
+    "sources": [],
+    "partners": [],
+    "keywords": [
+      "Tec001 Peking dFLC",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "AL Leichtkettenamyloidose amyloidosis",
+      "Phase 2"
+    ],
+    "sponsor": "Peking Union Medical College Hospital",
+    "status": "Rekrutiert laut Registerstand 2025",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06935162",
+    "registry_date": "2025-05-25",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT06993675",
+    "name": "ROTATE",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · persistierende MRD nach ASCT",
+    "regimen": "Talquetamab → Teclistamab nur bei persistierender MRD",
+    "design": "Prospektive Studie mit geplant 50 Patienten nach Anti-CD38-haltiger Vierfachinduktion und ASCT mit mindestens PR und nachweisbarer MRD. Zunächst sechs Zyklen Talquetamab. Nur bei weiterhin positiver MRD folgt Teclistamab.",
+    "endpoint": "Anteil mit MRD-Negativität bis Monat 12 (NGS, 10⁻⁵).",
+    "evidence": "Studiendesign",
+    "assessment": "Die Strategie reserviert die BCMA-Therapie für Patienten mit persistierender MRD. Ein Vergleich mit sofortiger Doppeltherapie oder alleiniger Standarderhaltung fehlt.",
+    "sources": [
+      {
+        "kind": "Studienprotokoll",
+        "label": "NCI · Kriterien für den Wechsel zu Teclistamab",
+        "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2025-06749"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "2000038510 NCI-2025-06749 clonoSEQ",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 2",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "Noffar Bar (Yale University)",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT06993675",
+    "registry_date": "2026-12-04",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT07029776",
+    "name": "MMulti-Immune HR",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · Hochrisiko, MRD-adaptierte ASCT",
+    "regimen": "Je vier Zyklen Tec-Dara → Tal-Dara, danach Dara-Len",
+    "design": "Geplant sind 50 Patienten mit Hochrisiko-Myelom. Bei positiver MRD folgt nach Induktion und Stammzellsammlung zunächst eine ASCT. Bei negativer MRD beginnt direkt die sequenzielle Immuntherapie. Beide Gruppen erhalten danach bis zu 24 Zyklen Dara-Len.",
+    "endpoint": "Rate kompletter Remissionen und PFS nach zwei Jahren.",
+    "evidence": "Studiendesign",
+    "assessment": "Die Zuordnung zur ASCT richtet sich nach dem Ansprechen auf die Induktion. Ein Vergleich der Gruppen kann die Wirkung der ASCT deshalb nicht vom Einfluss der Ausgangsprognose trennen.",
+    "sources": [],
+    "partners": [
+      "Daratumumab",
+      "Lenalidomid"
+    ],
+    "keywords": [
+      "297250 64407564MMY201 Hochrisiko High Risk",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 2",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "University of Arkansas",
+    "status": "Rekrutierung ausstehend",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07029776",
+    "registry_date": "2026-09-02",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT07079423",
+    "name": "TEC-IIIB AL",
+    "entities": [
+      "AL-Amyloidose"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · kardiales Mayo-Stadium IIIb",
+    "regimen": "Teclistamab als Monotherapie bei fortgeschrittener kardialer AL",
+    "design": "Einarmige multizentrische Phase II mit geplant 35 Patienten bei neu diagnostizierter AL-Amyloidose und dFLC ≥50 mg/l. Das Studienprotokoll sieht eine befristete Therapie mit sechs Zyklen vor.",
+    "endpoint": "Stringentes Leichtkettenansprechen nach einem Monat (dFLC <10 mg/l oder involvierte FLC ≤20 mg/l).",
+    "evidence": "Kongressdaten",
+    "assessment": "Bei 24 Eingeschlossenen und median vier Monaten Nachbeobachtung nennt das Abstract eine Einmonatsrate von 72,7 % für den primären Endpunkt. Die Zahl der nach einem Monat Auswertbaren ist im Abstract nicht angegeben. Acht von 24 Patienten starben, sechs an Herzinsuffizienz und zwei an Infektionen. Die hohe Frühmortalität begrenzt die Aussagekraft der Responserate.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #259 · Frühes Leichtkettenansprechen und Mortalität",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688711",
+        "date": "2026-11"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "PUMCH Mayo 3b IIIb dFLC iFLC Herz",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "AL Leichtkettenamyloidose amyloidosis",
+      "Phase 2"
+    ],
+    "sponsor": "Peking Union Medical College Hospital",
+    "status": "Rekrutiert laut Registerstand 2025",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07079423",
+    "registry_date": "2025-07-23",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT07093554",
+    "name": "Cilta-Talq Fusion",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "Ib",
+    "setting": "Rezidiv · Bridging vor BCMA-CAR-T",
+    "regimen": "Talquetamab nach Apherese → Cilta-cel",
+    "design": "Akademische einarmige Studie mit geplant 31 Patienten nach mindestens einer Therapielinie. Nach Leukapherese ist ein Zyklus Talquetamab zur Überbrückung vorgesehen. Bei Verzögerung der CAR-T-Infusion ist ein weiterer Zyklus möglich.",
+    "endpoint": "Anzahl der Patienten ohne protokolldefinierte schwere Ereignisse bis Tag +30 nach Cilta-cel, darunter CRS oder ICANS ab Grad 3 und IEC-HS.",
+    "evidence": "Studiendesign",
+    "assessment": "Im Fokus steht die frühe Sicherheit. Ein Vorteil gegenüber anderen Bridging-Strategien oder ein längeres PFS durch eine tiefere Remission vor CAR-T lässt sich mit diesem Design allein nicht belegen.",
+    "sources": [
+      {
+        "kind": "Studienzentrum",
+        "label": "Medical College of Wisconsin · Bridging zwischen Apherese und Infusion",
+        "url": "https://cancer.mcw.edu/stories/cilta-talq-fusion-study-examines-a-new-bridging-approach-to-car-t-cell-therapy-in-multiple-myeloma"
+      }
+    ],
+    "partners": [
+      "Ciltacabtagene autoleucel"
+    ],
+    "keywords": [
+      "PRO00055520 Cilta-cel Carvykti Apherese CAR-T Bridging",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär"
+    ],
+    "sponsor": "Medical College of Wisconsin",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07093554",
+    "registry_date": "2026-01-05",
+    "drugs": [
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT07107529",
+    "name": "EMN37 / FITFIX FOR FRAIL",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · gebrechliche Patienten",
+    "regimen": "Befristetes Tec-Dara oder Tal-Dara",
+    "design": "Randomisierte offene Phase II mit geplant 150 Patienten, die gemäß vereinfachtem IMWG-Frailty-Index als gebrechlich gelten. Beide Kohorten erhalten jeweils 18 Zyklen. Nach mindestens sechs Monaten Therapiepause kann bei Progress erneut mit der jeweiligen Kombination behandelt werden.",
+    "endpoint": "PFS nach 18 Monaten in der jeweiligen Kohorte.",
+    "evidence": "Studiendesign",
+    "assessment": "Die Randomisierung soll die Ausgangsmerkmale zwischen den Kohorten ausgleichen. Ein formaler Vergleich von Wirksamkeit oder Sicherheit zwischen Tec-Dara und Tal-Dara ist nicht vorgesehen.",
+    "sources": [
+      {
+        "kind": "Studienregister",
+        "label": "CTIS · Zwei Kohorten bei Frailty",
+        "url": "https://euclinicaltrials.eu/ctis-public/view/2024-520433-76-00"
+      }
+    ],
+    "partners": [
+      "Daratumumab"
+    ],
+    "keywords": [
+      "2024-520433-76-00 EMN-37 frailty gebrechlich",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 2"
+    ],
+    "sponsor": "European Myeloma Network B.V.",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07107529",
+    "registry_date": "2026-04-15",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT07110844",
+    "name": "IMPACT-AL",
+    "entities": [
+      "AL-Amyloidose"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · Mayo I–IIIa",
+    "regimen": "Teclistamab + Daratumumab für sechs Zyklen",
+    "design": "Einarmige multizentrische Studie mit zweistufigem Simon-Design und geplant 25 Patienten. Eingeschlossen werden zuvor unbehandelte Patienten mit messbarer AL-Amyloidose ohne begleitendes Myelom. Kardiales Stadium IIIb ist ausgeschlossen.",
+    "endpoint": "Hämatologische CR innerhalb von sechs Monaten.",
+    "evidence": "Kongressdaten",
+    "assessment": "Bei der ersten Zwischenauswertung waren neun Patienten eingeschlossen. Alle sechs zu Beginn von Zyklus 2 Auswertbaren erreichten mindestens eine VGPR. Ein Patient starb in Zyklus 1 an einer Leberruptur, die als nicht therapiebedingt bewertet wurde. Die frühe VGPR-Rate ersetzt die Sechsmonatsanalyse nicht.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #2186 · Erste Stufe der IMPACT-AL-Studie",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688741",
+        "date": "2026-11"
+      }
+    ],
+    "partners": [
+      "Daratumumab"
+    ],
+    "keywords": [
+      "AAAV8827 Mayo IIIa Heme-CR",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "AL Leichtkettenamyloidose amyloidosis",
+      "Phase 2"
+    ],
+    "sponsor": "Rajshekhar Chakraborty, MD (Columbia University)",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07110844",
+    "registry_date": "2026-07-13",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
     "id": "NCT07197307",
     "name": "CLEAR · GLA 2024-2",
     "entities": [
@@ -1535,6 +3690,371 @@
       "Bispezifischer Antikörper (CD20×CD3)"
     ],
     "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT07258511",
+    "name": "TRIlogy-4",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Rezidiv · ab 4. Linie, Tec als Kontrollarm",
+    "regimen": "Ramantamig vs. Teclistamab-Monotherapie",
+    "design": "Randomisierter Vergleich des trispezifischen Antikörpers Ramantamig mit Teclistamab nach mindestens drei Vorlinien einschließlich PI, IMiD und Anti-CD38. Beide Behandlungen laufen bis Progression oder Unverträglichkeit.",
+    "endpoint": "Gesamtansprechrate und PFS.",
+    "evidence": "Studiendesign",
+    "assessment": "Teclistamab ist der aktive Vergleichsarm. Das späte Therapiesetting unterscheidet sich von TRIlogy-5. Die Registerstände weichen bei der geplanten Fallzahl voneinander ab. ClinicalTrials.gov nennt 400 Teilnehmende. Ergebnisse stehen aus.",
+    "sources": [
+      {
+        "kind": "Studiensponsor",
+        "label": "J&J · Vergleich in späteren Linien",
+        "url": "https://clinicaltrials.jnj.com/en/study-detail/NCT07258511"
+      },
+      {
+        "kind": "Studienregister",
+        "label": "CTIS · Europäisches Protokoll",
+        "url": "https://euclinicaltrials.eu/ctis-public/view/2025-522007-18-00"
+      },
+      {
+        "kind": "Studienregister",
+        "label": "ANZCTR · Behandlung und Endpunkte",
+        "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=24669&isClinicalTrial=True"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "79635322MMY3001 2025-522007-18-00 JNJ-79635322 BCMA GPRC5D CD3 trispezifisch aktive Kontrolle",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "Phase 3"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07258511",
+    "registry_date": "2026-12-01",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT07518186",
+    "name": "TRIlogy-5",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Rezidiv · 2.–4. Linie, Tec als Kontrollarm",
+    "regimen": "Ramantamig vs. Teclistamab-Monotherapie",
+    "design": "Randomisierte Studie bei geplant 700 Patienten nach ein bis drei Vorlinien einschließlich Lenalidomid und Anti-CD38. Ramantamig bindet BCMA, GPRC5D und CD3. Teclistamab dient als aktive Kontrolle.",
+    "endpoint": "Komplette Remission oder besser (≥CR) und PFS.",
+    "evidence": "Studiendesign",
+    "assessment": "Hier wird eine zusätzliche Zielstruktur im frühen Rezidiv geprüft. Im Unterschied zu TRIlogy-4 ist die Rate kompletter Remissionen einer der primären Endpunkte. Vergleichende Ergebnisse stehen aus.",
+    "sources": [
+      {
+        "kind": "Studiensponsor",
+        "label": "J&J · Ramantamig gegenüber Teclistamab",
+        "url": "https://clinicaltrials.jnj.com/en/study-detail/NCT07518186"
+      },
+      {
+        "kind": "Studienregister",
+        "label": "CTIS · Protokoll für das frühe Rezidiv",
+        "url": "https://euclinicaltrials.eu/ctis-public/view/2025-523815-12-00"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "79635322MMY3002 2025-523815-12-00 JNJ-79635322 BCMA GPRC5D CD3 trispezifisch aktive Kontrolle",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "Phase 3"
+    ],
+    "sponsor": "Janssen Research & Development, LLC",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07518186",
+    "registry_date": "2026-12-08",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT07638683",
+    "name": "SHZS-MMAL-001",
+    "entities": [
+      "Multiples Myelom",
+      "AL-Amyloidose"
+    ],
+    "phase": "II",
+    "setting": "Erstlinie · Myelom mit begleitender AL-Amyloidose",
+    "regimen": "Teclistamab + Daratumumab bei gleichzeitiger Erstdiagnose",
+    "design": "Prospektive einzentrische Phase II mit geplant 30 Patienten bei neu diagnostiziertem Myelom und bioptisch gesicherter AL-Amyloidose. Im ASH-Beitrag wird Tec-Dara über bis zu 24 Zyklen beschrieben.",
+    "endpoint": "PFS nach einem Jahr.",
+    "evidence": "Kongressdaten",
+    "assessment": "ASH #2201 fasst sechs Patienten der Pilotkohorte und fünf aus dem Folgeprotokoll zusammen. Nach median 77 Tagen erreichten 8/11 eine hämatologische CR. Drei Infektionen Grad 3 wurden berichtet. Der primäre Einjahresendpunkt ist unreif, die gepoolte Ansprechrate kann dem Folgeprotokoll allein nicht zugeschrieben werden.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #2201 · Gemeinsame Frühauswertung beider Kohorten",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688843",
+        "date": "2026-11"
+      },
+      {
+        "kind": "Studienregister",
+        "label": "ClinicalTrials.gov · NCT06760052 · Register für Plasmazellerkrankungen",
+        "url": "https://clinicaltrials.gov/study/NCT06760052",
+        "note": "ASH #2201 ordnet die ersten sechs Patienten diesem Beobachtungsregister zu. Die interventionelle Folgeprüfung hat eine eigene NCT-Nummer."
+      }
+    ],
+    "partners": [
+      "Daratumumab"
+    ],
+    "keywords": [
+      "Fudan University NCT06760052 MM AL",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "AL Leichtkettenamyloidose amyloidosis",
+      "Phase 2"
+    ],
+    "sponsor": "Shanghai Zhongshan Hospital",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07638683",
+    "registry_date": "2026-08-03",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT07649525",
+    "name": "iFIT / UK-MRA Myeloma XVIII",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Erstlinie · ohne ASCT, nach sechs Zyklen DRd",
+    "regimen": "iFIT1 · Dara-Tec oder Dara-Tal für 18 Zyklen vs. fortgesetztes DRd",
+    "design": "Die Plattform plant 1.226 Teilnehmende. Nur iFIT1 untersucht die beiden Bispezifika. Fitte oder intermediär fitte Patienten mit PR oder mit ≥VGPR und positiver MRD nach DRd werden 1:1:1 zwischen den beiden zeitlich begrenzten Kombinationen und DRd bis zur Progression randomisiert.",
+    "endpoint": "PFS für iFIT1. Die anderen Teilstudien haben eigene Fragestellungen und Endpunkte.",
+    "evidence": "Studiendesign",
+    "assessment": "Das Design berücksichtigt Fitness und Ansprechtiefe. Die geplante Gesamtzahl umfasst auch iFIT2 und iFIT3. Für iFIT1 stehen die Wirksamkeitsdaten aus.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #4032 · MRD- und fitnessadaptierte Erstlinie",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=692347",
+        "date": "2026-11"
+      },
+      {
+        "kind": "Studienprotokoll",
+        "label": "University of Leeds · Kriterien für iFIT1, Seite 93",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/25/NCT07649525/Prot_000.pdf#page=93"
+      },
+      {
+        "kind": "Studienregister",
+        "label": "ISRCTN98606172 · Plattformdesign",
+        "url": "https://www.isrctn.com/pdf/ISRCTN98606172"
+      }
+    ],
+    "partners": [
+      "Daratumumab"
+    ],
+    "keywords": [
+      "iFIT1 ISRCTN98606172 1010810 Lenalidomid Dexamethason frailty",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 3",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "University of Leeds",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07649525",
+    "registry_date": "2026-11-16",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT07671287",
+    "name": "AugMMent / GMMG-HD11",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Erstlinie · transplantationsgeeignet, Deutschland",
+    "regimen": "Tec-DRd vs. D-VRd mit ASCT und anschließender Erhaltung",
+    "design": "Randomisierte deutsche Studie mit geplant 399 Patienten. In der Induktion und Konsolidierung wird Teclistamab anstelle von Bortezomib mit Daratumumab, Lenalidomid und Dexamethason kombiniert. Beide Strategien beinhalten Hochdosis-Melphalan und ASCT. Im experimentellen Programm wird auch die Erhaltung mit Tec-Dara geprüft.",
+    "endpoint": "MRD-Negativität bei 10⁻⁶ nach sechs Zyklen Induktion/Konsolidierung und ASCT vor Beginn der Erhaltung.",
+    "evidence": "Studiendesign",
+    "assessment": "CTIS dokumentiert für Deutschland den Rekrutierungsbeginn am 8. Juli 2026. Dieser Eintrag ist aktueller als der US-Registerstand vom 26. Juni mit noch ausstehender Rekrutierung. Aus dem Landesstatus folgt keine Aussage über freie Plätze an einem bestimmten Zentrum.",
+    "sources": [
+      {
+        "kind": "Studienregister",
+        "label": "CTIS · GMMG-HD11 / DSMM XXI in Deutschland",
+        "url": "https://euclinicaltrials.eu/ctis-public/view/2025-523990-40-00",
+        "note": "Maßgeblich für den Rekrutierungsstatus in Deutschland."
+      }
+    ],
+    "partners": [
+      "Daratumumab",
+      "Lenalidomid",
+      "Dexamethason"
+    ],
+    "keywords": [
+      "DSMM XXI DSMM-XXI 2025-523990-40-00 PERSEUS Bortezomib",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 3",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "Universitätsklinikum Heidelberg",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07671287",
+    "registry_date": "2026-06-26",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT07728188",
+    "name": "M22-538",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Rezidiv · 2.–4. Linie, Tec als Kontrolloption",
+    "regimen": "Etentamig + Pomalidomid vs. Teclistamab, DPd oder DKd",
+    "design": "Nach einer Sicherheitsphase wird Etentamig plus Pomalidomid mit einer vom Prüfarzt gewählten Therapie verglichen. Nach ein bis drei Vorlinien einschließlich Lenalidomid stehen als Kontrolle Tec-Monotherapie oder Daratumumab-Dexamethason mit Pomalidomid bzw. Carfilzomib zur Verfügung. Geplant sind 520 Teilnehmende.",
+    "endpoint": "Sicherheitsphase mit Erfassung unerwünschter Ereignisse. Im randomisierten Teil unabhängig beurteilte Rate ≥CR und PFS.",
+    "evidence": "Studiendesign",
+    "assessment": "Teclistamab ist eine von drei Kontrolloptionen. Der gepoolte Vergleich gegen die Prüfarztwahl erlaubt für sich allein keine Aussage zur Überlegenheit gegenüber Teclistamab.",
+    "sources": [
+      {
+        "kind": "Studiensponsor",
+        "label": "AbbVie · Studie M22-538",
+        "url": "https://www.abbvieclinicaltrials.com/study/M22-538"
+      },
+      {
+        "kind": "Studienregister",
+        "label": "ANZCTR · Wahl der Kontrolltherapie",
+        "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=25232&isClinicalTrial=True"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "2026-525596-11-00 ABBV-383 Etentamig Pomalidomid Carfilzomib Daratumumab Dexamethason aktive Kontrolle",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma RRMM r/r rezidiviert refraktär",
+      "Phase 3"
+    ],
+    "sponsor": "AbbVie",
+    "status": "Rekrutiert",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07728188",
+    "registry_date": "2026-11-17",
+    "drugs": [
+      "Teclistamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
+  },
+  {
+    "id": "NCT07740486",
+    "name": "TiTan / PMC011",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "III",
+    "setting": "Erstlinie · Resterkrankung nach ASCT",
+    "regimen": "Tec + Tal vs. Daratumumab + Lenalidomid als Erhaltung",
+    "design": "Geplant sind 248 Patienten nach Anti-CD38-haltiger Vierfachinduktion und einfacher oder Tandem-ASCT. Einschluss bei positiver Knochenmark-MRD und/oder positiver Serum-Immunfixation vor Beginn der Erhaltung. Offene Randomisierung 1:1.",
+    "endpoint": "MRD-negative CR nach zwölf Monaten (Next-Generation Flow, 10⁻⁵).",
+    "evidence": "Studiendesign",
+    "assessment": "Die Studie prüft eine duale Zielantigenstrategie gegen eine aktive Erhaltung. Das PFS ist sekundär. Das ASH-Abstract beschreibt das Protokoll und enthält keine Ergebnisanalyse.",
+    "sources": [
+      {
+        "kind": "Kongressabstract",
+        "label": "ASH 2026 · #4031 · Studiendesign bei persistierender Resterkrankung",
+        "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=692340",
+        "date": "2026-11"
+      },
+      {
+        "kind": "Studienregister",
+        "label": "CTIS · TiTan in Polen",
+        "url": "https://euclinicaltrials.eu/ctis-public/view/2025-525097-11-00"
+      }
+    ],
+    "partners": [],
+    "keywords": [
+      "2025-525097-11-00 64407564MMY3011 Daratumumab Lenalidomid",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "Phase 3",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "Polish Myeloma Consortium",
+    "status": "Rekrutierung ausstehend",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07740486",
+    "registry_date": "2026-07-31",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
   },
   {
     "id": "NCT07783594",
@@ -1619,6 +4139,51 @@
       "Bispezifischer Antikörper (CD20×CD3)"
     ],
     "reviewed_on": "2026-12-08"
+  },
+  {
+    "id": "NCT07887984",
+    "name": "Alliance A062501",
+    "entities": [
+      "Multiples Myelom"
+    ],
+    "phase": "II/III",
+    "setting": "Erstlinie · Standardrisiko, transplantationsgeeignet",
+    "regimen": "Tec, Tal oder Tec + Tal als Konsolidierung vs. Hochdosis-Melphalan und ASCT",
+    "design": "Nach vier Zyklen Dara-RVd vergleicht Phase II vier Zyklen einer von drei Bispezifika-Strategien mit ASCT. Für Phase III soll eine der drei Strategien ausgewählt werden. Alle Gruppen erhalten eine Dara-Len-Erhaltung. Insgesamt sind 920 Teilnehmende vorgesehen.",
+    "endpoint": "Phase II prüft den Anteil MRD-negativer Patienten nach Konsolidierung. Phase III vergleicht das PFS der ausgewählten Strategie mit ASCT.",
+    "evidence": "Studiendesign",
+    "assessment": "Hier wird der Verzicht auf die initiale ASCT direkt randomisiert untersucht. Ein früher MRD-Unterschied dient zunächst der Auswahl des Prüfarms. Die Frage nach dem klinischen Vorteil beantwortet der spätere PFS-Vergleich.",
+    "sources": [],
+    "partners": [
+      "Daratumumab",
+      "Lenalidomid",
+      "Bortezomib",
+      "Dexamethason"
+    ],
+    "keywords": [
+      "ASCT Autotransplantation Auto-Tx Melphalan Dara-RVd D-VRd",
+      "Tecvayli Teclistamab-cqyv JNJ-64007957 JNJ64007957 BCMAxCD3 CD3xBCMA TNFRSF17",
+      "Talvey Talquetamab-tgvs JNJ-64407564 JNJ64407564 GPRC5DxCD3 CD3xGPRC5D",
+      "Janssen J&J Johnson and Johnson TCE T-Zell-Engager bispezifische Antikörper Bispezifika Bispec",
+      "MM multiple myeloma NDMM Erstlinie neu diagnostiziert",
+      "autologe Stammzelltransplantation Auto-Tx"
+    ],
+    "sponsor": "Alliance for Clinical Trials in Oncology",
+    "status": "Rekrutierung ausstehend",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07887984",
+    "registry_date": "2026-10-22",
+    "drugs": [
+      "Teclistamab",
+      "Talquetamab"
+    ],
+    "manufacturers": [
+      "Johnson & Johnson"
+    ],
+    "drug_classes": [
+      "Bispezifischer Antikörper (BCMA×CD3)",
+      "Bispezifischer Antikörper (GPRC5D×CD3)"
+    ],
+    "reviewed_on": "2026-12-13"
   },
   {
     "id": "NCT07917780",
