@@ -2390,5 +2390,434 @@
         "text": "Erstkuratierung. CARTITUDE-4-Fassungen zusammengeführt, europäische und US-amerikanische Kohorten sowie das ASH-2026-Sicherheitssignal und die Empfehlungen zum Infusionszeitpunkt eingeordnet."
       }
     ]
+  },
+  {
+    "slug": "car-t-beim-rezidivierten-refraktaeren-pcnsl",
+    "title": "Wann sollten wir beim rezidivierten oder refraktären primären ZNS-Lymphom eine CD19-CAR-T-Zelltherapie gegenüber anderen Salvage-Strategien priorisieren?",
+    "updated": "2026-12-17",
+    "tags": [
+      "PCNSL",
+      "CAR-T",
+      "ZNS-Lymphom",
+      "Salvage",
+      "Autologe Stammzelltransplantation",
+      "Bispezifika"
+    ],
+    "scope": "Erwachsene mit rezidiviertem oder refraktärem primärem großzelligem B-Zell-Lymphom des ZNS nach HD-Methotrexat (HD-MTX). Die Entscheidung betrifft die frühe Vorstellung im Zelltherapiezentrum und die anschließende Therapiewahl. Für sekundären ZNS-Befall eines systemischen LBCL gelten andere Studienpopulationen.",
+    "answer": "Bei primärer MTX-Refraktärität, frühem Rezidiv oder Rezidiv nach autologer Stammzelltransplantation (ASZT) würden wir früh im CAR-T-Zentrum vorstellen, besonders wenn eine Thiotepa-basierte Hochdosistherapie ausscheidet. CAR-T priorisieren, wenn eine längerfristige Kontrolle angestrebt wird, neurologischer Verlauf und Allgemeinzustand eine Überbrückung zulassen und das Behandlungsrisiko vertretbar ist. Für diesen Weg spricht eine länger anhaltende Remission bei einem Teil der Behandelten. Ein randomisierter Vorteil gegenüber moderner Salvage ist offen. Bei spätem, zuvor MTX-sensiblem Rezidiv bleibt eine HD-MTX-Reexposition plausibel. Für fitte Patienten mit realistischer ASZT-Option bleibt eine ZNS-wirksame Salvage mit anschließender Hochdosistherapie eine wichtige Alternative.",
+    "answerSources": [
+      "loc24",
+      "loc26",
+      "asct",
+      "mtx",
+      "guide"
+    ],
+    "takeaways": [
+      {
+        "title": "Wann früh vorstellen?",
+        "text": "Bei frühem Progress unter oder nach HD-MTX und nach ASZT das Zentrum bereits während der nächsten Salvage einbeziehen. Die LOC-Vergleichsdaten stammen ab Drittlinie. Die frühe Vorstellung soll ein Zeitfenster erhalten, sie legt die Infusion in Zweitlinie nicht fest.",
+        "sources": [
+          "loc24",
+          "loc26",
+          "guide"
+        ]
+      },
+      {
+        "title": "Was schließt eine ASZT aus?",
+        "text": "Renale Einschränkung, mangelnde Hochdosisverträglichkeit oder Vor-ASZT können die Wahl in Richtung CAR-T verschieben. Bei ausgeprägter Gebrechlichkeit, aktiver Infektion oder rasch steigendem neurologischem Unterstützungsbedarf muss die Eignung für Lymphodepletion und Infusion separat geprüft werden.",
+        "sources": [
+          "asct",
+          "loc26",
+          "guide"
+        ]
+      },
+      {
+        "title": "Was muss vor Apherese geklärt sein?",
+        "text": "Im Board aktuelle MRT-Dynamik, neurologischen und kognitiven Ausgangsbefund, Ödem, Steroidbedarf, Infektionsstatus und verfügbare Überbrückung zusammen bewerten. Bei klinisch bedrohlichem Progress hat die sofort wirksame Krankheitskontrolle Vorrang. Ein notwendiges Steroid oder eine aktive MRT-Läsion allein sind keine validierten Ausschlusskriterien.",
+        "sources": [
+          "tisa",
+          "loc26",
+          "btk",
+          "wb"
+        ]
+      },
+      {
+        "title": "Wann eine Alternative bevorzugen?",
+        "text": "Bei spätem Rückfall nach langer MTX-Remission und ausreichender Clearance zunächst Reexposition erwägen. Bei realistischer ASZT-Perspektive die Transplantation als Konsolidierung einplanen. Bei fehlender Überbrückbarkeit oder anderem Therapieziel können BTK-Hemmung, Bispezifikum im geeigneten Zugangsrahmen oder Bestrahlung besser zum klinischen Zeitfenster passen.",
+        "sources": [
+          "mtx",
+          "asct",
+          "btk",
+          "glo",
+          "wb"
+        ]
+      }
+    ],
+    "evidenceNote": "Die französische Vergleichsanalyse beginnt bei Leukapherese, die neuere französische Kohorte bei Infusion. Ansprechen, PFS und Überleben sind nach diesen Zeitpunkten und den jeweiligen Nennern zu lesen. Ein Vergleich heutiger Strategien ab gemeinsamer Boardentscheidung fehlt.",
+    "evidenceGroups": [
+      {
+        "title": "CAR-T bei PCNSL und ergänzende ZNS-Kohorten",
+        "studyIds": [
+          "loc24",
+          "loc26",
+          "tisa",
+          "cib",
+          "axi",
+          "zam"
+        ]
+      },
+      {
+        "title": "Alternativen beim Rezidiv",
+        "studyIds": [
+          "mtx",
+          "asct",
+          "btk",
+          "glo",
+          "wb"
+        ]
+      },
+      {
+        "title": "Leitlinie und Anwendung in Europa",
+        "studyIds": [
+          "guide"
+        ]
+      }
+    ],
+    "studies": [
+      {
+        "id": "loc24",
+        "family": "loc",
+        "title": "LOC · CAR-T gegenüber historischer Salvage",
+        "publication": "Choquet et al. · American Journal of Hematology 2024 · retrospektive Vollpublikation",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "27 Apheresierte ab Drittlinie, median 3 Vortherapien, 14 nach ASZT. 25 infundiert (16 Tisa-cel, 9 Axi-cel). 247 historische Kontrollen erhielten aktive Salvage ab Drittlinie bei fehlender ASZT-Option oder nach ASZT.",
+        "followUp": "Median 20,8 Monate ab Apherese. Kontrollen ab Indexrezidiv.",
+        "efficacy": "Beste CR bei 16/25 Infundierten. Ab Apherese 1-Jahres-PFS 43 %. Medianes PFS 8,4 vs. 3,0 Monate, OS 21,2 vs. 4,7 Monate. Nach inverser Wahrscheinlichkeitsgewichtung: HR für Progress oder Tod 0,39 (95%-KI 0,30–0,48), für Tod 0,40 (0,31–0,51), jeweils CAR-T-Strategie gegenüber historischer Salvage.",
+        "toxicity": "CRS bei 23/25, Neurotoxizität bei 17/25, davon fünf ≥Grad 3.",
+        "limitation": "Gewichtet wurde u. a. für Alter, KPS, Vor-ASZT, Ära und vorangegangenes Ansprechen. Selektion bis zur Apherese, verschiedene Startzeitpunkte und heterogene historische Therapien begrenzen die kausale Aussage. Kein Vergleich mit moderner Bispezifika-Monotherapie oder ASZT.",
+        "links": [
+          {
+            "label": "Originalarbeit · Abb. 1 und Supplement S1/S2",
+            "url": "https://doi.org/10.1002/ajh.27316"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "loc26",
+        "family": "loc",
+        "title": "LOC · erweiterte PCNSL-Kohorte und Dauerwirkung",
+        "publication": "American Journal of Hematology 2026 · multizentrische Vollpublikation",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "78 Infundierte aus 18 Zentren, median 2 Vortherapien, 33 nach ASZT. 46 Axi-cel, 24 Tisa-cel, 8 Liso-cel. Alle 25 früher publizierten Infundierten enthalten.",
+        "followUp": "Median 20 Monate ab Infusion, maximal 60 Monate.",
+        "efficacy": "Beste CR 47/78, PR 16/78. Zweijahres-PFS 43 % (95%-KI 33–57), OS 53 % (41–68). Von 29 nach einem Jahr rezidivfreien Patienten rezidivierten später drei. Ansprechen auf Bridging war mit längerem rezidivfreiem Überleben assoziiert.",
+        "toxicity": "Neurotoxizität ≥Grad 3 bei 21/78 (27 %), CRS ≥Grad 3 bei 4/78. Fünf toxizitätsbedingte Todesfälle, davon vier durch Infektionen. ICANS und lokale tumorassoziierte Neuroinflammation ließen sich retrospektiv nicht sicher trennen.",
+        "limitation": "Keine Kontrollgruppe, keine vollständige Erfassung der Ausfälle vor Infusion. Acht mit Liso-cel erlauben keine verlässliche Produktwahl. Die Kongressfassung mit 67 Infundierten und die ältere Publikation werden nicht hinzuaddiert.",
+        "links": [
+          {
+            "label": "Vollpublikation · einschließlich Supplement",
+            "url": "https://doi.org/10.1002/ajh.70375"
+          },
+          {
+            "label": "Frühere Kongressfassung",
+            "url": "https://academic.oup.com/neuro-oncology/article/27/Supplement_3/iii139/8272558"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "tisa",
+        "family": "frigault",
+        "title": "Tisa-cel · prospektive PCNSL-spezifische Studie",
+        "publication": "Frigault et al. · Blood 2022 · Phase I/II, Vollpublikation",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "13 eingeschlossen, 12 infundiert. Refraktäres oder rezidiviertes PCNSL, Bridging vor Lymphodepletion. Ein Herstellungsfehlschlag mit Progress.",
+        "followUp": "Median 12,2 Monate ab Infusion.",
+        "efficacy": "7/12 sprachen an, davon 6 CR. Bei Datenschnitt bestanden noch 3 CR.",
+        "toxicity": "7/12 CRS Grad 1, 6/12 ICANS, davon einmal Grad 3. Keine therapiebedingten Todesfälle.",
+        "limitation": "Primärer Endpunkt Sicherheit. Kleiner einarmiger Versuch mit erheblicher Unsicherheit für seltene Toxizität und Langzeitkontrolle.",
+        "links": [
+          {
+            "label": "Originalarbeit",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9012129/"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "cib",
+        "family": "cibmtr-pcnsl",
+        "title": "CIBMTR · Langzeitkontrolle nach kommerzieller CAR-T",
+        "publication": "Haematologica · PCNSL-spezifische Registerpublikation",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "24 Infundierte, median 4 Vortherapien, 12 nach ASZT, 21 mit aktiver Erkrankung. 21 Tisa-cel, 3 Axi-cel.",
+        "followUp": "Median 26 Monate ab Infusion.",
+        "efficacy": "Bis Tag 100 sprachen 14/23 Auswertbare an, darunter 11 CR. Zweijahres-PFS 28 % (95%-KI 9–51), OS 50 % (29–71).",
+        "toxicity": "Kein CRS ≥Grad 3. Zwei dokumentierte Fälle von ICANS ≥Grad 3.",
+        "limitation": "Ein Infundierter ohne Ansprechbeurteilung. Breite Konfidenzintervalle und anderer Produktmix als im LOC-Register.",
+        "links": [
+          {
+            "label": "Originalarbeit",
+            "url": "https://doi.org/10.3324/haematol.2024.285613"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "axi",
+        "family": "axi-cns-pilot",
+        "title": "Axi-cel · prospektive Pilotstudie mit gemischtem ZNS-Kollektiv",
+        "publication": "ASCO 2024 #2006 · Kongressabstract",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "18 Behandelte: 13 PCNSL, vier SCNSL und ein gleichzeitiger systemischer und okulärer Befall. Median drei Vortherapien.",
+        "followUp": "Median 24,2 Monate.",
+        "efficacy": "Im Gesamtkollektiv 17/18 mit Ansprechen, 12/18 mit CR. Medianes PFS 14,3 Monate. Das 95%-KI des PFS reichte von 6,3 Monaten bis nicht erreicht.",
+        "toxicity": "Fünf mit ICANS ≥Grad 3. Primärer Endpunkt Sicherheit.",
+        "limitation": "Ergebnisse gelten für den gemischten Nenner. Weder PCNSL-spezifischer Wirksamkeitsvergleich noch Beleg für Überlegenheit eines Produkts.",
+        "links": [
+          {
+            "label": "Originalabstract",
+            "url": "https://doi.org/10.1200/JCO.2024.42.16_suppl.2006"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:6f6a1763f60aa1e22e3e8a4400201cf4",
+            "label": "ASCO-Pilotstudie im Archiv"
+          }
+        ]
+      },
+      {
+        "id": "zam",
+        "family": "daly-ii-usa-cns",
+        "title": "DALY II USA · duales CD20/CD19-Targeting",
+        "publication": "ASH 2026 #1027 · Phase-II-Kongressabstract",
+        "peerReviewed": false,
+        "directSecondLine": false,
+        "population": "21 eingeschlossen, Hauptanalyse bei 17 mit frischem Produkt in Zieldosis und ≥6 Monaten Nachbeobachtung. Median 2 Vortherapien ohne ASZT gezählt, 7/17 nach ASZT.",
+        "followUp": "Median 15,2 Monate in der Analysepopulation.",
+        "efficacy": "Unabhängig beurteilte ORR 12/17 (71 %, 95%-KI 44–90), CR 7/17 (41 %, KI 18–67). Mediane Ansprechdauer 8,4 Monate, PFS 5,8 Monate (KI 2,9–12,4).",
+        "toxicity": "Kein CRS oder ICANS ≥Grad 3 bei diesen 17.",
+        "limitation": "Prüfprodukt und selektierter Nenner. Aus frühem Ansprechen oder fehlenden schweren Ereignissen folgt kein Vorteil gegenüber kommerzieller CD19-CAR-T.",
+        "links": [
+          {
+            "label": "ASH · Originalabstract",
+            "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691167"
+          },
+          {
+            "label": "ASH-Archiveintrag",
+            "url": "https://jochim-uke.github.io/medical-search-tools/ash-2026/?entry=1027"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:e328968a604db14ed68bf36fde7447ce",
+            "label": "Frühere DALY-II-ZNS-Kongressfassung"
+          }
+        ]
+      },
+      {
+        "id": "mtx",
+        "family": "mtx-rechallenge",
+        "title": "HD-MTX erneut bei zuvor dokumentierter Sensitivität",
+        "publication": "Pentsova et al. · retrospektive Vollpublikation",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "39 zuvor auf MTX ansprechende Patienten, 26 im ersten Rezidiv. Median 26 Monate seit Diagnose. 33 erhielten eine MTX-Kombination.",
+        "followUp": "Median 26 Monate Nachbeobachtung.",
+        "efficacy": "33/39 sprachen an, davon 29 CR. Medianes PFS 16 und OS 41 Monate. Einjahres-OS 79 % (95%-KI 63–89).",
+        "toxicity": "Erneute HD-MTX-Gabe setzt ausreichende Organfunktion und sichere Elimination voraus.",
+        "limitation": "Gezielt auf vorangegangene MTX-Sensitivität selektiert. Die Ansprechrate ist auf primär MTX-refraktäre Erkrankung nicht übertragbar.",
+        "links": [
+          {
+            "label": "Originalarbeit",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24481997/"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "asct",
+        "family": "german-pcnsl-salvage",
+        "title": "Thiotepa-basierte Hochdosistherapie mit ASZT",
+        "publication": "German Cooperative PCNSL Study Group · prospektive multizentrische Vollpublikation",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "39 Patienten unter 66 Jahren nach Versagen einer HD-MTX-basierten Therapie. Medianer KPS 90. Nach ZNS-wirksamer Salvage begannen 32 die Hochdosistherapie.",
+        "followUp": "Median 45,2 Monate.",
+        "efficacy": "Primärer Endpunkt CR nach ASZT: 22/39 (56 %, 95%-KI 40–72). Zweijahres-PFS ab Registrierung 46 % (30–62), OS 56 % (41–72).",
+        "toxicity": "Vier therapiebedingte Todesfälle.",
+        "limitation": "Die Überlebenskurven von fitten Transplantationskandidaten erlauben keinen direkten Vergleich mit ASZT-ungeeigneten CAR-T-Kandidaten. Auch Patienten ohne Ansprechen auf die Induktion konnten im Protokoll transplantiert werden.",
+        "links": [
+          {
+            "label": "Originalarbeit",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28559537/"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "btk",
+        "family": "prospect",
+        "title": "BTK-Hemmung · rasch verfügbare medikamentöse Salvage",
+        "publication": "PROSPECT · Blood 2026, einarmige Phase II. Separat prospektive Langzeitdaten zu Ibrutinib.",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "PROSPECT: 48 mit Progress nach ≥1 HD-MTX-basierter Therapie. FDA-Wirksamkeitsanalyse mit 47 Patienten. Ibrutinib: 31 PCNSL in einer gemischten Kohorte von 46.",
+        "followUp": "PROSPECT median 11,5 Monate, Ibrutinib-PCNSL 49,9 Monate.",
+        "efficacy": "Tirabrutinib: ORR 67 % (95%-KI 52–80) bei 48, median 1 Monat bis zur Antwort, mediane Ansprechdauer 9,3 Monate (4,6–14,6). FDA: ORR 68 % bei 47. Unter Ibrutinib 23/31 mit Ansprechen, medianes PFS 4,5 Monate (2,8–9,2).",
+        "toxicity": "Unter Tirabrutinib therapiebezogene Ereignisse ≥Grad 3 bei 13/48, ein therapiebezogener Todesfall durch Aspergillose. Infektionsrisiko bei Steroidbedarf mitbedenken.",
+        "limitation": "Die Ansprechdauer gilt für Responder. Kein randomisierter Vergleich mit CAR-T. Der FDA-Beschluss gilt für die USA.",
+        "links": [
+          {
+            "label": "PROSPECT",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42821736/"
+          },
+          {
+            "label": "FDA · regulatorische Auswertung",
+            "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma"
+          },
+          {
+            "label": "Ibrutinib · Langzeitdaten",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38995739/"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "item:fda:2026-12-03:tirabrutinib-pcnsl",
+            "label": "FDA-Beschluss im Archiv"
+          }
+        ]
+      },
+      {
+        "id": "glo",
+        "family": "glo-cns",
+        "title": "Glofitamab · eigenständige Salvage oder Überbrückung",
+        "publication": "Multizentrische retrospektive Vollpublikationen 2026. Separat prospektive Phase Ib, ASH 2026 #624.",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Größere Serie: 53 PCNSL unter 84 ZNS-Lymphomen, davon 32 PCNSL unter Monotherapie und 21 unter Kombinationen. Separate PCNSL-Serie mit 16. Phase Ib mit 8 PCNSL und 4 SCNSL, median vier Vortherapien.",
+        "followUp": "Größere Serie median 14,7 Monate. Phase Ib median 6,5 Monate.",
+        "efficacy": "Bei PCNSL in der größeren Serie ORR/CR 88 %/59 % unter Mono- und 100 %/81 % unter Kombinationstherapie. Medianes PFS der 53 PCNSL 19,5 Monate. In der 16er-Serie ORR 75 %, CR 50 %. In der Phase Ib sprachen 9/12 über beide Entitäten an.",
+        "toxicity": "Phase Ib: drei CRS Grad 1, kein ICANS, einmal reversibler symptomatischer Tumorflare. Die 16er-Serie beschreibt zwei tödliche ICANS nach anschließender CAR-T-Konsolidierung.",
+        "limitation": "Therapiewahl nicht randomisiert. Nachfolgende CAR-T oder ASZT können insbesondere das PFS der 16er-Serie mitbestimmen. Ein Vorteil der Kombination oder einer bestimmten Sequenz ist offen. Die drei Berichte werden nicht gepoolt.",
+        "links": [
+          {
+            "label": "Größere Serie",
+            "url": "https://doi.org/10.1158/2643-3230.BCD-26-0128"
+          },
+          {
+            "label": "PCNSL-Serie",
+            "url": "https://doi.org/10.1002/ajh.70342"
+          },
+          {
+            "label": "Phase Ib · Originalabstract",
+            "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684825"
+          },
+          {
+            "label": "ASH-Archiveintrag",
+            "url": "https://jochim-uke.github.io/medical-search-tools/ash-2026/?entry=624"
+          }
+        ],
+        "archiveEntries": [
+          {
+            "id": "zotero:doi:211897eb8f6bf58dfcce6a15ab1b643f",
+            "label": "Glofitamab bei PCNSL im Archiv"
+          }
+        ]
+      },
+      {
+        "id": "wb",
+        "family": "wb-salvage",
+        "title": "Ganzhirnbestrahlung als Salvage",
+        "publication": "Hottinger et al. · retrospektive Vollpublikation",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "48 Patienten mit progredientem oder rezidiviertem PCNSL mit Salvage-Ganzhirnbestrahlung.",
+        "followUp": "Überleben ab Beginn der Bestrahlung.",
+        "efficacy": "Radiologisch 58 % CR und 21 % PR. Median 10 Monate bis zur Progression, medianes OS 16 Monate.",
+        "toxicity": "Therapiebedingte Neurotoxizität bei 22 %. Höheres Risiko bei älteren Patienten und kurzem Abstand zur vorausgehenden MTX-Therapie.",
+        "limitation": "Historische Serie. Vorbestrahlung und kognitive Reserve bestimmen die Übertragbarkeit. Zeit bis Progression ist kein PFS.",
+        "links": [
+          {
+            "label": "Originalarbeit",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17846417/"
+          }
+        ],
+        "archiveEntries": []
+      },
+      {
+        "id": "guide",
+        "family": "eha-esmo",
+        "title": "Leitlinie und produktspezifische Einordnung",
+        "publication": "EHA–ESMO-Leitlinie · publiziert 2024. Ergänzend europäische Fachinformation zu Liso-cel.",
+        "peerReviewed": true,
+        "directSecondLine": false,
+        "population": "Leitlinienempfehlungen zu rezidiviertem/refraktärem PCNSL. Europäische Fachinformation zu Breyanzi, Abschnitte 4.1, 4.4 und 5.1.",
+        "followUp": "Keine eigene Patientenkohorte. Die Leitlinie geht den größeren neueren Kohorten voraus.",
+        "efficacy": "Bei langem vorherigem Ansprechen HD-MTX erneut erwägen. Bei fitten Patienten ZNS-aktive Salvage und gegebenenfalls Hochdosistherapie. Bei fehlender Eignung u. a. weniger intensive medikamentöse Therapie, Bestrahlung oder Studie prüfen.",
+        "toxicity": "Für Liso-cel nennt die EU-Fachinformation fehlende Erfahrung bei primärem ZNS-Lymphom. Klinische Real-World-Daten und Wortlaut der Fachinformation haben unterschiedliche Grundlagen.",
+        "limitation": "Keine eigene PCNSL-spezifische Liso-cel-Indikation ausgewiesen. Eignung, konkreten Indikationswortlaut und Kostendeckung im Einzelfall klären. Aus SCNSL- oder systemischen LBCL-Studien lässt sich für PCNSL kein gesicherter Produktvorrang ableiten.",
+        "links": [
+          {
+            "label": "Leitlinie · Rezidivalgorithmus und ergänzende Evidenztabellen",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11148853/"
+          },
+          {
+            "label": "EMA · Fachinformation",
+            "url": "https://www.ema.europa.eu/en/documents/product-information/breyanzi-epar-product-information_en.pdf"
+          }
+        ],
+        "archiveEntries": []
+      }
+    ],
+    "interpretation": [
+      "Historische Vergleichsdaten sprechen für eine klinisch relevante CAR-T-Aktivität. Wer die Apherese erreicht, ist aber bereits selektiert. Die Gewichtung gleicht nur erfasste Merkmale aus. Ein Vergleich ab einheitlicher Therapieentscheidung müsste auch Patienten einschließen, die vor Apherese oder Infusion ausfallen.",
+      "Ein längerfristiges PFS bei einem Teil der Infundierten ist für das Therapieziel wichtiger als die frühe CR-Rate. Aus wenigen Patienten unter Risiko am Kurvenende kann weder eine Heilungsrate noch eine belastbare Reihenfolge von CAR-T, Bispezifikum und Transplantation abgeleitet werden.",
+      "Bridging-Ansprechen kann niedrigere Tumorlast und günstigere Biologie anzeigen. Aus dem schlechteren Verlauf bei acht Patienten mit Läsionen >2 cm in der erweiterten LOC-Kohorte folgt kein validierter Grenzwert für die Infusion. Neue neurologische Symptome erfordern die Differenzierung von Progress, Ödem/Tumorflare, ICANS und Infektion.",
+      "Primäre und sekundäre ZNS-Lymphome getrennt bewerten. Für die Produktwahl sind selbst große systemische LBCL-Vergleiche indirekt. Bei den LOC-Daten sind Vorberichte und Aktualisierung überlappend, bei DALY II ist der frühere ZNS-Bericht keine unabhängige Bestätigung."
+    ],
+    "openQuestions": [
+      {
+        "question": "Ist die frühe CAR-T-Strategie nach MTX-Versagen einer zeitgemäßen Salvage überlegen?",
+        "trigger": "Neubewertung nach prospektivem Vergleich ab Boardentscheidung mit funktionellem Status, Vor-ASZT, Nichtinfundierten, neurologischer Lebensqualität, PFS und OS.",
+        "sources": [
+          "loc24",
+          "loc26",
+          "glo"
+        ]
+      },
+      {
+        "question": "Welche neurologisch gefährdeten Patienten profitieren noch?",
+        "trigger": "Neubewertung bei unabhängig validierten Daten zu MRT-Tumorlast, Steroiddynamik, Bridging, schwerer Neurotoxizität und therapiebedingter Mortalität.",
+        "sources": [
+          "loc26",
+          "tisa",
+          "cib"
+        ]
+      },
+      {
+        "question": "Erlauben Produkt oder duales Targeting eine sicherere Behandlung bei vergleichbarer Dauerwirkung?",
+        "trigger": "Neubewertung nach größeren prospektiven PCNSL-spezifischen Kohorten mit ausreichenden Liso-cel-Nennern bzw. nach vergleichenden Studiendaten und längerem Follow-up zu Zamto-cel.",
+        "sources": [
+          "loc26",
+          "axi",
+          "zam"
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "date": "2026-12-17",
+        "text": "Erstkuratierung. LOC-Vollpublikationen mit überlappenden Patienten abgeglichen, prospektive und Registerdaten zu CAR-T, Salvage-Alternativen und ASH-2026-Abstracts eingeordnet."
+      }
+    ],
+    "entryId": "clinical:car-t-beim-rezidivierten-refraktaeren-pcnsl"
   }
 ]
