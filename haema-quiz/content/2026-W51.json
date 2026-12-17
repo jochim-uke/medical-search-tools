@@ -1,0 +1,561 @@
+{
+  "id": "2026-W51",
+  "title": "KW 51 · Dezember 2026",
+  "sets": [
+    {
+      "title": "Neurologie, Transplantationsrisiko und neue Lymphomdaten",
+      "questions": [
+        {
+          "topic": "Allo-HSCT · PRES",
+          "question": "Nach Allo-HSCT unter Tacrolimus treten Sehstörungen, Krampfanfall und Blutdruckspitzen auf. Das MRT zeigt überwiegend parieto-okzipitales vasogenes Ödem. Welche Einordnung entspricht dem EBMT Handbook 2024?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Das Muster spricht primär für irreversible kortikale Infarzierung.",
+              "feedback": "Vasogenes Ödem ist nicht gleichbedeutend mit einem irreversiblen Infarkt."
+            },
+            {
+              "value": "B",
+              "label": "PRES ist wahrscheinlich; rasche Behandlung einschließlich Überprüfung und Absetzen des auslösenden CNI kann Rückbildung ermöglichen.",
+              "feedback": "Frühe Erkennung und Behandlung können eine Rückbildung ermöglichen; bleibende Schäden sind dennoch möglich."
+            },
+            {
+              "value": "C",
+              "label": "Bei unauffälligem CT ist eine relevante CNI-Neurotoxizität ausgeschlossen.",
+              "feedback": "Das MRT ist empfindlicher als das CT für PRES."
+            },
+            {
+              "value": "D",
+              "label": "Die Bezeichnung reversibel erlaubt zunächst beobachtendes Abwarten.",
+              "feedback": "Verzögerte Behandlung kann bleibende neurologische Schäden begünstigen."
+            }
+          ],
+          "correct": "B",
+          "hint": "Beachte die Ödemart und den Unterschied zwischen möglicher Reversibilität und garantierter Erholung.",
+          "explanation": "Das EBMT Handbook 2024 beschreibt PRES als potenziell reversible CNI-assoziierte Komplikation. Blutdruckkontrolle, Anfallsbehandlung und Anpassung der Immunsuppression gehören zur dringlichen klinischen Versorgung; andere Ursachen müssen abgeklärt werden. Die Expertenübersicht garantiert weder vollständige Erholung noch einen festen zeitlichen Verlauf.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024: Neurological Complications",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608266/"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "Allo-HSCT · HCT-CI",
+          "question": "Ein Allo-HSCT-Kandidat hat gesicherte Leberzirrhose, aktuell normales Bilirubin und normale Transaminasen. Wie viele Punkte zählt allein diese hepatische Komorbidität im HCT-CI nach EBMT Handbook 2024?",
+          "options": [
+            {
+              "value": "A",
+              "label": "0 Punkte, solange Laborwerte normal sind.",
+              "feedback": "Normale Laborwerte heben die Zirrhose als Scorekriterium nicht auf."
+            },
+            {
+              "value": "B",
+              "label": "1 Punkt als milde hepatische Komorbidität.",
+              "feedback": "Zirrhose fällt nicht in die milde Kategorie."
+            },
+            {
+              "value": "C",
+              "label": "2 Punkte, sofern kein Aszites vorliegt.",
+              "feedback": "Aszitesfreiheit führt nicht zu einer hepatischen Zwei-Punkte-Kategorie."
+            },
+            {
+              "value": "D",
+              "label": "3 Punkte aufgrund der Zirrhose.",
+              "feedback": "Zirrhose zählt zur höher gewichteten hepatischen Komorbidität mit drei Punkten."
+            }
+          ],
+          "correct": "D",
+          "hint": "Der Score erfasst auch strukturelle Organerkrankungen unabhängig von aktuellen Laborwerten.",
+          "explanation": "Die HCT-CI-Tabelle des EBMT Handbook 2024 ordnet Leberzirrhose der hepatischen Drei-Punkte-Kategorie zu. Hier wird nur dieser Organbeitrag gefragt. HCT-CI ist ein prognostischer Index; drei Punkte allein bedeuten keine automatische Transplantationskontraindikation.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024: HCT-CI, Tabelle 11.5",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608275/table/ch11.Tab5/"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "CAR-T · MCL",
+          "question": "ZUMA-2-Kohorte 3, Blood 2026, untersuchte Brexu-cel bei BTKi-naivem R/R-MCL: 86 Patienten wurden behandelt. Welche Schlussfolgerung ist korrekt?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Hohe Aktivität ist gezeigt; eine Überlegenheit gegenüber einem BTK-Inhibitor wurde nicht randomisiert geprüft.",
+              "feedback": "Die ORR betrug 91 %, die CR-Rate 73 %; die einarmige Kohorte legt keine optimale Sequenz kausal fest."
+            },
+            {
+              "value": "B",
+              "label": "Die Kohorte beweist randomisiert, dass Brexu-cel vor jedem BTKi eingesetzt werden sollte.",
+              "feedback": "Ein randomisierter BTKi-Vergleich fehlt."
+            },
+            {
+              "value": "C",
+              "label": "Alle Patienten mussten zuvor unter Ibrutinib progredient gewesen sein.",
+              "feedback": "Die Kohorte war ausdrücklich BTKi-naiv."
+            },
+            {
+              "value": "D",
+              "label": "Die Ansprechrate wurde ausschließlich bei zuvor unbehandeltem MCL erhoben.",
+              "feedback": "BTKi-naiv bedeutet hier nicht therapienaiv; eingeschlossen war R/R-MCL."
+            }
+          ],
+          "correct": "A",
+          "hint": "Prüfe getrennt die Zahl früherer Therapien, BTKi-Exposition und das Vorhandensein eines Kontrollarms.",
+          "explanation": "Die primäre Analyse erschien im Blood-Heft vom 19. März 2026, online 2025. Von 95 eingeschlossenen Patienten erhielten 86 Brexu-cel. Die einarmige Phase-II-Kohorte zeigte 91 % ORR und 73 % CR. Diese Daten betreffen BTKi-naives R/R-MCL und belegen keine Überlegenheit gegenüber BTKi oder deren optimale Reihenfolge.",
+          "sources": [
+            {
+              "title": "van Meerten et al. ZUMA-2 cohort 3, Blood 2026",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41160777/"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "Bispezifika · FL-Erstlinie",
+          "question": "EPCORE NHL-2 Arm 6 berichtete im September 2026 Epcoritamab plus Rituximab/Lenalidomid bei 41 zuvor unbehandelten Patienten mit FL Grad 1–3A. Welche Bewertung passt zu 95 % ORR?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Die ORR beweist einen randomisierten Vorteil gegenüber R².",
+              "feedback": "In diesem Studienarm gab es keinen randomisierten R²-Kontrollarm."
+            },
+            {
+              "value": "B",
+              "label": "Die Rate erlaubt bereits eine verlässliche Heilungsschätzung.",
+              "feedback": "Ansprechen ist kein Beleg für Heilung."
+            },
+            {
+              "value": "C",
+              "label": "Hohe Aktivität in einer einarmigen Phase-Ib/II-Kohorte; relevante Infektionstoxizität bleibt Teil der Bewertung.",
+              "feedback": "Neben hoher Aktivität wurden Grad-3/4-Infektionen bei 29 % und drei therapiebedingte Todesfälle berichtet."
+            },
+            {
+              "value": "D",
+              "label": "Die Daten stammen aus einer ausschließlich nach CAR-T behandelten Kohorte.",
+              "feedback": "Die Population erhielt die Kombination als Erstlinie."
+            }
+          ],
+          "correct": "C",
+          "hint": "Unterscheide Aktivität, Vergleichswirksamkeit und Sicherheitsprofil.",
+          "explanation": "Die offene Phase-Ib/II-Kohorte umfasste 41 behandelte Erwachsene mit therapiebedürftigem FL Grad 1–3A. Nach median 35,9 Monaten Follow-up betrug die ORR 95 %. Infektionen Grad 3–4 betrafen 12 Patienten; drei Todesfälle wurden als therapiebedingt gewertet. Ein direkter Nutzenvergleich mit R² oder Chemoimmuntherapie fehlt.",
+          "sources": [
+            {
+              "title": "Falchi et al. EPCORE NHL-2 FL first line, Lancet Haematology 2026",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2352302626001985"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "Supportivtherapie · ICANS",
+          "question": "Ein Erwachsener nach CAR-T hat einen ICE-Score von 8. Während der aktuellen ICANS-Episode tritt ein einzelner generalisierter Anfall von 60 Sekunden auf, der rasch sistiert; keine Rezidivanfälle, keine tiefe Bewusstseinsstörung, keine Parese und kein Hirnödem. Andere Ursachen sind ausgeschlossen. Welchen Grad hat die Episode nach ASTCT?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Grad 3.",
+              "feedback": "Ein rasch sistierender klinischer Anfall bestimmt Grad 3, auch bei höherem ICE-Score."
+            },
+            {
+              "value": "B",
+              "label": "Grad 1.",
+              "feedback": "ICE 8 allein entspräche Grad 1; der Anfall bestimmt jedoch den höheren Grad."
+            },
+            {
+              "value": "C",
+              "label": "Grad 2.",
+              "feedback": "Der Anfall erfüllt eine schwerere Domäne als Grad 2."
+            },
+            {
+              "value": "D",
+              "label": "Grad 4.",
+              "feedback": "Ein kurzer einzelner Anfall ohne weitere Grad-4-Merkmale ist nicht Grad 4."
+            }
+          ],
+          "correct": "A",
+          "hint": "Die Einstufung berücksichtigt außer dem ICE-Score weitere neurologische Domänen.",
+          "explanation": "Die ASTCT-Systematik, bestätigt im Konsens 2026, verwendet das schwerste zutreffende Merkmal. Ein rasch sistierender klinischer Anfall entspricht Grad 3. Lebensbedrohlich prolongierte oder wiederholte Anfälle ohne Erholung zwischen den Episoden können Grad 4 bedeuten. Die Zuordnung setzt den Ausschluss anderer Ursachen voraus.",
+          "sources": [
+            {
+              "title": "ASTCT Consensus Grading 2026, ICANS",
+              "url": "https://www.astctjournal.org/article/S2666-6367%2826%2900363-5/fulltext"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "title": "Indikationsprüfung und gezielte Lymphomtherapie",
+      "questions": [
+        {
+          "topic": "Allo-HSCT · Indikationsgrundlage",
+          "question": "Bei gesicherter systemischer Mastozytose bestehen tastbare Splenomegalie ohne Hypersplenismus und vergrößerte Lymphknoten. Es fehlen C-Findings, AHN und Mastzellleukämie. Was folgt aus dem internationalen Klassifikationskonsens 2021 für die Einordnung vor einer Allo-Diskussion?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Diese Organvergrößerungen allein sichern eine aggressive SM.",
+              "feedback": "Für aggressive SM ist SM-bedingter Organschaden entscheidend."
+            },
+            {
+              "value": "B",
+              "label": "Lymphadenopathie allein definiert eine SM-AHN.",
+              "feedback": "AHN erfordert die Diagnose einer zusätzlichen hämatologischen Neoplasie."
+            },
+            {
+              "value": "C",
+              "label": "Organomegalie ohne Organschaden ist ein B-Finding und belegt für sich keine fortgeschrittene SM.",
+              "feedback": "B-Findings zeigen Krankheitslast; aus den genannten Befunden allein folgt keine fortgeschrittene Kategorie."
+            },
+            {
+              "value": "D",
+              "label": "Jede Splenomegalie gilt unabhängig von ihrer Funktion als C-Finding.",
+              "feedback": "Bei der Milz ist Hypersplenismus für ein entsprechendes C-Finding wesentlich."
+            }
+          ],
+          "correct": "C",
+          "hint": "Trenne Krankheitslast von durch Mastzellen verursachtem Organschaden.",
+          "explanation": "Der Konsens 2021 unterscheidet B-Findings ohne Organschaden von C-Findings mit SM-bedingtem Organschaden. Splenomegalie ohne Hypersplenismus und Lymphadenopathie sichern allein keine aggressive SM. Diese Klassifikationsfrage ersetzt keine individuelle Allo-Indikationsentscheidung; AHN und Mastzellleukämie wurden im Fall ausdrücklich ausgeschlossen.",
+          "sources": [
+            {
+              "title": "Valent et al. Updated diagnostic criteria, HemaSphere 2021",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8659997/"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "Allo-HSCT · CMV-Prophylaxe",
+          "question": "Ein erwachsener Allo-HSCT-Empfänger erhält Letermovir 480 mg einmal täglich. Ciclosporin wird neu begonnen. Welche Anpassung entspricht der am 17. Dezember 2026 geprüften europäischen Fachinformation?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Letermovir unverändert 480 mg täglich fortsetzen.",
+              "feedback": "Ciclosporin erhöht die Letermovir-Exposition; die Standarddosis wird reduziert."
+            },
+            {
+              "value": "B",
+              "label": "Die nächste Letermovir-Dosis auf 240 mg einmal täglich reduzieren.",
+              "feedback": "Bei gleichzeitiger Ciclosporin-Gabe gilt für Erwachsene 240 mg einmal täglich."
+            },
+            {
+              "value": "C",
+              "label": "Letermovir auf 480 mg zweimal täglich erhöhen.",
+              "feedback": "Eine Dosiserhöhung würde die erhöhte Exposition weiter verstärken."
+            },
+            {
+              "value": "D",
+              "label": "Letermovir routinemäßig vollständig absetzen.",
+              "feedback": "Die Kombination ist mit Dosisanpassung vorgesehen, nicht grundsätzlich verboten."
+            }
+          ],
+          "correct": "B",
+          "hint": "Die Interaktion verändert die Letermovir-Exposition; verwechsle dies nicht mit einer renalen Dosisanpassung.",
+          "explanation": "Die europäische Fachinformation nennt bei Erwachsenen unter Ciclosporin 240 mg Letermovir einmal täglich. Wird Ciclosporin nach Letermovir begonnen, wird bereits die nächste Dosis reduziert. Dies ist eine Interaktionsregel; zusätzlich sind Spiegelkontrollen und weitere Wechselwirkungen der Immunsuppression zu beachten.",
+          "sources": [
+            {
+              "title": "EMA: PREVYMIS, europäische Produktinformation",
+              "url": "https://www.ema.europa.eu/en/documents/product-information/prevymis-epar-product-information_en.pdf"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "Lymphom · TP53-mutiertes MCL",
+          "question": "Die BOVen-Studie, Blood 2025, untersuchte Zanubrutinib/Obinutuzumab/Venetoclax bei 25 zuvor unbehandelten Patienten mit TP53-mutiertem MCL. Welche Interpretation des 2-Jahres-PFS von 72 % ist richtig?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Es belegt einen randomisierten Vorteil gegenüber TRIANGLE.",
+              "feedback": "BOVen war nicht gegen TRIANGLE randomisiert."
+            },
+            {
+              "value": "B",
+              "label": "Es beschreibt ausschließlich Patienten ohne nachweisbare MRD.",
+              "feedback": "Die PFS-Angabe betrifft die Studienpopulation, nicht ausschließlich MRD-negative Patienten."
+            },
+            {
+              "value": "C",
+              "label": "Es beweist eine sichere Überlegenheit bei jeder TP53-Alteration einschließlich isolierter p53-IHC-Positivität.",
+              "feedback": "TP53-Mutation und isolierte p53-IHC-Positivität sind keine austauschbaren Einschlussmerkmale."
+            },
+            {
+              "value": "D",
+              "label": "Es ist ein vielversprechendes einarmiges Phase-II-Signal in einer molekular definierten Population.",
+              "feedback": "Die Studie begründet weitere Prüfung, aber keinen direkten Überlegenheitsbeweis gegen moderne Vergleichsregime."
+            }
+          ],
+          "correct": "D",
+          "hint": "Achte auf die Einschlussdefinition und darauf, ob eine zeitgleiche Kontrollgruppe existiert.",
+          "explanation": "Die multizentrische Phase-II-Studie mit 25 Patienten berichtete nach median 28,2 Monaten Follow-up ein 2-Jahres-PFS von 72 %. Publikation: Blood Januar 2025, online Oktober 2024. Die Population war durch eine TP53-Mutation definiert. Kleine Fallzahl und fehlende Randomisierung begrenzen Vergleiche mit TRIANGLE, ECHO oder CAR-T.",
+          "sources": [
+            {
+              "title": "Kumar et al. BOVen in TP53-mutant MCL, Blood 2025",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11826521/"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "Lymphom · CLL nach cBTKi",
+          "question": "BRUIN CLL-321, JCO 2025, randomisierte 238 cBTKi-vorbehandelte CLL/SLL-Patienten zu Pirtobrutinib oder Idelalisib/Rituximab beziehungsweise BR. Was zeigte die publizierte aktualisierte Analyse?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Besseres PFS, aber keinen signifikanten Vorteil im unadjustierten OS.",
+              "feedback": "Medianes PFS: 14,0 versus 8,7 Monate; unadjustierte OS-HR 1,09 bei p=0,7202."
+            },
+            {
+              "value": "B",
+              "label": "Einen direkten Überlegenheitsnachweis gegenüber Venetoclax/Rituximab.",
+              "feedback": "Venetoclax/Rituximab war kein Kontrollarm."
+            },
+            {
+              "value": "C",
+              "label": "Einen signifikanten OS-Vorteil bei unverändertem PFS.",
+              "feedback": "Die belegte Verbesserung betraf PFS; ein signifikanter unadjustierter OS-Vorteil fehlte."
+            },
+            {
+              "value": "D",
+              "label": "Eine randomisierte Prüfung ausschließlich bei BTKi-naiven Patienten.",
+              "feedback": "Alle Patienten waren mit einem kovalenten BTKi vorbehandelt."
+            }
+          ],
+          "correct": "A",
+          "hint": "Prüfe Kontrollarme und Endpunkte getrennt.",
+          "explanation": "Die offene Phase-III-Studie zeigte PFS-HR 0,54 (95%-KI 0,39–0,75) gegenüber IdelaR/BR. Die unadjustierte OS-HR lag bei 1,09; das ist weder ein Überlebensvorteil noch ein Äquivalenznachweis. Die Aussage lässt sich nicht als direkter Vergleich mit Venetoclax, CAR-T oder anderen nicht geprüften Therapien verwenden.",
+          "sources": [
+            {
+              "title": "Sharman et al. BRUIN CLL-321, JCO 2025",
+              "url": "https://ascopubs.org/doi/10.1200/JCO-25-00166"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "Supportivtherapie · Erythrozytentransfusion",
+          "question": "Ein erwachsener HCT-Patient ist hämodynamisch stabil, ohne aktive Blutung, Ischämiesymptome oder relevante kardiovaskuläre Erkrankung. Welche Hb-Schwelle nennt das EBMT Handbook 2024 als restriktiven Orientierungsbereich?",
+          "options": [
+            {
+              "value": "A",
+              "label": "9–10 g/dl.",
+              "feedback": "Dies entspricht einer liberaleren Strategie."
+            },
+            {
+              "value": "B",
+              "label": "10–11 g/dl.",
+              "feedback": "Ein solcher routinemäßiger Zielbereich wird für diese Konstellation nicht empfohlen."
+            },
+            {
+              "value": "C",
+              "label": "7–8 g/dl.",
+              "feedback": "Das Handbook nennt 7–8 g/dl; Symptome und klinischer Kontext bleiben entscheidend."
+            },
+            {
+              "value": "D",
+              "label": "5–6 g/dl.",
+              "feedback": "Ein regelhaftes Abwarten bis 5–6 g/dl ist nicht die beschriebene Strategie."
+            }
+          ],
+          "correct": "C",
+          "hint": "Es geht um den stabilen Patienten; die Strategie wird bei Blutung oder Ischämie individualisiert.",
+          "explanation": "Das EBMT Handbook 2024 empfiehlt für stabile Erwachsene eine restriktive Schwelle von 7–8 g/dl. Im HCT-spezifischen TRIST-RCT wurden 300 Patienten zu Schwellen von 7 versus 9 g/dl randomisiert; Lebensqualität war vergleichbar. Die Empfehlung ist keine starre Regel für aktive Blutung, Ischämie oder andere besondere Konstellationen.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024: Transfusion Support",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608283/"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "title": "Spätfolgen, Differenzialdiagnosen und Evidenzgrenzen",
+      "questions": [
+        {
+          "topic": "Allo-HSCT · Osteonekrose",
+          "question": "Nach Allo-HSCT und längerer Steroidtherapie wegen GvHD entstehen belastungsabhängige Leistenschmerzen. Das Röntgenbild ist unauffällig. Welche Untersuchung empfiehlt sich bei Verdacht auf frühe avaskuläre Femurkopfnekrose nach EBMT Handbook 2024?",
+          "options": [
+            {
+              "value": "A",
+              "label": "DXA als ausreichender Ausschlusstest.",
+              "feedback": "DXA misst Knochendichte und schließt eine fokale Osteonekrose nicht aus."
+            },
+            {
+              "value": "B",
+              "label": "Erneutes Röntgen erst nach sechs Monaten.",
+              "feedback": "Langes Abwarten kann eine frühzeitige Diagnose verzögern."
+            },
+            {
+              "value": "C",
+              "label": "Keine weitere Bildgebung bei normalem CRP.",
+              "feedback": "Normales CRP schließt avaskuläre Nekrose nicht aus."
+            },
+            {
+              "value": "D",
+              "label": "Zeitnahe MRT-Untersuchung.",
+              "feedback": "Das Handbook empfiehlt bei symptomatischen Risikopatienten eine zeitnahe MRT."
+            }
+          ],
+          "correct": "D",
+          "hint": "Frühe strukturelle Veränderungen können dem konventionellen Röntgen entgehen.",
+          "explanation": "Die EBMT-Übersicht 2024 nennt Steroidtherapie und GvHD als Risikofaktoren. Bei frühen Gelenksymptomen ist MRT empfohlen; ein generelles MRT-Screening asymptomatischer Patienten wird daraus nicht abgeleitet. Frühdiagnostik ist relevant, bevor ein Femurkopfkollaps gelenkerhaltende Optionen einschränkt.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024: Skin, Hair, and Musculoskeletal Complications",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608321/"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "Allo-HSCT · TMA-Differenzialdiagnose",
+          "question": "Nach Allo-HSCT bestehen mikroangiopathische Hämolyse und Thrombozytopenie. Vor Plasma-/Austauschtherapie gemessen: ADAMTS13-Aktivität 3 %, Anti-ADAMTS13-Antikörper positiv. Welche Diagnose muss nach ISTH besonders priorisiert werden?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Immunvermittelte TTP.",
+              "feedback": "Schwere ADAMTS13-Defizienz unter 10 % mit Autoantikörpern stützt eine immunvermittelte TTP."
+            },
+            {
+              "value": "B",
+              "label": "Unkomplizierte CNI-assoziierte TA-TMA als alleinige Erklärung.",
+              "feedback": "Der Transplantationskontext darf den spezifischen TTP-Befund nicht überdecken."
+            },
+            {
+              "value": "C",
+              "label": "Isolierte Immunthrombozytopenie.",
+              "feedback": "ITP erklärt weder mikroangiopathische Hämolyse noch schwere ADAMTS13-Defizienz."
+            },
+            {
+              "value": "D",
+              "label": "ABO-bedingte Pure red cell aplasia.",
+              "feedback": "PRCA verursacht eine Störung der Erythropoese und erklärt diesen Befund nicht."
+            }
+          ],
+          "correct": "A",
+          "hint": "Die ADAMTS13-Aktivität liegt nicht nur geringfügig unter dem Referenzbereich.",
+          "explanation": "Die ISTH-Diagnoseleitlinie 2020 wertet ADAMTS13-Aktivität unter 10 % als wesentlichen TTP-Befund; Autoantikörper unterstützen die immunvermittelte Form. Blut sollte vor Plasmaexposition gewonnen werden. Ein Transplantationskontext macht nicht jede TMA zur TA-TMA; die dringliche Therapieentscheidung gehört in ein spezialisiertes Team.",
+          "sources": [
+            {
+              "title": "ISTH guidelines for diagnosis of TTP, 2020",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "CAR-T · CLL",
+          "question": "TRANSCEND CLL 004 berichtete 2023 für Liso-cel im primären Wirksamkeitskollektiv auf Dosisniveau 2 eine Rate von 18 % (9/49). Welchen Endpunkt beschreibt diese Zahl?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Die Gesamtansprechrate aller 117 Infundierten.",
+              "feedback": "Die 18 % sind keine ORR der gesamten infundierten Population."
+            },
+            {
+              "value": "B",
+              "label": "Komplette Remission einschließlich inkompletter Knochenmarkerholung im primären Wirksamkeitskollektiv.",
+              "feedback": "Die Zahl bezeichnet CR/CRi im vorab definierten primären Wirksamkeitskollektiv mit 49 Patienten."
+            },
+            {
+              "value": "C",
+              "label": "MRD-Negativität im Blut aller Leukapheresierten.",
+              "feedback": "MRD-Negativität ist ein anderer Endpunkt mit eigenem Nenner."
+            },
+            {
+              "value": "D",
+              "label": "Das 2-Jahres-Gesamtüberleben aller eingeschlossenen Patienten.",
+              "feedback": "Die Angabe ist eine Remissionsrate, kein zeitabhängiger Überlebensendpunkt."
+            }
+          ],
+          "correct": "B",
+          "hint": "Achte auf den Endpunkt und den dafür verwendeten Analyse-Nenner.",
+          "explanation": "Die offene einarmige Phase-I/II-Studie (Lancet 2023) behandelte 117 stark vorbehandelte CLL/SLL-Patienten. Der primäre Wirksamkeitssatz auf DL2 umfasste 49 Patienten nach BTKi-Progression und Venetoclax-Versagen. CR/CRi betrug 18 %. Das ist kein randomisierter Vergleich und darf nicht mit ORR, MRD-Negativität oder dem Ergebnis aller Leukapheresierten gleichgesetzt werden.",
+          "sources": [
+            {
+              "title": "Siddiqi et al. TRANSCEND CLL 004, Lancet 2023",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37295445/"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "Lymphom · Randomisierte Salvage-Evidenz",
+          "question": "ECHELON-3, JCO 2025, verglich bei vorbehandeltem R/R-DLBCL Brentuximab Vedotin plus Lenalidomid/Rituximab mit Placebo plus Lenalidomid/Rituximab. Welche Aussage passt zur randomisierten doppelblinden Phase-III-Analyse?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Die Studie bewies Überlegenheit gegenüber CD19-CAR-T.",
+              "feedback": "Ein CAR-T-Kontrollarm fehlte."
+            },
+            {
+              "value": "B",
+              "label": "Die Studie prüfte Brentuximab als Monotherapie gegen Placebo.",
+              "feedback": "Beide Arme erhielten Lenalidomid und Rituximab."
+            },
+            {
+              "value": "C",
+              "label": "Das mediane OS war mit BV-Kombination länger: 13,8 versus 8,5 Monate.",
+              "feedback": "Die OS-HR betrug 0,63; der OS-Vorteil gilt gegenüber diesem konkreten Kontrollregime."
+            },
+            {
+              "value": "D",
+              "label": "Der primäre OS-Endpunkt blieb trotz besserem Ansprechen negativ.",
+              "feedback": "Der primäre OS-Endpunkt zeigte einen statistisch signifikanten Vorteil."
+            }
+          ],
+          "correct": "C",
+          "hint": "Die Vergleichsgruppen hatten denselben Lenalidomid/Rituximab-Hintergrund.",
+          "explanation": "ECHELON-3 randomisierte 230 Patienten mit R/R-DLBCL nach mindestens zwei Linien, die für HSCT oder CAR-T nicht infrage kamen oder entsprechende Therapien bereits erhalten hatten. Die primäre Interimsanalyse zeigte medianes OS 13,8 versus 8,5 Monate, HR 0,63 (95%-KI 0,45–0,89). Das begründet keinen direkten Vergleich mit CAR-T oder Bispezifika.",
+          "sources": [
+            {
+              "title": "Bartlett et al. ECHELON-3, JCO 2025",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39772655/"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "topic": "Supportivtherapie · Bispezifika und Modellierung",
+          "question": "Eine Analyse 2026 nutzte Daten von 600 Patienten aus EPCORE NHL-1/-3 zur Modellierung des CRS-Risikos unter Epcoritamab. Welche Aussage zur zusätzlichen Step-up-Stufe und Prophylaxe ist methodisch korrekt?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Die Modellierung ersetzt einen randomisierten Vergleich aller Prophylaxeregime.",
+              "feedback": "Modellgestützte Vorhersagen haben andere Annahmen und Grenzen als ein randomisierter Vergleich."
+            },
+            {
+              "value": "B",
+              "label": "Sie unterstützt optimierte Step-up-Regime mit Hydratation/Dexamethason, ohne einen randomisierten kausalen Vergleich dieser Maßnahmen zu liefern.",
+              "feedback": "Die Analyse verbindet gepoolte klinische Daten mit Simulationen zur Risikoreduktion; Confounding und Modellannahmen bleiben relevant."
+            },
+            {
+              "value": "C",
+              "label": "Die 600 Patienten wurden zwischen Dexamethason und Placebo randomisiert.",
+              "feedback": "Die Daten stammten aus frühen klinischen Studien und wurden für diese Analyse gepoolt."
+            },
+            {
+              "value": "D",
+              "label": "Die Simulation belegt, dass nach CAR-T auf jede CRS-Überwachung verzichtet werden kann.",
+              "feedback": "Ein modelliertes niedrigeres Risiko rechtfertigt keinen pauschalen Verzicht auf Überwachung."
+            }
+          ],
+          "correct": "B",
+          "hint": "Unterscheide beobachtete Patientendaten, Modellkalibrierung und eine randomisierte Zuteilung.",
+          "explanation": "Li et al., Clinical Pharmacology & Therapeutics 2026, modellierten wiederholte CRS-Ereignisse anhand von 600 aNHL/iNHL-Patienten. Simulationen unterstützten drei Step-up-Stufen bei indolentem NHL und Hydratation/Dexamethason zur Risikoreduktion. Der besondere Nutzen der Arbeit liegt in der Dosierungsoptimierung; sie ist kein randomisierter Nachweis der isolierten Effekte einzelner prophylaktischer Maßnahmen.",
+          "sources": [
+            {
+              "title": "Li et al. Epcoritamab step-up modeling, Clin Pharmacol Ther 2026",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13339673/"
+            }
+          ],
+          "reviewed_at": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}
