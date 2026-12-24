@@ -1,0 +1,561 @@
+{
+  "id": "2026-W52",
+  "title": "KW 52 · Dezember 2026",
+  "sets": [
+    {
+      "title": "Transplantationsprophylaxe und neue Phase-III-Daten",
+      "questions": [
+        {
+          "topic": "Allo-HSCT · GvHD-Prophylaxe",
+          "question": "Die randomisierte Vedolizumab-Studie (Nature Medicine 2024) nach unverwandter Allo-HSCT berichtete 85,5 % versus 70,9 % an Tag +180. Welchen Endpunkt beschreiben diese Raten?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Überleben ohne akute Lower-GI-GvHD.",
+              "feedback": "Gezählt wurden akute Lower-GI-GvHD oder Tod; Vedolizumab verbesserte das ereignisfreie Überleben für diesen kombinierten Endpunkt."
+            },
+            {
+              "value": "B",
+              "label": "Gesamtüberleben unabhängig von GvHD.",
+              "feedback": "Das Gesamtüberleben war ein separater sekundärer Endpunkt ohne signifikanten Unterschied an Tag +180."
+            },
+            {
+              "value": "C",
+              "label": "Überleben ohne Rezidiv jeglicher Lokalisation.",
+              "feedback": "Der primäre Endpunkt war nicht das isolierte rezidivfreie Überleben."
+            },
+            {
+              "value": "D",
+              "label": "Überleben ohne jede akute oder chronische GvHD.",
+              "feedback": "Der Endpunkt erfasste weder jede Organmanifestation noch jede chronische GvHD."
+            }
+          ],
+          "correct": "A",
+          "hint": "Prüfe, welche Ereignisse der darmbezogene kombinierte Endpunkt erfasst.",
+          "explanation": "Randomisierte, doppelblinde Phase-III-Studie mit 343 Randomisierten; 333 erhielten Studienmedikation und Allo-HSCT. Vedolizumab ergänzte CNI plus MTX/MMF bei 7/8- oder 8/8-gematchter unverwandter Transplantation. Lower-GI-aGvHD-freies Überleben an Tag +180: 85,5 % vs. 70,9 %, HR 0,45. Kein signifikanter OS-Vorteil an Tag +180. Die Rekrutierung endete pandemiebedingt vorzeitig; kein direkter Beleg für die Ergänzung einer PTCy-Plattform.",
+          "sources": [
+            {
+              "title": "Chen et al. · Nature Medicine 2024 · Vedolizumab-Prophylaxe",
+              "url": "https://doi.org/10.1038/s41591-024-03016-4"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "Allo-HSCT · Graft-Manipulation",
+          "question": "Ein O-Empfänger soll ein Knochenmarktransplantat eines A-Spenders erhalten; Anti-A-Titer des Empfängers 1:64. Welche Graft-Manipulation adressiert nach EBMT Handbook 2024 primär das akute ABO-Hämolyserisiko?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Plasmadepletion ohne Erythrozytendepletion.",
+              "feedback": "Plasmadepletion entfernt Spenderantikörper; hier richten sich Empfängerantikörper gegen Spendererythrozyten."
+            },
+            {
+              "value": "B",
+              "label": "Erythrozytendepletion des Knochenmarkgrafts.",
+              "feedback": "Bei Major-Mismatch und Anti-Spender-Titer mindestens 1:32 empfiehlt das Handbook die Erythrozytendepletion des Knochenmarkgrafts."
+            },
+            {
+              "value": "C",
+              "label": "Bestrahlung des Grafts ohne Zellseparation.",
+              "feedback": "Bestrahlung entfernt weder die inkompatiblen Erythrozyten noch die Anti-A-Antikörper und ist keine passende Graft-Aufbereitung."
+            },
+            {
+              "value": "D",
+              "label": "CD3-Depletion ohne Erythrozytendepletion.",
+              "feedback": "CD3-Depletion entfernt T-Zellen, nicht die für die unmittelbare Hämolyse relevanten Spendererythrozyten."
+            }
+          ],
+          "correct": "B",
+          "hint": "Unterscheide Antikörper im Empfänger von Antikörpern im Spenderplasma.",
+          "explanation": "EBMT Handbook 2024, Kapitel 24, Expertenreferenz: Major-ABO-Mismatch bei hohem Anti-Spender-Titer erfordert beim Knochenmarkgraft Erythrozytendepletion. Bei PBSC werden andere Grenzwerte für die Erythrozytenkontamination berücksichtigt. Dies ist keine Aussage zur generellen Notwendigkeit von T-Zell-Depletion oder zur Verhinderung späterer PRCA.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024 · Kapitel 24: Transfusion Support",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608283/"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "Lymphom · MANGROVE",
+          "question": "MANGROVE (NEJM, 12.12.2026) randomisierte 510 ältere, unbehandelte MCL-Patienten zu Zanubrutinib/Rituximab oder BR. Welche Einordnung des Kontrollarms ist für die klinische Übertragbarkeit entscheidend?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Nach BR folgte Rituximab-Erhaltung in beiden Armen.",
+              "feedback": "Im BR-Arm war Beobachtung vorgesehen, keine Rituximab-Erhaltung."
+            },
+            {
+              "value": "B",
+              "label": "Nach BR folgte eine BTKi-Erhaltung in beiden Armen.",
+              "feedback": "Eine gemeinsame BTKi-Erhaltung wurde nicht geprüft."
+            },
+            {
+              "value": "C",
+              "label": "Nach BR folgte Beobachtung; im ZR-Arm lief Zanubrutinib weiter.",
+              "feedback": "Verglichen wurden unterschiedliche Gesamtstrategien. Der PFS-Vorteil ist kein direkter Vergleich gegen BR plus Rituximab-Erhaltung."
+            },
+            {
+              "value": "D",
+              "label": "Nach BR folgte ASCT; im ZR-Arm nur Beobachtung.",
+              "feedback": "ASCT war keine vorgesehene Konsolidierung des BR-Arms."
+            }
+          ],
+          "correct": "C",
+          "hint": "Vergleiche nicht nur die Induktion, sondern auch die Behandlung nach den ersten sechs Zyklen.",
+          "explanation": "Phase III: Alter ≥70 Jahre oder 60–69 Jahre und ASCT-ungeeignet. Nach sechs Zyklen ZR folgte Zanubrutinib, nach BR Beobachtung. Nach median 44,1 Monaten: 48-Monats-PFS 62,4 % vs. 46,2 %, HR 0,57. Die unreife OS-Interimsanalyse erreichte die präspezifizierte Signifikanzgrenze nicht. Der Vergleich beantwortet nicht direkt die Wirksamkeit gegenüber BR mit Rituximab-Erhaltung.",
+          "sources": [
+            {
+              "title": "Wang et al. · NEJM 2026 · MANGROVE",
+              "url": "https://doi.org/10.1056/NEJMoa2610754"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "Lymphom · Bispezifika",
+          "question": "CELESTIMO (Lancet, 15.12.2026) verglich bei 404 Erwachsenen mit R/R-FL nach mindestens einer Vorlinie Mosunetuzumab/Lenalidomid mit Rituximab/Lenalidomid. Welches Nutzen-Risiko-Profil zeigte die randomisierte Phase-III-Analyse?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Längeres PFS und weniger unerwünschte Ereignisse ab Grad 3.",
+              "feedback": "Ereignisse ab Grad 3 waren unter Mosunetuzumab/Lenalidomid häufiger: 78 % gegenüber 65 %."
+            },
+            {
+              "value": "B",
+              "label": "Kein PFS-Vorteil, aber weniger schwere Pneumonien.",
+              "feedback": "Das PFS war signifikant länger; schwere Pneumonien waren häufiger, nicht seltener."
+            },
+            {
+              "value": "C",
+              "label": "Längeres OS als primärer Endpunkt bei unverändertem PFS.",
+              "feedback": "Primär geprüft wurde PFS; ein OS-Vorteil ist damit nicht belegt."
+            },
+            {
+              "value": "D",
+              "label": "Längeres PFS, aber mehr unerwünschte Ereignisse ab Grad 3.",
+              "feedback": "Die PFS-HR betrug 0,70; gleichzeitig stieg die Häufigkeit von Ereignissen ab Grad 3 auf 78 % gegenüber 65 %."
+            }
+          ],
+          "correct": "D",
+          "hint": "Betrachte IRC-beurteiltes PFS und unerwünschte Ereignisse ab Grad 3 getrennt.",
+          "explanation": "Offene randomisierte Phase III mit verblindetem Independent Review Committee, medianes Follow-up 42,9 Monate. PFS-HR 0,70 (95%-KI 0,51–0,96), p=0,027. Grad-≥3-Pneumonien: 13 % vs. 5 %; auch COVID-19/-Pneumonie häufiger. Belegt ist der Nutzen gegenüber R² in dieser Population, kein direkter Vergleich mit CAR-T oder anderen Bispezifika.",
+          "sources": [
+            {
+              "title": "Morschhauser et al. · Lancet 2026 · CELESTIMO",
+              "url": "https://doi.org/10.1016/S0140-6736(26)02364-0"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "Hämatologie-Update · Anito-cel",
+          "question": "iMMagine-1 (NEJM, 12.12.2026) berichtete bei 117 mit Anito-cel in empfohlener Dosis behandelten und auswertbaren Myelompatienten eine ORR von 96 %. Welche Aussage trifft die Daten am besten?",
+          "options": [
+            {
+              "value": "A",
+              "label": "96 % erreichten mindestens PR; 76 % CR oder stringente CR.",
+              "feedback": "Die einarmige Phase-II-Studie definierte ORR als mindestens partielle Remission; CR/stringente CR erreichten 76 %."
+            },
+            {
+              "value": "B",
+              "label": "96 % erreichten CR; 76 % waren nach zwei Jahren progressionsfrei.",
+              "feedback": "Die 96 % bezeichnen ORR, nicht CR; 76 % bezeichnen CR/stringente CR, nicht Zweijahres-PFS."
+            },
+            {
+              "value": "C",
+              "label": "96 % waren nach zwei Jahren am Leben; 76 % erreichten PR.",
+              "feedback": "Beide Zahlen beschreiben Ansprechen, nicht die Zweijahres-Überlebensrate."
+            },
+            {
+              "value": "D",
+              "label": "96 % ORR belegen Überlegenheit gegenüber Cilta-cel.",
+              "feedback": "Ohne randomisierten Cilta-cel-Arm lässt sich keine vergleichende Überlegenheit nachweisen."
+            }
+          ],
+          "correct": "A",
+          "hint": "Achte auf die Definition der ORR und darauf, ob ein Vergleichsarm existierte.",
+          "explanation": "Offene einarmige Phase II bei R/R-Myelom nach mindestens drei Vorlinien und Refraktärität gegenüber der letzten Therapie; medianes Follow-up 23,5 Monate. IRC-ORR 96 %, CR/stringente CR 76 %. Schwere CRS- und ICANS-Ereignisse waren selten, aber ein tödliches CRS trat auf. Hohe Aktivität ist belegt; Aussagen zur relativen Wirksamkeit oder Sicherheit gegenüber anderen BCMA-CAR-T bleiben begrenzt.",
+          "sources": [
+            {
+              "title": "Freeman et al. · NEJM 2026 · iMMagine-1",
+              "url": "https://doi.org/10.1056/NEJMoa2610130"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "Allo-Risiken, Richter-Transformation und Therapiesequenz",
+      "questions": [
+        {
+          "topic": "Allo-HSCT · Inotuzumab und SOS",
+          "question": "Bei einem Erwachsenen mit R/R-B-ALL nach Inotuzumab wird die Allo-HSCT geplant. Welcher Konditionierungsfaktor war in der INO-VATE-Sicherheitsanalyse 2017 mit höherem posttransplantärem SOS-Risiko assoziiert?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Fludarabin anstelle eines zweiten Alkylans.",
+              "feedback": "Dieser Austausch wurde nicht als der beschriebene Risikofaktor identifiziert."
+            },
+            {
+              "value": "B",
+              "label": "Ein Alkylans anstelle einer Doppelalkylator-Kombination.",
+              "feedback": "Das erhöhte Risiko war mit zwei Alkylanzien gegenüber einem assoziiert."
+            },
+            {
+              "value": "C",
+              "label": "Eine Konditionierung mit zwei Alkylanzien.",
+              "feedback": "Die multivariable Analyse identifizierte die Doppelalkylator-Konditionierung als SOS-Risikofaktor nach Inotuzumab."
+            },
+            {
+              "value": "D",
+              "label": "TBI allein als unabhängig bestätigter Hauptrisikofaktor.",
+              "feedback": "Die publizierte zentrale Assoziation betraf zwei Alkylanzien und erhöhtes prätransplantäres Bilirubin, nicht TBI allein."
+            }
+          ],
+          "correct": "C",
+          "hint": "Die Analyse untersuchte unter anderem die Zahl der Alkylanzien in der Konditionierung.",
+          "explanation": "Die Lancet-Haematology-Arbeit 2017 analysierte hepatische Ereignisse in der randomisierten Phase-III-Studie INO-VATE bei erwachsener R/R-ALL. Im nachfolgenden HSCT-Kollektiv waren zwei Alkylanzien und prä-HSCT-Bilirubin ≥ULN mit SOS assoziiert. Die Konditionierung selbst war nicht randomisiert: Das Signal unterstützt Risikovermeidung, beweist aber keine kausale Überlegenheit eines bestimmten Ersatzregimes.",
+          "sources": [
+            {
+              "title": "Kantarjian et al. · Lancet Haematology 2017 · INO-VATE, hepatische Sicherheit",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28687420/"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "Allo-HSCT · Pulmonale Differenzialdiagnose",
+          "question": "An Tag +45 nach Allo-HSCT bestehen Hypoxämie und multilobäre Infiltrate; die umfassende BAL-Erregerdiagnostik ist negativ. Gleichzeitig erklären akutes Nierenversagen und erhebliche Überwässerung die Lungensymptomatik. Welche Einordnung entspricht dem EBMT Handbook 2024?",
+          "options": [
+            {
+              "value": "A",
+              "label": "IPS ist durch die negative BAL bereits gesichert.",
+              "feedback": "Zusätzlich müssen kardiale oder renale Ursachen und iatrogene Überwässerung als Erklärung ausgeschlossen sein."
+            },
+            {
+              "value": "B",
+              "label": "IPS ist allein aufgrund des Zeitpunkts ausgeschlossen.",
+              "feedback": "Tag +45 liegt im typischen zeitlichen Bereich; das Problem ist die konkurrierende Ursache."
+            },
+            {
+              "value": "C",
+              "label": "Organisierende Pneumonie ist durch die negative BAL gesichert.",
+              "feedback": "Eine negative BAL beweist keine organisierende Pneumonie."
+            },
+            {
+              "value": "D",
+              "label": "IPS ist so nicht gesichert; die hydrostatische Ursache muss abgeklärt werden.",
+              "feedback": "Die IPS-Definition fordert neben fehlender Infektion den Ausschluss dieser alternativen Ursachen."
+            }
+          ],
+          "correct": "D",
+          "hint": "Für IPS reicht der Ausschluss einer Infektion allein nicht aus.",
+          "explanation": "EBMT Handbook 2024, Kapitel 52: Idiopathic Pneumonia Syndrome setzt diffuse alveoläre Schädigung, fehlende aktive Infektion und fehlende kardiale Dysfunktion, akutes Nierenversagen oder Überwässerung als Ursache voraus. Eine negative Erregerdiagnostik allein reicht nicht. Nichtinfektiöse und infektiöse Prozesse können sich überlagern; die klinische Neubewertung bleibt nötig.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024 · Kapitel 52: IPS-Diagnose",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608330/table/ch52.Tabb/"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "CAR-T · Richter-Transformation",
+          "question": "Kittai et al. (JCO 2024) analysierten retrospektiv 69 CAR-T-behandelte Patienten mit Richter-Transformation. Welche Aussage beschreibt die unterschiedliche Prognose des Gesamtkollektivs und der CR-Responder korrekt?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Medianes PFS 4,7 Monate insgesamt; mediane DOR bei CR 27,6 Monate.",
+              "feedback": "Trotz kurzem medianem PFS im Gesamtkollektiv gab es bei CR-Respondern lang anhaltende Remissionen."
+            },
+            {
+              "value": "B",
+              "label": "Medianes PFS 27,6 Monate insgesamt; mediane DOR bei CR 4,7 Monate.",
+              "feedback": "Hier werden Gesamtkollektiv und CR-Untergruppe vertauscht."
+            },
+            {
+              "value": "C",
+              "label": "Medianes PFS 27,6 Monate insgesamt; alle Patienten erreichten CR.",
+              "feedback": "Nur 46 % erreichten eine CR; 27,6 Monate war deren mediane Ansprechdauer."
+            },
+            {
+              "value": "D",
+              "label": "Medianes PFS 4,7 Monate insgesamt; dauerhafte CR wurde nicht beobachtet.",
+              "feedback": "Die mediane DOR der CR-Responder betrug 27,6 Monate."
+            }
+          ],
+          "correct": "A",
+          "hint": "Unterscheide PFS aller Infundierten von der Ansprechdauer bei erreichter CR.",
+          "explanation": "Internationale multizentrische retrospektive Kohorte, median vier CLL-/RT-Vortherapien, mehrere CD19-CAR-T-Produkte. ORR 63 %, CR 46 %, medianes Follow-up 24 Monate; PFS/OS ab Infusion. Der Befund zeigt relevante Aktivität bei einem Teil der Patienten, aber weder eine Prognosegarantie noch Überlegenheit gegenüber Bispezifika oder Allo-HSCT.",
+          "sources": [
+            {
+              "title": "Kittai et al. · JCO 2024 · CAR-T bei Richter-Transformation",
+              "url": "https://doi.org/10.1200/JCO.24.00033"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "CAR-T · Lymphodepletion",
+          "question": "Eine Stanford-Kohorte (JITC 2024) verglich bei 84 R/R-LBCL-Patienten vor Axi-cel Bendamustin- mit Flu/Cy-Lymphodepletion. Warum widerlegt sie Warnsignale zu Bendamustin vor der Leukapherese nicht?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Sie untersuchte statt Axi-cel ausschließlich Tisagenlecleucel.",
+              "feedback": "Untersucht wurde Axi-cel, nicht ausschließlich Tisa-cel."
+            },
+            {
+              "value": "B",
+              "label": "Lymphodepletion nach Zellgewinnung ist eine andere Exposition als Therapie vor Apherese.",
+              "feedback": "Die Behandlung erfolgte als Lymphodepletion vor Infusion, nachdem die Zellen gewonnen waren; präapheretische Auswirkungen wurden damit nicht geprüft."
+            },
+            {
+              "value": "C",
+              "label": "Bendamustin wurde dort nur nach CAR-T-Infusion gegeben.",
+              "feedback": "Lymphodepletion wurde vor der CAR-T-Infusion gegeben."
+            },
+            {
+              "value": "D",
+              "label": "Die Studie schloss jegliche Bendamustin-Exposition aus.",
+              "feedback": "27 Patienten erhielten Bendamustin, 57 Flu/Cy."
+            }
+          ],
+          "correct": "B",
+          "hint": "Die zeitliche Lage zur T-Zell-Gewinnung verändert die klinische Fragestellung.",
+          "explanation": "Retrospektive Einzelzentrumsanalyse 2024: 27 Bendamustin- und 57 Flu/Cy-Lymphodepletionen vor Axi-cel. Unter Bendamustin wurden weniger frühe hämatologische Toxizitäten beobachtet; keine signifikanten Unterschiede des 12-Monats-PFS/OS. Das belegt weder formale Äquivalenz noch Unbedenklichkeit präapheretischer Bendamustin-Gaben. Der klinische Mehrwert dieser Originalarbeit liegt in der konkreten Alternative bei Fludarabin-Engpässen.",
+          "sources": [
+            {
+              "title": "Bharadwaj et al. · JITC 2024 · Bendamustin-Lymphodepletion",
+              "url": "https://doi.org/10.1136/jitc-2024-008975"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "Supportivtherapie · Tumorlyse-Labor",
+          "question": "Nach Rasburicase soll bei einem Lymphompatienten die Harnsäure kontrolliert werden. Welches Vorgehen entspricht der am 24.12.2026 geprüften Fachinformation und vermeidet falsch niedrige Messwerte?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Serum bei Raumtemperatur gerinnen lassen; Messung am Folgetag.",
+              "feedback": "Bei Raumtemperatur wird Harnsäure ex vivo weiter abgebaut; verspätete Messung kann zu niedrige Werte liefern."
+            },
+            {
+              "value": "B",
+              "label": "Heparinblut ungekühlt versenden; Messung innerhalb von 24 Stunden.",
+              "feedback": "Auch Heparinisierung verhindert den enzymatischen Abbau ohne Kühlung nicht ausreichend."
+            },
+            {
+              "value": "C",
+              "label": "Vorgekühltes Heparinröhrchen, Eiswasserbad; Plasma innerhalb von vier Stunden messen.",
+              "feedback": "Die Fachinformation verlangt vorgekühlte Heparinröhrchen, sofortige Kühlung im Eiswasserbad und Analyse binnen vier Stunden."
+            },
+            {
+              "value": "D",
+              "label": "EDTA-Vollblut bei 37 °C halten; Messung nach vollständiger Zelllyse.",
+              "feedback": "Wärme und Zelllyse sind keine Maßnahmen zur Verhinderung des Rasburicase-bedingten Harnsäureabbaus."
+            }
+          ],
+          "correct": "C",
+          "hint": "Das verabreichte Enzym kann auch nach der Blutentnahme weiterarbeiten.",
+          "explanation": "Rasburicase degradiert Harnsäure auch in der entnommenen Probe. Laut aktueller DailyMed-Fachinformation, Abschnitt 5.4, sind besondere präanalytische Bedingungen nötig. Die Frage betrifft einen Messartefakt; ein niedriger unzuverlässiger Harnsäurewert schließt anhaltende Tumorlyse mit anderen metabolischen Störungen nicht aus. Fachinformation, keine vergleichende klinische Studie.",
+          "sources": [
+            {
+              "title": "ELITEK/Rasburicase · Fachinformation, Abschnitt 5.4 · geprüft 24.12.2026",
+              "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ae10bc4-6b65-402f-9db5-2d7753054922"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "Organrisiken, Bispezifika und belastbare Schlussfolgerungen",
+      "questions": [
+        {
+          "topic": "Allo-HSCT · Telomeropathien",
+          "question": "Bei Dyskeratosis congenita mit progredientem Knochenmarkversagen und beginnender Lungenfibrose wird Allo-HSCT erwogen. Welche Beratung entspricht dem EBMT Handbook 2024?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Spenderhämatopoese korrigiert regelmäßig auch die Lungenfibrose.",
+              "feedback": "Nicht hämatopoetische Organdysfunktion wird durch HCT nicht korrigiert."
+            },
+            {
+              "value": "B",
+              "label": "HCT kann das Knochenmarkversagen korrigieren; die Organerkrankung bleibt relevant.",
+              "feedback": "Der mögliche hämatologische Nutzen muss gegen die durch Organschäden erhöhte Transplantationsgefährdung abgewogen werden."
+            },
+            {
+              "value": "C",
+              "label": "Eine hohe myeloablative Intensität wird wegen Gewebefragilität bevorzugt.",
+              "feedback": "Die Gewebefragilität spricht für eine angepasste reduzierte Intensität, nicht für maximale Intensivierung."
+            },
+            {
+              "value": "D",
+              "label": "Die Lungenfibrose allein ist unabhängig vom Blutbild eine präemptive HCT-Indikation.",
+              "feedback": "Das Handbook empfiehlt HCT bei progredientem Knochenmarkversagen, nicht präemptiv wegen isolierter Organmanifestationen."
+            }
+          ],
+          "correct": "B",
+          "hint": "Trenne den Ersatz der Hämatopoese von der genetischen Erkrankung anderer Organe.",
+          "explanation": "EBMT Handbook 2024, Kapitel 79, Expertenreferenz: Telomeropathien sind Multisystemerkrankungen. HCT behandelt das Knochenmarkversagen, korrigiert aber Organfunktionsstörungen nicht; diese können die Indikation begrenzen. Sorgfältige Organabklärung und angepasste Konditionierung sind zentral. Daraus folgt keine pauschale Transplantationsempfehlung für jeden Patienten mit Telomeropathie.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024 · Kapitel 79: Telomere Disorders",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608309/"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "Allo-HSCT · Leber-GvHD-Staging",
+          "question": "Nach Allo-HSCT ist eine akute Leber-GvHD gesichert; Gesamtbilirubin 4,5 mg/dl, ALT 12-fach erhöht. Welches Leber-Organstadium ergibt die Harris/MAGIC-Tabelle im EBMT Handbook 2024? Gefragt ist nicht der globale GvHD-Grad.",
+          "options": [
+            {
+              "value": "A",
+              "label": "Leberstadium 2.",
+              "feedback": "Bilirubin 3,1–6 mg/dl entspricht Stadium 2; die ALT-Höhe verändert dieses Tabellenstadium nicht."
+            },
+            {
+              "value": "B",
+              "label": "Leberstadium 1.",
+              "feedback": "Stadium 1 umfasst Bilirubin 2–3 mg/dl."
+            },
+            {
+              "value": "C",
+              "label": "Leberstadium 3.",
+              "feedback": "Stadium 3 umfasst Bilirubin 6,1–15 mg/dl."
+            },
+            {
+              "value": "D",
+              "label": "Leberstadium 4.",
+              "feedback": "Stadium 4 erfordert Bilirubin über 15 mg/dl."
+            }
+          ],
+          "correct": "A",
+          "hint": "Die Tabelle verwendet für das Leberstadium einen anderen Parameter als den Transaminasenanstieg.",
+          "explanation": "EBMT Handbook 2024, Tabelle 43.4: Das akute Leber-GvHD-Stadium richtet sich nach Gesamtbilirubin. 4,5 mg/dl liegt im Bereich 3,1–6 und damit Stadium 2. Das Staging ist von der diagnostischen Zuordnung und vom globalen GvHD-Grad zu unterscheiden; Transaminasen allein können klinisch relevant sein, definieren aber diese Stufe nicht.",
+          "sources": [
+            {
+              "title": "EBMT Handbook 2024 · Tabelle 43.4: Akute GvHD",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK608233/table/ch43.Tab4/"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "Lymphom · Epcoritamab bei Richter-Transformation",
+          "question": "EPCORE CLL-1 (Lancet Haematology, Januar 2026) berichtete Epcoritamab-Monotherapie bei 42 Patienten mit histologisch gesicherter DLBCL-Richter-Transformation. Was bedeutet die ORR von 47,6 %?",
+          "options": [
+            {
+              "value": "A",
+              "label": "CR-Rate in einer randomisierten Studie gegen R-CHOP.",
+              "feedback": "47,6 % war die Gesamtansprechrate; die berichtete Monotherapiekohorte hatte keinen randomisierten R-CHOP-Kontrollarm."
+            },
+            {
+              "value": "B",
+              "label": "ORR ausschließlich bei Patienten nach mindestens drei RT-Vorlinien.",
+              "feedback": "Zugelassen waren bis zu zwei RT-Vorlinien; 21 Patienten erhielten RT-Erstlinie."
+            },
+            {
+              "value": "C",
+              "label": "ORR der CLL-Komponente ohne histologisch bestätigtes Lymphom.",
+              "feedback": "Untersucht wurde histologisch bestätigte DLBCL-Richter-Transformation."
+            },
+            {
+              "value": "D",
+              "label": "ORR einer einarmigen RT-Kohorte; die Hälfte erhielt RT-Erstlinie.",
+              "feedback": "20 von 42 Patienten sprachen an; 21 von 42 wurden in RT-Erstlinie behandelt."
+            }
+          ],
+          "correct": "D",
+          "hint": "Die Studienbezeichnung verrät nicht allein, welche Erkrankungsphase in dieser Kohorte behandelt wurde.",
+          "explanation": "Offene multizentrische Phase-Ib/II-Kohorte, medianes Follow-up 22,9 Monate. ORR 20/42=47,6 %; Erstlinie 12/21, spätere Linien 8/21. Infektionen Grad 3–4 traten bei 21 % auf. Das Signal unterstützt weitere Prüfung, aber weder einen randomisierten Standardvergleich noch die Gleichsetzung von CLL- und RT-Behandlung.",
+          "sources": [
+            {
+              "title": "Kater et al. · Lancet Haematology 2026 · EPCORE CLL-1",
+              "url": "https://doi.org/10.1016/S2352-3026(25)00327-8"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "CAR-T · Prophylaktische Steroide",
+          "question": "ZUMA-1-Kohorte 6 (BJH 2021) untersuchte 40 Axi-cel-behandelte R/R-LBCL-Patienten mit Dexamethason-Prophylaxe und früher Toxizitätsintervention. Welche Aussage passt zur Primäranalyse?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Randomisiert nachgewiesene CRS-Prävention allein durch Dexamethason.",
+              "feedback": "Die Kohorte war nicht randomisiert; mehrere Managementkomponenten wurden gleichzeitig verändert."
+            },
+            {
+              "value": "B",
+              "label": "Vollständige Vermeidung von CRS und neurologischen Ereignissen.",
+              "feedback": "CRS aller Grade trat bei 80 % auf; auch schwere neurologische Ereignisse kamen vor."
+            },
+            {
+              "value": "C",
+              "label": "Kein CRS ab Grad 3 beobachtet; der einzelne Beitrag der Prophylaxe bleibt unklar.",
+              "feedback": "Kein CRS ab Grad 3 wurde beobachtet. Frühere Interventionen und weitere Maßnahmen verhindern die isolierte kausale Zuschreibung an Dexamethason."
+            },
+            {
+              "value": "D",
+              "label": "Nachgewiesene Hemmung der Wirksamkeit mit niedrigerer CR-Rate als Kontrollendpunkt.",
+              "feedback": "Eine verschlechterte Wirksamkeit wurde so nicht nachgewiesen; ein randomisierter Wirksamkeitsvergleich fehlte."
+            }
+          ],
+          "correct": "C",
+          "hint": "Unterscheide das beobachtete Sicherheitsprofil von einem isolierten randomisierten Steroideffekt.",
+          "explanation": "Prospektive explorative Sicherheitskohorte: Dexamethason 10 mg täglich an Tag 0–2, frühere Steroid-/Tocilizumab-Intervention und weitere Maßnahmen. Nach median 8,9 Monaten kein Grad-≥3-CRS; Grad-≥3-neurologische Ereignisse bei 13 %. Historische beziehungsweise gematchte Kohorten ersetzen keine Randomisierung. Der Befund gilt für dieses Axi-cel-Management und rechtfertigt keine pauschale Übertragung auf alle Produkte.",
+          "sources": [
+            {
+              "title": "Oluwole et al. · British Journal of Haematology 2021 · ZUMA-1 Kohorte 6",
+              "url": "https://doi.org/10.1111/bjh.17527"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "topic": "Supportivtherapie · Antimykotische Evidenz",
+          "question": "SECURE (Lancet 2016) verglich randomisiert Isavuconazol mit Voriconazol zur Primärtherapie invasiver Schimmelpilzerkrankungen bei Erwachsenen. Tag-42-Mortalität: 19 % versus 20 %; adjustierte Differenz −1,0 Prozentpunkte, 95%-KI −7,8 bis +5,7; Nichtunterlegenheitsgrenze +10. Was folgt?",
+          "options": [
+            {
+              "value": "A",
+              "label": "Überlegenheit, weil der Punktschätzer unter null liegt.",
+              "feedback": "Ein negativer Punktschätzer allein belegt keine Überlegenheit; das Konfidenzintervall schließt null ein."
+            },
+            {
+              "value": "B",
+              "label": "Nichtunterlegenheit, aber keine nachgewiesene Mortalitätsüberlegenheit.",
+              "feedback": "Die obere Grenze +5,7 bleibt unter +10; für Überlegenheit müsste das Intervall vollständig unter null liegen."
+            },
+            {
+              "value": "C",
+              "label": "Nichtunterlegenheit verfehlt, weil das Konfidenzintervall null einschließt.",
+              "feedback": "Für Nichtunterlegenheit ist hier die Grenze +10 entscheidend, nicht die Null."
+            },
+            {
+              "value": "D",
+              "label": "Äquivalenz innerhalb von ±1 Prozentpunkt nachgewiesen.",
+              "feedback": "Das Konfidenzintervall liegt nicht innerhalb von ±1; ein solcher Äquivalenznachweis wurde nicht erbracht."
+            }
+          ],
+          "correct": "B",
+          "hint": "Vergleiche die obere Konfidenzgrenze zuerst mit der Nichtunterlegenheitsgrenze und dann mit null.",
+          "explanation": "Randomisierte doppelblinde Phase III mit 527 Randomisierten, 258 Behandelten pro Arm. Primärer Endpunkt war Gesamtmortalität bis Tag 42; Isavuconazol erfüllte die 10-Prozentpunkte-Nichtunterlegenheitsgrenze. Arzneimittelbezogene Nebenwirkungen waren seltener. Die Studie war keine Prophylaxestudie und belegt keine Mortalitätsüberlegenheit oder Wirksamkeit gegen jede einzelne Pilzspezies.",
+          "sources": [
+            {
+              "title": "Maertens et al. · Lancet 2016 · SECURE",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/26684607/"
+            }
+          ],
+          "reviewed_at": "2026-12-24"
+        }
+      ]
+    }
+  ]
+}
