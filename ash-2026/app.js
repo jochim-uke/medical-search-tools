@@ -63,7 +63,7 @@ function vocabulary(field) {
   return [...new Set(entries.flatMap(entry => entry[field]))].sort((a,b) => a.localeCompare(b,'de'));
 }
 function render() {
-  const words = norm($('search').value).trim().split(/\s+/).filter(Boolean);
+  const words = norm($('search').value).replace(/\bzipit[- ]?cel\b/g, 'zipid-cel').trim().split(/\s+/).filter(Boolean);
   const topic = $('topic-filter').querySelector('input:checked').value;
   const byEntry = new Map();
   for (const comment of comments) {
@@ -315,7 +315,7 @@ $('reset').onclick = () => {
   $('topic-all').checked = true;
   ['search',...fields,'priority'].forEach(field => $(field).value = '');
   $('sort').value = defaultSort;
-  $('collection-filter').value = 'hide';
+  $('collection-filter').value = 'all';
   render();
 };
 $('retry').onclick = refresh;
@@ -369,7 +369,7 @@ $('form').onsubmit = async event => {
     $('editor').close();
     $('topic-all').checked = true;
     [...fields,'search','priority'].forEach(field => $(field).value = '');
-    $('collection-filter').value = entry.collections.length ? 'only' : 'hide';
+    $('collection-filter').value = 'all';
     await refresh();
   } catch(error) {
     if (error.code === '42501') forget();
